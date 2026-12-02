@@ -15,8 +15,8 @@ import json, subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H = 1080, 1920
-GOLD, DEEP_GOLD, INK, CREAM, NAVY = (176, 128, 40), (110, 72, 10), (40, 30, 20), (252, 245, 230), (30, 36, 64)
-CARD_ALPHA = 120          # Davood 2 Dec: cards translucent so the scenery shows
+GOLD, DEEP_GOLD, INK, CREAM, NAVY = (176, 128, 40), (0, 0, 0), (0, 0, 0), (252, 245, 230), (30, 36, 64)
+CARD_ALPHA = 120          # Davood 2 Dec: cards translucent so the scenery shows; all card text plain black, no outline
 X0, X1 = 60, W - 60
 INNER = X1 - X0 - 80
 RTL_AR = dict(direction="rtl", language="ar")
@@ -57,8 +57,7 @@ def fit(draw, text, path, start, minsize, maxw, maxh, spacing, **kw):
 def centred(draw, y, lines, font, lh, fill, **kw):
     for ln in lines:
         w = draw.textlength(ln, font=font, **kw)
-        draw.text(((W - w) / 2, y), ln, font=font, fill=fill, stroke_width=3,
-                  stroke_fill=(255, 249, 238), **kw)   # soft halo keeps text readable on busy scenery
+        draw.text(((W - w) / 2, y), ln, font=font, fill=fill, **kw)
         y += lh
     return y
 
