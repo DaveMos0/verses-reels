@@ -46,9 +46,9 @@ def card(spec, fonts):
     x0, x1 = 60, W - 60; inner = x1 - x0 - 80
     rtl_ar = dict(direction="rtl", language="ar"); rtl_fa = dict(direction="rtl", language="fa")
     parts = [
-        (spec["arabic"], fonts["ar"], 62, 34, 560, 1.75, rtl_ar, GOLD, 236),
-        (spec["english"], fonts["en"], 44, 26, 470, 1.32, {}, INK, 228),
-        (spec["farsi"], fonts["fa"], 36, 22, 400, 1.6, rtl_fa, INK, 220),
+        (spec["arabic"], fonts["ar"], 62, 34, 560, 1.75, rtl_ar, (120, 80, 14), 165),
+        (spec["english"], fonts["en"], 44, 26, 470, 1.32, {}, INK, 155),
+        (spec["farsi"], fonts["fa"], 36, 22, 400, 1.6, rtl_fa, INK, 150),
     ]
     y = 250
     for text, font, big, small, maxh, sp, kw, col, alpha in parts:
