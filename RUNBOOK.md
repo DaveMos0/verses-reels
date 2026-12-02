@@ -39,7 +39,7 @@ GitHub Pages redeploys in 1 to 2 minutes. Check via `gh api repos/DaveMos0/verse
 
 Caption format:
 ```
-<one-line hook>
+<one-line hook, phrased as a question to the reader (test from 2 Dec, from the competitor benchmark)>
 
 "<Sahih International text>" (Qur'an S:V)
 
@@ -47,7 +47,7 @@ Caption format:
 
 <one or two short sentences on the meaning>
 
-Save this and share it with someone who needs it today.
+Save this and share it with someone who needs it today. Follow for a verse a day.
 
 Recitation: Mishary Rashid Alafasy. English reading: Ibrahim Walk (Sahih International). Audio via Quran Foundation.
 
