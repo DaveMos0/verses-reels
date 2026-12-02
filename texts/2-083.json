@@ -1,0 +1,46 @@
+{
+ "arabic": "وَإِذْ أَخَذْنَا مِيثَاقَ بَنِي إِسْرَائِيلَ لَا تَعْبُدُونَ إِلَّا اللَّهَ وَبِالْوَالِدَيْنِ إِحْسَانًا وَذِي الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينِ وَقُولُوا لِلنَّاسِ حُسْنًا وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ ثُمَّ تَوَلَّيْتُمْ إِلَّا قَلِيلًا مِنْكُمْ وَأَنْتُمْ مُعْرِضُونَ",
+ "english": "And [recall] when We took the covenant from the Children of Israel, [enjoining upon them], \"Do not worship except Allah; and to parents do good and to relatives, orphans, and the needy. And speak to people good [words] and establish prayer and give zakah.\" Then you turned away, except a few of you, and you were refusing.",
+ "farsi": "و چون از فرزندان اسرائیل پیمان محکم گرفتیم که: جز خدا را نپرستید، و به پدر و مادر، و خویشان و یتیمان و مستمندان احسان کنید، و با مردم [به زبان] خوش سخن بگویید، و نماز را به پا دارید، و زکات را بدهید؛ آنگاه، جز اندکی از شما، [همگی] به حالت اعراض روی برتافتید.",
+ "core": {
+  "en": "Worship God, serve others.",
+  "fa": "خدا را بپرست، به دیگران نیکی کن."
+ },
+ "insights": [
+  {
+   "title": "First",
+   "en": "Worship Allah alone.",
+   "fa": "نخست: تنها خدا را بپرست."
+  },
+  {
+   "title": "Family",
+   "en": "Honour your parents.",
+   "fa": "خانواده: به پدر و مادر نیکی کن."
+  },
+  {
+   "title": "Speech",
+   "en": "Speak well to everyone.",
+   "fa": "سخن: با همه خوش سخن بگو."
+  }
+ ],
+ "lessons": [
+  {
+   "en": "Call your parents.",
+   "fa": "به پدر و مادرت سر بزن."
+  },
+  {
+   "en": "Choose kind words.",
+   "fa": "واژه‌های مهربان بگزین."
+  },
+  {
+   "en": "Guard your prayers.",
+   "fa": "نمازت را حفظ کن."
+  }
+ ],
+ "essence": {
+  "en": "Faith begins at home.",
+  "fa": "ایمان از خانه آغاز می‌شود.",
+  "question": "Which of these is hardest for you?",
+  "question_fa": "کدام یک برایت سخت‌تر است؟"
+ }
+}

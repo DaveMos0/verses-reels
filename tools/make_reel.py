@@ -1,101 +1,203 @@
-"""Build a 1080x1920 verse reel: Arabic recitation, then English reading,
-with Arabic, English and Farsi on screen throughout and a quiet background bed.
+"""Build a 1080x1920 verse reel that runs like a short film.
+
+Audio: Arabic recitation, then the English reading, over a quiet background bed.
+Picture: slow zoom on a scenery photo with translucent cards:
+  scene 1  the verse (Arabic, English, Farsi), about the first half
+  scene 2  Core Meaning
+  scene 3  Key Insights
+  scene 4  Lessons for Daily Life
+  scene 5  In Essence
+Scenes 2 to 5 are skipped if the spec has no "core" section.
 
 Usage: python3 make_reel.py spec.json out.mp4
-spec keys: ref, arabic, english, farsi, bg_image, bed_audio,
-           ar_audio, en_audio (paths to already-cut voice clips), fonts dir.
 """
 import json, subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 
 W, H = 1080, 1920
-GOLD, INK, CREAM = (176, 128, 40), (52, 40, 28), (252, 245, 230)
+GOLD, DEEP_GOLD, INK, CREAM, NAVY = (176, 128, 40), (110, 72, 10), (40, 30, 20), (252, 245, 230), (30, 36, 64)
+CARD_ALPHA = 120          # Davood 2 Dec: cards translucent so the scenery shows
+X0, X1 = 60, W - 60
+INNER = X1 - X0 - 80
+RTL_AR = dict(direction="rtl", language="ar")
+RTL_FA = dict(direction="rtl", language="fa")
+
 
 def dur(p):
     return float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries",
         "format=duration", "-of", "csv=p=0", p]).strip())
 
+
 def wrap(draw, text, font, maxw, **kw):
     words, lines, cur = text.split(), [], ""
     for w in words:
         t = (cur + " " + w).strip()
-        if draw.textlength(t, font=font, **kw) <= maxw: cur = t
-        else: lines.append(cur); cur = w
-    if cur: lines.append(cur)
+        if draw.textlength(t, font=font, **kw) <= maxw:
+            cur = t
+        else:
+            if cur:
+                lines.append(cur)
+            cur = w
+    if cur:
+        lines.append(cur)
     return lines
+
 
 def fit(draw, text, path, start, minsize, maxw, maxh, spacing, **kw):
     s = start
-    while s >= minsize:
+    while True:
         f = ImageFont.truetype(path, s)
         lines = wrap(draw, text, f, maxw, **kw)
         lh = int(s * spacing)
-        if len(lines) * lh <= maxh: return f, lines, lh
+        if len(lines) * lh <= maxh or s <= minsize:
+            return f, lines, lh
         s -= 2
-    return f, lines, lh
 
-def block(draw, y, lines, font, lh, fill, **kw):
+
+def centred(draw, y, lines, font, lh, fill, **kw):
     for ln in lines:
         w = draw.textlength(ln, font=font, **kw)
-        draw.text(((W - w) / 2, y), ln, font=font, fill=fill, **kw); y += lh
+        draw.text(((W - w) / 2, y), ln, font=font, fill=fill, stroke_width=3,
+                  stroke_fill=(255, 249, 238), **kw)   # soft halo keeps text readable on busy scenery
+        y += lh
     return y
 
-def card(spec, fonts):
-    """All three languages stacked, shown for the whole reel."""
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    x0, x1 = 60, W - 60; inner = x1 - x0 - 80
-    rtl_ar = dict(direction="rtl", language="ar"); rtl_fa = dict(direction="rtl", language="fa")
-    parts = [
-        (spec["arabic"], fonts["ar"], 62, 34, 560, 1.75, rtl_ar, (120, 80, 14), 165),
-        (spec["english"], fonts["en"], 44, 26, 470, 1.32, {}, INK, 155),
-        (spec["farsi"], fonts["fa"], 36, 22, 400, 1.6, rtl_fa, INK, 150),
-    ]
-    y = 250
-    for text, font, big, small, maxh, sp, kw, col, alpha in parts:
-        f, ls, lh = fit(d, text, font, big, small, inner, maxh, sp, **kw)
-        h = len(ls) * lh + 70
-        d.rounded_rectangle([x0, y, x1, y + h], 32, fill=CREAM + (alpha,), outline=GOLD + (255,), width=4)
-        block(d, y + 35, ls, f, lh, col, **kw)
-        y += h + 26
+
+def frame(spec, fonts):
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
     rf = ImageFont.truetype(fonts["en_bold"], 46)
-    ref = f"Qur'an {spec['ref']}"; rw = d.textlength(ref, font=rf)
-    d.rounded_rectangle([(W - rw) / 2 - 40, 150, (W + rw) / 2 + 40, 228], 39, fill=(30, 36, 64, 230), outline=GOLD + (255,), width=3)
+    ref = f"Qur'an {spec['ref']}"
+    rw = d.textlength(ref, font=rf)
+    d.rounded_rectangle([(W - rw) / 2 - 40, 150, (W + rw) / 2 + 40, 228], 39, fill=NAVY + (225,), outline=GOLD + (255,), width=3)
     d.text(((W - rw) / 2, 160), ref, font=rf, fill=(240, 205, 120))
     hf = ImageFont.truetype(fonts["en"], 34)
-    h = "@verses.of.wisdom"; hw = d.textlength(h, font=hf)
+    h = "@verses.of.wisdom"
+    hw = d.textlength(h, font=hf)
     d.text(((W - hw) / 2, H - 130), h, font=hf, fill=(255, 245, 225))
+    return im, d
+
+
+def verse_scene(spec, fonts):
+    im, d = frame(spec, fonts)
+    parts = [
+        (spec["arabic"], fonts["ar"], 62, 34, 560, 1.75, RTL_AR, DEEP_GOLD),
+        (spec["english"], fonts["en"], 44, 26, 470, 1.32, {}, INK),
+        (spec["farsi"], fonts["fa"], 36, 22, 400, 1.6, RTL_FA, INK),
+    ]
+    y = 250
+    for text, font, big, small, maxh, sp, kw, col in parts:
+        f, ls, lh = fit(d, text, font, big, small, INNER, maxh, sp, **kw)
+        h = len(ls) * lh + 70
+        d.rounded_rectangle([X0, y, X1, y + h], 32, fill=CREAM + (CARD_ALPHA,), outline=GOLD + (255,), width=4)
+        centred(d, y + 35, ls, f, lh, col, **kw)
+        y += h + 26
     return im
 
+
+def section_scene(spec, fonts, heading, rows):
+    """rows: list of (english, farsi, english_size). Drawn in one card under a heading tab."""
+    im, d = frame(spec, fonts)
+    hf = ImageFont.truetype(fonts["en_bold"], 54)
+    blocks, total = [], 0
+    for en, fa, size in rows:
+        ef, el, elh = fit(d, en, fonts["en_bold"] if size >= 56 else fonts["en"], size, 30, INNER, 400, 1.3)
+        ff, fl, flh = fit(d, fa, fonts["fa"], int(size * 0.85), 26, INNER, 300, 1.55, **RTL_FA)
+        bh = len(el) * elh + 12 + len(fl) * flh
+        blocks.append((ef, el, elh, ff, fl, flh, bh))
+        total += bh
+    gap = 56
+    card_h = total + gap * (len(blocks) - 1) + 190
+    y0 = max(300, (H - card_h) // 2 - 40)
+    d.rounded_rectangle([X0, y0, X1, y0 + card_h], 36, fill=CREAM + (CARD_ALPHA,), outline=GOLD + (255,), width=4)
+    hw = d.textlength(heading, font=hf)
+    d.rounded_rectangle([(W - hw) / 2 - 44, y0 - 44, (W + hw) / 2 + 44, y0 + 44], 44, fill=NAVY + (235,), outline=GOLD + (255,), width=3)
+    d.text(((W - hw) / 2, y0 - 34), heading, font=hf, fill=(240, 205, 120))
+    y = y0 + 100
+    for i, (ef, el, elh, ff, fl, flh, bh) in enumerate(blocks):
+        y = centred(d, y, el, ef, elh, INK)
+        y = centred(d, y + 12, fl, ff, flh, INK, **RTL_FA)
+        if i < len(blocks) - 1:
+            d.line([(W / 2 - 60, y + gap / 2 - 4), (W / 2 + 60, y + gap / 2 - 4)], fill=GOLD + (255,), width=3)
+            y += gap
+    return im
+
+
+def scenes(spec, fonts):
+    out = [verse_scene(spec, fonts)]
+    if spec.get("core"):
+        c = spec["core"]
+        out.append(section_scene(spec, fonts, "Core Meaning", [(c["en"], c["fa"], 64)]))
+        out.append(section_scene(spec, fonts, "Key Insights",
+                                 [(f"{r['title']}: {r['en']}", r["fa"], 52) for r in spec["insights"]]))
+        out.append(section_scene(spec, fonts, "Lessons for Daily Life",
+                                 [(f"{i}. {r['en']}", r["fa"], 52) for i, r in enumerate(spec["lessons"], 1)]))
+        e = spec["essence"]
+        out.append(section_scene(spec, fonts, "In Essence",
+                                 [(e["en"], e["fa"], 60), (e["question"], e["question_fa"], 48)]))
+    return out
+
+
 def main():
-    spec = json.load(open(sys.argv[1])); out = sys.argv[2]
-    wd = os.path.dirname(os.path.abspath(out)); fonts = spec["fonts"]
+    spec = json.load(open(sys.argv[1]))
+    out = sys.argv[2]
+    wd = os.path.dirname(os.path.abspath(out))
+    fonts = spec["fonts"]
     bg = Image.open(spec["bg_image"]).convert("RGB")
     s = max(W * 1.12 / bg.width, H * 1.12 / bg.height)
     bg = bg.resize((int(bg.width * s), int(bg.height * s)), Image.LANCZOS)
-    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(1.2))).enhance(0.85)
-    bgp = f"{wd}/_bg.png"; bg.save(bgp)
-    cp = {"all": f"{wd}/_card_all.png"}
-    card(spec, fonts).save(cp["all"])
+    bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(2.5))).enhance(0.92)
+    tag = os.path.splitext(os.path.basename(out))[0]
+    bgp = f"{wd}/_bg_{tag}.png"
+    bg.save(bgp)
+    imgs = scenes(spec, fonts)
+    paths = []
+    for i, im in enumerate(imgs):
+        p = f"{wd}/_scene_{tag}_{i}.png"
+        im.save(p)
+        paths.append(p)
+
     lead, gap, tail = 1.0, 0.8, 2.0
     da, de = dur(spec["ar_audio"]), dur(spec["en_audio"])
-    t_en = lead + da + gap / 2; total = lead + da + gap + de + tail
+    audio_total = lead + da + gap + de + tail
+    if len(paths) == 1:
+        times = [(0, audio_total)]
+        total = audio_total
+    else:
+        t_v = max(0.5 * audio_total, 12.0)
+        each = max((audio_total - t_v) / (len(paths) - 1), 6.0)
+        total = t_v + each * (len(paths) - 1)
+        times = [(0, t_v)] + [(t_v + i * each, t_v + (i + 1) * each) for i in range(len(paths) - 1)]
+
     bw, bh = bg.size
-    fc = (f"[0:v]scale={bw}:{bh},zoompan=z='min(1+0.00025*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
-          f":d={int(total*30)+30}:s={W}x{H}:fps=30[b];"
-          f"[1:v]format=rgba,fade=in:st=0.3:d=0.8:alpha=1[ca];"
-          f"[b][ca]overlay,format=yuv420p[v];"
-          f"[2:a]adelay={int(lead*1000)}:all=1[a1];[3:a]adelay={int((lead+da+gap)*1000)}:all=1[a2];"
-          f"[4:a]volume=0.12,afade=in:d=1.5,afade=out:st={total-2.5:.2f}:d=2.5[bed];"
-          f"[a1][a2][bed]amix=inputs=3:normalize=0:duration=longest,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.5[a]")
-    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error",
-           "-loop", "1", "-i", bgp, "-loop", "1", "-i", cp["all"],
-           "-i", spec["ar_audio"], "-i", spec["en_audio"], "-stream_loop", "-1", "-i", spec["bed_audio"],
-           "-filter_complex", fc, "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
-           "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-profile:v", "high", "-level", "4.1",
-           "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out]
+    fc = [f"[0:v]scale={bw}:{bh},zoompan=z='min(1+0.00025*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+          f":d={int(total * 30) + 30}:s={W}x{H}:fps=30[b0]"]
+    last = "b0"
+    for i, (a, b) in enumerate(times):
+        fin = 0.3 if i == 0 else a
+        fo = f",fade=out:st={b - 0.5:.2f}:d=0.5:alpha=1" if i < len(times) - 1 else ""
+        fc.append(f"[{i + 1}:v]format=rgba,fade=in:st={fin:.2f}:d=0.6:alpha=1{fo}[s{i}]")
+        fc.append(f"[{last}][s{i}]overlay=enable='between(t,{max(a - 0.01, 0):.2f},{b:.2f})'[b{i + 1}]")
+        last = f"b{i + 1}"
+    fc.append(f"[{last}]format=yuv420p[v]")
+    n = len(paths) + 1
+    fc.append(f"[{n}:a]adelay={int(lead * 1000)}:all=1[a1]")
+    fc.append(f"[{n + 1}:a]adelay={int((lead + da + gap) * 1000)}:all=1[a2]")
+    fc.append(f"[{n + 2}:a]volume=0.12,afade=in:d=1.5,afade=out:st={total - 2.5:.2f}:d=2.5[bed]")
+    fc.append(f"[a1][a2][bed]amix=inputs=3:normalize=0:duration=longest,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.5[a]")
+
+    cmd = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-loop", "1", "-i", bgp]
+    for p in paths:
+        cmd += ["-loop", "1", "-i", p]
+    cmd += ["-i", spec["ar_audio"], "-i", spec["en_audio"], "-stream_loop", "-1", "-i", spec["bed_audio"],
+            "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-profile:v", "high", "-level", "4.1",
+            "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
-    for p in [bgp] + list(cp.values()): os.remove(p)
-    print(out, round(total, 1), "s")
+    for p in [bgp] + paths:
+        os.remove(p)
+    print(out, round(total, 1), "s", [(round(a, 1), round(b, 1)) for a, b in times])
+
 
 if __name__ == "__main__":
     main()

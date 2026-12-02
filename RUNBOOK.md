@@ -1,0 +1,60 @@
+# Daily reel run (@verses.of.wisdom)
+
+Two reels a day. From 3 Dec 2026 the daily order (Perth) is: reel 12:30, carousel 15:00, reel 18:00, carousel 21:00.
+Slot A = the 12:30 reel (the day's 1st verse), slot B = the 18:00 reel (the day's 3rd verse). Review the schedule with data around 2 Jan 2027 (Davood asked for a one-month assessment).
+Each run builds and publishes ONE reel. Davood approved the format on 2 Dec 2026.
+
+## 1. Pick the verse
+- Open `/mnt/project-files/sequence/quran-sequence.md` (shared with the carousel thread; it is the source of truth).
+- Each day takes 4 verses in posting order: reel, carousel, reel, carousel.
+- Slot A takes the day's 1st verse, slot B the 3rd. If the tracker already lists a reel line for this slot, use it. Otherwise claim it: add `- S:V | reel | reel thread | <date> 12:30 AWST` (or 18:00) under "Claimed, not yet published" and update "Next free verse". Never take a verse already claimed or published. Re-read the file about 10 s after writing it (network mount).
+
+## 2. Text
+Write `texts/S-VVV.json` with `{"arabic","english","farsi"}`:
+- Arabic: Uthmani with full diacritics but NO pause marks (ۖ ۗ ۚ etc.) and NO dagger alif (write ذَلِكَ, هَؤُلَاءِ). Pause marks render as boxes.
+- English: Sahih International, exactly (Ibrahim Walk reads this translation).
+- Farsi: Fooladvand, with Persian ک and ی.
+- If the carousel thread already built this verse, copy its checked text from the Canva design (read-design). If tanzil.net is reachable, take the texts from there. Otherwise type them with great care.
+
+## 3. Build
+```
+python3 -I tools/build_verse.py S V texts/S-VVV.json reels/S-VVV.mp4 <scratch dir>
+```
+It fetches Alafasy (verses.quran.com) and the Alafasy + Ibrahim Walk surah file (download.quranicaudio.com), locates the verse by cross-correlation, cuts Arabic then English, picks Pixabay scenery ($PIXABAY_API_KEY) and a background sound from the repo root, and renders 1080x1920 H.264/AAC.
+- If it prints `ALIGNMENT UNSURE`, do not publish. Tell Davood in one short message.
+- Look at a frame (ffmpeg -ss 5 ... -frames:v 1) before publishing: text must fit inside the cards.
+- Also save a cover JPEG: `ffmpeg -ss 3 -i reels/S-VVV.mp4 -frames:v 1 -q:v 3 reels/S-VVV.jpg`.
+- Never commit raw recitation audio (Quran Foundation terms). Only the finished mp4/jpg go in the repo.
+
+## 4. Push and wait for Pages
+`git add reels texts && git commit && git -c push.negotiate=true push origin main`.
+GitHub Pages redeploys in 1 to 2 minutes. Check via `gh api repos/DaveMos0/verses-reels/pages/builds/latest` if allowed; otherwise wait about 2 minutes after the push. Public URL: `https://davemos0.github.io/verses-reels/reels/S-VVV.mp4`.
+
+## 5. Publish (Windsor, connector `instagram`, account 17841414555876447)
+- `execute_action` action `create_video_post` with `video_url`, `cover_url` (the jpg URL), `share_to_feed: true` and the caption. Argument name is `account`.
+- Call it ONCE. Timeouts and "Application request limit reached" errors still publish. NEVER retry. Check later with get_data instead.
+- Then `create_story` ONCE with `image_url` = the jpg URL.
+- If a permission check blocks the publish, do not retry or work around it; tell Davood in one short message.
+
+Caption format:
+```
+<one-line hook>
+
+"<Sahih International text>" (Qur'an S:V)
+
+«<Fooladvand text>» (ترجمه فولادوند)
+
+<one or two short sentences on the meaning>
+
+Save this and share it with someone who needs it today.
+
+Recitation: Mishary Rashid Alafasy. English reading: Ibrahim Walk (Sahih International). Audio via Quran Foundation.
+
+#QuranWisdom #SurahAlBaqarah #VersesOfWisdom #IslamicReminder #QuranVerses #<topical> #Islam #Muslim #قرآن #قران #حکمت #خودشناسی #معرفت
+```
+(Change #SurahAlBaqarah to the current surah.)
+
+## 6. Record
+- Move the tracker line to "Published" with the media id; update "Last published".
+- Update `/tmp/claude/memory/team/silo/reel-automation-research.md` progress line if memory is available.
+- Reply to Davood only if something failed; otherwise stay quiet.
