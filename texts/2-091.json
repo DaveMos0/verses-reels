@@ -1,0 +1,46 @@
+{
+ "arabic": "وَإِذَا قِيلَ لَهُمْ آمِنُوا بِمَا أَنْزَلَ اللَّهُ قَالُوا نُؤْمِنُ بِمَا أُنْزِلَ عَلَيْنَا وَيَكْفُرُونَ بِمَا وَرَاءَهُ وَهُوَ الْحَقُّ مُصَدِّقًا لِمَا مَعَهُمْ قُلْ فَلِمَ تَقْتُلُونَ أَنْبِيَاءَ اللَّهِ مِنْ قَبْلُ إِنْ كُنْتُمْ مُؤْمِنِينَ",
+ "english": "And when it is said to them, \"Believe in what Allah has revealed,\" they say, \"We believe [only] in what was revealed to us.\" And they disbelieve in what came after it, while it is the truth confirming that which is with them. Say, \"Then why did you kill the prophets of Allah before, if you are [indeed] believers?\"",
+ "farsi": "و چون بدیشان گفته شود: «به آنچه خدا نازل کرده ایمان بیاورید»، می‌گویند: «ما به آنچه بر [پیامبر] خودمان نازل شده ایمان می‌آوریم.» و غیر آن را، در حالی که کاملاً حق است و آنچه را که با آنان است تصدیق می‌کند، انکار می‌کنند. بگو: «اگر مؤمن بودید، پس چرا پیش از این پیامبران خدا را می‌کشتید؟»",
+ "core": {
+  "en": "Truth is truth, whoever brings it.",
+  "fa": "حق، حق است؛ از هر که باشد."
+ },
+ "insights": [
+  {
+   "title": "Only ours",
+   "en": "They accepted only their own share.",
+   "fa": "فقط مال ما: تنها سهم خود را پذیرفتند."
+  },
+  {
+   "title": "It confirmed them",
+   "en": "The new message matched their own.",
+   "fa": "تأیید کننده: پیام تازه با کتاب خودشان همخوان بود."
+  },
+  {
+   "title": "Claims need proof",
+   "en": "Their deeds betrayed their words.",
+   "fa": "ادعا دلیل می‌خواهد: کردارشان گفتارشان را رد کرد."
+  }
+ ],
+ "lessons": [
+  {
+   "en": "Don't reject truth for its source.",
+   "fa": "حق را به خاطر گوینده‌اش رد نکن."
+  },
+  {
+   "en": "Let your actions match your claims.",
+   "fa": "کردارت را با ادعایت یکی کن."
+  },
+  {
+   "en": "Keep an open, humble heart.",
+   "fa": "دلی باز و فروتن داشته باش."
+  }
+ ],
+ "essence": {
+  "en": "Faith is proven by what we do.",
+  "fa": "ایمان با کردار ثابت می‌شود.",
+  "question": "Do your actions match your beliefs?",
+  "question_fa": "آیا کردارت با باورت یکی است؟"
+ }
+}

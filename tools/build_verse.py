@@ -14,7 +14,11 @@ SR = 2000
 QUERIES = ["golden hour mountains", "sunset lake reflection", "sunrise valley mist",
            "desert dunes sunset", "golden sunset sea", "mountain lake sunset",
            "sunset hills landscape", "sunrise river", "golden field sunset", "mountain sunrise clouds"]
-AVOID = {"woman", "man", "girl", "boy", "people", "person", "portrait", "car", "couple", "child", "silhouette", "bikini", "leaves", "leaf", "flower", "macro", "animal", "dog", "horse", "fox", "rabbit", "bird", "swan", "cat", "female", "male", "kid"}
+AVOID = {"woman", "man", "girl", "boy", "people", "person", "portrait", "car", "couple", "child", "silhouette", "bikini", "leaves", "leaf", "flower", "macro", "animal", "dog", "horse", "fox", "rabbit", "bird", "swan", "cat", "female", "male", "kid",
+         # no human or religious figures, idols or AI fantasy art (8268598 showed a robed figure)
+         "jesus", "christ", "god", "religion", "religious", "prophet", "monk", "priest", "angel", "figure", "statue",
+         "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven"}
+BLOCK_IDS = {8268598, 9729987}  # both showed people despite tags
 
 def get(url, path):
     if not os.path.exists(path):
@@ -62,7 +66,7 @@ def main():
     url = "https://pixabay.com/api/?" + urllib.parse.urlencode({"key": os.environ["PIXABAY_API_KEY"], "q": q,
         "image_type": "photo", "category": "nature", "orientation": "vertical", "safesearch": "true", "per_page": 50, "min_height": 1200})
     hits = [h for h in json.load(urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30))["hits"]
-            if not (set(t.strip() for t in h["tags"].split(",")) & AVOID)]
+            if h["id"] not in BLOCK_IDS and not (set(t.strip() for t in h["tags"].split(",")) & AVOID)]
     h = hits[rnd.randrange(min(len(hits), 30))]
     bg = get(h["largeImageURL"], f"{wd}/bg_{h['id']}.jpg")
     beds = sorted(f for f in os.listdir(REPO) if f.endswith(".mp3"))

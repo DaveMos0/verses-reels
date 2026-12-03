@@ -23,7 +23,7 @@ python3 -I tools/build_verse.py S V texts/S-VVV.json reels/S-VVV.mp4 <scratch di
 ```
 It fetches Alafasy (verses.quran.com) and the Alafasy + Ibrahim Walk surah file (download.quranicaudio.com), locates the verse by cross-correlation, cuts Arabic then English, picks Pixabay scenery ($PIXABAY_API_KEY) and a background sound from the repo root, and renders 1080x1920 H.264/AAC.
 - If it prints `ALIGNMENT UNSURE`, do not publish. Tell Davood in one short message.
-- Look at a frame (ffmpeg -ss 5 ... -frames:v 1) before publishing: text must fit inside the cards.
+- Look at frames (ffmpeg -ss 5 ... -frames:v 1) before publishing: text must fit inside the cards, and the scenery must show NO people, figures, statues or religious imagery. If it does, add the Pixabay id to BLOCK_IDS in build_verse.py and rebuild.
 - Also save a cover JPEG: `ffmpeg -ss 3 -i reels/S-VVV.mp4 -frames:v 1 -q:v 3 reels/S-VVV.jpg`.
 - Never commit raw recitation audio (Quran Foundation terms). Only the finished mp4/jpg go in the repo.
 
