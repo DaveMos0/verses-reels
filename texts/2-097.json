@@ -1,0 +1,46 @@
+{
+ "arabic": "قُلْ مَنْ كَانَ عَدُوًّا لِجِبْرِيلَ فَإِنَّهُ نَزَّلَهُ عَلَى قَلْبِكَ بِإِذْنِ اللَّهِ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ وَهُدًى وَبُشْرَى لِلْمُؤْمِنِينَ",
+ "english": "Say, \"Whoever is an enemy to Gabriel - it is [none but] he who has brought it [i.e., the Qur'an] down upon your heart, [O Muhammad], by permission of Allah, confirming that which was before it and as guidance and good tidings for the believers.\"",
+ "farsi": "بگو: «کسی که دشمن جبرئیل است [در واقع دشمن خداست]؛ چرا که او به فرمان خدا، قرآن را بر قلبت نازل کرده است، در حالی که مؤید [کتابهای آسمانی] پیش از آن، و هدایت و بشارتی برای مؤمنان است.»",
+ "core": {
+  "en": "The message is guidance and good news.",
+  "fa": "این پیام، هدایت و بشارت است."
+ },
+ "insights": [
+  {
+   "title": "By Allah's permission",
+   "en": "Gabriel only carried what Allah sent.",
+   "fa": "به اذن خدا: جبرئیل تنها رساننده پیام خداست."
+  },
+  {
+   "title": "Sent to the heart",
+   "en": "The Qur'an speaks to the heart.",
+   "fa": "نازل بر دل: قرآن با دل سخن می‌گوید."
+  },
+  {
+   "title": "Continuity",
+   "en": "It confirms the revelations before it.",
+   "fa": "پیوستگی: کتابهای پیشین را تصدیق می‌کند."
+  }
+ ],
+ "lessons": [
+  {
+   "en": "Judge the message, not the messenger.",
+   "fa": "پیام را بسنج، نه پیام‌رسان را."
+  },
+  {
+   "en": "Open your heart to the Qur'an.",
+   "fa": "دلت را به روی قرآن بگشا."
+  },
+  {
+   "en": "Read it for guidance and hope.",
+   "fa": "آن را برای هدایت و امید بخوان."
+  }
+ ],
+ "essence": {
+  "en": "The Qur'an brings guidance and hope.",
+  "fa": "قرآن هدایت و امید می‌آورد.",
+  "question": "Where do you need guidance today?",
+  "question_fa": "امروز در کجا به هدایت نیاز داری؟"
+ }
+}
