@@ -1,0 +1,46 @@
+{
+ "arabic": "وَلَمَّا جَاءَهُمْ رَسُولٌ مِنْ عِنْدِ اللَّهِ مُصَدِّقٌ لِمَا مَعَهُمْ نَبَذَ فَرِيقٌ مِنَ الَّذِينَ أُوتُوا الْكِتَابَ كِتَابَ اللَّهِ وَرَاءَ ظُهُورِهِمْ كَأَنَّهُمْ لَا يَعْلَمُونَ",
+ "english": "And when a messenger from Allah came to them confirming that which was with them, a party of those who had been given the Scripture threw the Scripture of Allah behind their backs as if they did not know [what it contained].",
+ "farsi": "و هنگامی که فرستاده‌ای از جانب خدا برایشان آمد که آنچه را با آنان بود تصدیق داشت، گروهی از اهل کتاب، کتاب خدا را پشت سر افکندند، چنانکه گویی [از آن هیچ] نمی‌دانند.",
+ "core": {
+  "en": "Don't throw guidance behind your back.",
+  "fa": "هدایت را پشت سر نینداز."
+ },
+ "insights": [
+  {
+   "title": "It confirmed them",
+   "en": "The messenger matched their own book.",
+   "fa": "تأیید کننده: پیامبر با کتاب خودشان همخوان بود."
+  },
+  {
+   "title": "Thrown behind",
+   "en": "They cast it aside on purpose.",
+   "fa": "پشت سر افکندند: آگاهانه آن را کنار گذاشتند."
+  },
+  {
+   "title": "Pretending not to know",
+   "en": "Ignoring truth doesn't erase it.",
+   "fa": "تظاهر به ندانستن: نادیده گرفتن، حق را پاک نمی‌کند."
+  }
+ ],
+ "lessons": [
+  {
+   "en": "Keep the Qur'an in front of you.",
+   "fa": "قرآن را پیش رویت نگه دار."
+  },
+  {
+   "en": "Be honest about what you know.",
+   "fa": "با آنچه می‌دانی صادق باش."
+  },
+  {
+   "en": "Return to guidance you set aside.",
+   "fa": "به هدایتی که کنار گذاشتی بازگرد."
+  }
+ ],
+ "essence": {
+  "en": "Knowledge is a trust, not a burden to drop.",
+  "fa": "دانش امانت است، نه باری برای انداختن.",
+  "question": "What guidance have you put aside?",
+  "question_fa": "کدام هدایت را کنار گذاشته‌ای؟"
+ }
+}
