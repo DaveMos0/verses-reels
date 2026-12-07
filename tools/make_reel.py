@@ -156,7 +156,7 @@ def main():
         im.save(p)
         paths.append(p)
 
-    lead, gap, tail = 1.0, 0.8, 2.0
+    lead, gap, tail = 0.3, 0.8, 2.0   # 7 Dec review: 58-77% skip in first 3 s, so recitation starts almost at once
     da, de = dur(spec["ar_audio"]), dur(spec["en_audio"])
     audio_total = lead + da + gap + de + tail
     if len(paths) == 1:
@@ -173,7 +173,7 @@ def main():
           f":d={int(total * 30) + 30}:s={W}x{H}:fps=30[b0]"]
     last = "b0"
     for i, (a, b) in enumerate(times):
-        fin = 0.3 if i == 0 else a
+        fin = 0.0 if i == 0 else a
         fo = f",fade=out:st={b - 0.5:.2f}:d=0.5:alpha=1" if i < len(times) - 1 else ""
         fc.append(f"[{i + 1}:v]format=rgba,fade=in:st={fin:.2f}:d=0.6:alpha=1{fo}[s{i}]")
         fc.append(f"[{last}][s{i}]overlay=enable='between(t,{max(a - 0.01, 0):.2f},{b:.2f})'[b{i + 1}]")
