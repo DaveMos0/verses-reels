@@ -26,6 +26,7 @@ It fetches Alafasy (verses.quran.com) and the Alafasy + Ibrahim Walk surah file 
 - Look at frames (ffmpeg -ss 5 ... -frames:v 1) before publishing: text must fit inside the cards, and the scenery must show NO people, figures, statues or religious imagery. If it does, add the Pixabay id to BLOCK_IDS in build_verse.py and rebuild.
 - Also save a cover JPEG: `ffmpeg -ss 3 -i reels/S-VVV.mp4 -frames:v 1 -q:v 3 reels/S-VVV.jpg`.
 - Never commit raw recitation audio (Quran Foundation terms). Only the finished mp4/jpg go in the repo.
+- Weekly review log: /mnt/project-files/reports/weekly-learnings.md. 7 Dec: recitation starts at 0.3 s to cut first-3-second skips; keep "you" question hooks.
 
 ## 4. Push and wait for Pages
 `git add reels texts && git commit && git -c push.negotiate=true push origin main`.
