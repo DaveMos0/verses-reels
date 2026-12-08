@@ -7,7 +7,7 @@ Each run publishes ONE reel, then pre-builds the next day's reel. Davood approve
 ## 1. Pick the verse
 - Open `/mnt/project-files/sequence/quran-sequence.md` (shared with the carousel thread; it is the source of truth).
 - Each day takes 2 verses in posting order: reel, carousel.
-- Before publishing, check the tracker: the verse before the reel's verse must already be under "Published" (a long verse can go out as several carousel parts, e.g. 2:102 in three parts on 9-10 Dec). If it is not, hold the reel and publish it once that verse is out, so posting order stays verse order.
+- Before publishing, check the tracker: the verse before the reel's verse must already be under "Published" (a long verse can go out as several carousel parts, e.g. 2:102 in three parts on 9-10 Dec). If it is not, hold the reel, set a send_later reminder for 30 minutes later to check again, and publish once that verse is out, so posting order stays verse order.
 - The reel takes the day's 1st verse. If the tracker already lists a reel line for this day, use it. Otherwise claim it: add `- S:V | reel | reel thread | <date> 18:00 AWST` under "Claimed, not yet published" and update "Next free verse". Never take a verse already claimed or published. Re-read the file about 10 s after writing it (network mount).
 
 ## 2. Text
