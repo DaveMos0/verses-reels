@@ -1,14 +1,14 @@
 # Daily reel run (@verses.of.wisdom)
 
-One reel a day. From 4 Dec 2026 (Davood) the daily order (Perth) is: reel 18:00, carousel 21:00, story after each. Each day takes 2 verses; the reel takes the day's 1st verse. (2 to 3 Dec ran two reels and two carousels a day.)
+Two reels a day. From 11 Dec 2026 (Davood) the daily order (Perth) is: reel 12:00, reel 18:00, carousel 21:00, story after each. Each day takes 3 verses: 1st = 12:00 reel, 2nd = 18:00 reel, 3rd = carousel. Compare reach per reel after a week (around 18 Dec) to decide on a third reel. (4 to 10 Dec ran one reel at 18:00; 2 to 3 Dec ran two reels and two carousels.)
 Review the schedule with data around 2 Jan 2027 (Davood asked for a one-month assessment).
-Each run publishes ONE reel, then pre-builds the next day's reel. Davood approved the format on 2 Dec 2026.
+Each run (12:00 and 18:00 scheduled tasks) publishes ONE reel, then pre-builds the reel for the same slot tomorrow. Davood approved the format on 2 Dec 2026.
 
 ## 1. Pick the verse
 - Open `/mnt/project-files/sequence/quran-sequence.md` (shared with the carousel thread; it is the source of truth).
-- Each day takes 2 verses in posting order: reel, carousel.
+- Each day takes 3 verses in posting order: 12:00 reel, 18:00 reel, carousel.
 - Before publishing, check the tracker: the verse before the reel's verse must already be under "Published" (a long verse can go out as several carousel parts, e.g. 2:102 in three parts on 9-10 Dec). If it is not, hold the reel, set a send_later reminder for 30 minutes later to check again, and publish once that verse is out, so posting order stays verse order.
-- The reel takes the day's 1st verse. If the tracker already lists a reel line for this day, use it. Otherwise claim it: add `- S:V | reel | reel thread | <date> 18:00 AWST` under "Claimed, not yet published" and update "Next free verse". Never take a verse already claimed or published. Re-read the file about 10 s after writing it (network mount).
+- The 12:00 reel takes the day's 1st verse and the 18:00 reel the 2nd. If the tracker already lists a reel line for this slot, use it. Otherwise claim it: add `- S:V | reel | reel thread | <date> 12:00 or 18:00 AWST` under "Claimed, not yet published" and update "Next free verse". Never take a verse already claimed or published. Re-read the file about 10 s after writing it (network mount).
 
 ## 2. Text
 Write `texts/S-VVV.json` with `{"arabic","english","farsi"}`:

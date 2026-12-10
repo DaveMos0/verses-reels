@@ -1,0 +1,55 @@
+{
+ "arabic": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا أَوْ مِثْلِهَا أَلَمْ تَعْلَمْ أَنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+ "english": "We do not abrogate a verse or cause it to be forgotten except that We bring forth [one] better than it or similar to it. Do you not know that Allah is over all things competent?",
+ "farsi": "هر حکمی را نسخ کنیم یا آن را به [دست] فراموشی بسپاریم، بهتر از آن یا مانندش را می‌آوریم. مگر ندانستی که خدا بر هر کاری تواناست؟",
+ "core": {
+  "ar": "ما يغيّره الله يأتي بما هو خير منه أو مثله.",
+  "en": "When Allah replaces, He brings better.",
+  "fa": "آنچه خدا جایگزین کند، بهتر یا همانند می‌آورد."
+ },
+ "insights": [
+  {
+   "title": "Change with wisdom",
+   "ar": "تغيير بحكمة: كل تغيير من الله له حكمة.",
+   "en": "Every change from Allah has a purpose.",
+   "fa": "تغییر با حکمت: هر تغییری از سوی خدا هدفی دارد."
+  },
+  {
+   "title": "Better or equal",
+   "ar": "خير أو مثل: لا يأخذ الله شيئاً إلا ليعطي.",
+   "en": "Allah never takes without giving.",
+   "fa": "بهتر یا همانند: خدا چیزی نمی‌گیرد مگر آنکه ببخشد."
+  },
+  {
+   "title": "Power over all",
+   "ar": "القدرة الكاملة: الله على كل شيء قدير.",
+   "en": "Nothing is beyond His power.",
+   "fa": "توانایی کامل: هیچ چیز بیرون از قدرت او نیست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "ثق بالله حين تتغير الأحوال.",
+   "en": "Trust Allah when things change.",
+   "fa": "هنگام دگرگونی‌ها به خدا اعتماد کن."
+  },
+  {
+   "ar": "لا تحزن على ما فاتك.",
+   "en": "Don't grieve too long over a loss.",
+   "fa": "برای آنچه از دست رفت زیاد اندوه مخور."
+  },
+  {
+   "ar": "انتظر الخير في كل باب جديد.",
+   "en": "Look for the good in each new door.",
+   "fa": "در هر در تازه‌ای، خیر را جست‌وجو کن."
+  }
+ ],
+ "essence": {
+  "ar": "ما يأخذه الله منك يعوّضك عنه بخير منه.",
+  "en": "What Allah removes, He replaces with something better.",
+  "fa": "آنچه خدا از تو می‌گیرد، با بهتر از آن جبران می‌کند.",
+  "question": "What change are you finding hard to accept?",
+  "question_ar": "أي تغيير يصعب عليك قبوله؟",
+  "question_fa": "پذیرفتن کدام تغییر برایت سخت است؟"
+ }
+}
