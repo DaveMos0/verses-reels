@@ -95,27 +95,37 @@ def verse_scene(spec, fonts):
 
 
 def section_scene(spec, fonts, heading, rows):
-    """rows: list of (english, farsi, english_size). Drawn in one card under a heading tab."""
+    """rows: list of (arabic, english, farsi, english_size). Drawn in one card under a heading tab.
+    Davood 10 Dec 2026: commentary cards show Arabic, English and Farsi (Arabic first, as on the verse card)."""
     im, d = frame(spec, fonts)
     hf = ImageFont.truetype(fonts["en_bold"], 54)
+    has_ar = any(r[0] for r in rows)
+    scale = 0.86 if has_ar and len(rows) > 2 else 1.0
     blocks, total = [], 0
-    for en, fa, size in rows:
-        ef, el, elh = fit(d, en, fonts["en_bold"] if size >= 56 else fonts["en"], size, 30, INNER, 400, 1.3)
-        ff, fl, flh = fit(d, fa, fonts["fa"], int(size * 0.85), 26, INNER, 300, 1.55, **RTL_FA)
-        bh = len(el) * elh + 12 + len(fl) * flh
-        blocks.append((ef, el, elh, ff, fl, flh, bh))
+    for ar, en, fa, size in rows:
+        size = int(size * scale)
+        if ar:
+            af, al, alh = fit(d, ar, fonts.get("ar_text", fonts["en"]), int(size * 1.05), 28, INNER, 300, 1.45, **RTL_AR)
+        else:
+            af, al, alh = None, [], 0
+        ef, el, elh = fit(d, en, fonts["en_bold"] if size >= 56 else fonts["en"], size, 28, INNER, 400, 1.3)
+        ff, fl, flh = fit(d, fa, fonts["fa"], int(size * 0.85), 24, INNER, 300, 1.55, **RTL_FA)
+        bh = (len(al) * alh + 10 if al else 0) + len(el) * elh + 10 + len(fl) * flh
+        blocks.append((af, al, alh, ef, el, elh, ff, fl, flh, bh))
         total += bh
-    gap = 56
+    gap = 48 if has_ar else 56
     card_h = total + gap * (len(blocks) - 1) + 190
-    y0 = max(300, (H - card_h) // 2 - 40)
+    y0 = max(280, (H - card_h) // 2 - 40)
     d.rounded_rectangle([X0, y0, X1, y0 + card_h], 36, fill=CREAM + (CARD_ALPHA,), outline=GOLD + (255,), width=4)
     hw = d.textlength(heading, font=hf)
     d.rounded_rectangle([(W - hw) / 2 - 44, y0 - 44, (W + hw) / 2 + 44, y0 + 44], 44, fill=NAVY + (235,), outline=GOLD + (255,), width=3)
     d.text(((W - hw) / 2, y0 - 34), heading, font=hf, fill=(240, 205, 120))
     y = y0 + 100
-    for i, (ef, el, elh, ff, fl, flh, bh) in enumerate(blocks):
+    for i, (af, al, alh, ef, el, elh, ff, fl, flh, bh) in enumerate(blocks):
+        if al:
+            y = centred(d, y, al, af, alh, INK, **RTL_AR) + 10
         y = centred(d, y, el, ef, elh, INK)
-        y = centred(d, y + 12, fl, ff, flh, INK, **RTL_FA)
+        y = centred(d, y + 10, fl, ff, flh, INK, **RTL_FA)
         if i < len(blocks) - 1:
             d.line([(W / 2 - 60, y + gap / 2 - 4), (W / 2 + 60, y + gap / 2 - 4)], fill=GOLD + (255,), width=3)
             y += gap
@@ -126,14 +136,15 @@ def scenes(spec, fonts):
     out = [verse_scene(spec, fonts)]
     if spec.get("core"):
         c = spec["core"]
-        out.append(section_scene(spec, fonts, "Core Meaning", [(c["en"], c["fa"], 64)]))
+        out.append(section_scene(spec, fonts, "Core Meaning", [(c.get("ar"), c["en"], c["fa"], 64)]))
         out.append(section_scene(spec, fonts, "Key Insights",
-                                 [(f"{r['title']}: {r['en']}", r["fa"], 52) for r in spec["insights"]]))
+                                 [(r.get("ar"), f"{r['title']}: {r['en']}", r["fa"], 52) for r in spec["insights"]]))
         out.append(section_scene(spec, fonts, "Lessons for Daily Life",
-                                 [(f"{i}. {r['en']}", r["fa"], 52) for i, r in enumerate(spec["lessons"], 1)]))
+                                 [(r.get("ar"), f"{i}. {r['en']}", r["fa"], 52)
+                                  for i, r in enumerate(spec["lessons"], 1)]))
         e = spec["essence"]
         out.append(section_scene(spec, fonts, "In Essence",
-                                 [(e["en"], e["fa"], 60), (e["question"], e["question_fa"], 48)]))
+                                 [(e.get("ar"), e["en"], e["fa"], 60), (e.get("question_ar"), e["question"], e["question_fa"], 48)]))
     return out
 
 

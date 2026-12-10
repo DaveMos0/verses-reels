@@ -15,7 +15,7 @@ Write `texts/S-VVV.json` with `{"arabic","english","farsi"}`:
 - Arabic: Uthmani with full diacritics but NO pause marks (ۖ ۗ ۚ etc.) and NO dagger alif (write ذَلِكَ, هَؤُلَاءِ). Pause marks render as boxes.
 - English: Sahih International, exactly (Ibrahim Walk reads this translation).
 - Farsi: Fooladvand, with Persian ک and ی.
-- Also add the film scenes (Davood 2 Dec): `"core": {"en","fa"}`, `"insights": [{"title","en","fa"} x3]` (fa written as "عنوان: متن"), `"lessons": [{"en","fa"} x3]`, `"essence": {"en","fa","question","question_fa"}`. Keep each English line under about 35 characters and the Farsi just as short. See texts/2-083.json for the model. Write them in the same plain, warm voice as the carousels.
+- Also add the film scenes (Davood 2 Dec; Arabic added 10 Dec): `"core": {"ar","en","fa"}`, `"insights": [{"title","ar","en","fa"} x3]` (ar written as "عنوان: نص", fa as "عنوان: متن"), `"lessons": [{"ar","en","fa"} x3]`, `"essence": {"ar","en","fa","question","question_ar","question_fa"}`. The Arabic is plain Modern Standard Arabic with no numbers in front. Keep each English line under about 35 characters and the Arabic and Farsi just as short. See texts/2-105.json for the model. Write them in the same plain, warm voice as the carousels.
 - If the carousel thread already built this verse, copy its checked text from the Canva design (read-design). If tanzil.net is reachable, take the texts from there. Otherwise type them with great care.
 
 ## 3. Build
