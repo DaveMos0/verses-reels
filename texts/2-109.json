@@ -1,0 +1,55 @@
+{
+ "arabic": "وَدَّ كَثِيرٌ مِنْ أَهْلِ الْكِتَابِ لَوْ يَرُدُّونَكُمْ مِنْ بَعْدِ إِيمَانِكُمْ كُفَّارًا حَسَدًا مِنْ عِنْدِ أَنْفُسِهِمْ مِنْ بَعْدِ مَا تَبَيَّنَ لَهُمُ الْحَقُّ فَاعْفُوا وَاصْفَحُوا حَتَّى يَأْتِيَ اللَّهُ بِأَمْرِهِ إِنَّ اللَّهَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+ "english": "Many of the People of the Scripture wish they could turn you back to disbelief after you have believed, out of envy from themselves [even] after the truth has become clear to them. So pardon and overlook until Allah delivers His command. Indeed, Allah is over all things competent.",
+ "farsi": "بسیاری از اهل کتاب، پس از اینکه حق برایشان آشکار شد، از روی حسدی که در وجودشان بود، آرزو می‌کردند که شما را، بعد از ایمانتان، کافر گردانند. پس عفو کنید و درگذرید تا خدا فرمان خویش را بیاورد، که خدا بر هر کاری تواناست.",
+ "core": {
+  "ar": "قابل الحسد بالعفو، واترك الأمر لله.",
+  "en": "Meet envy with pardon and leave it to Allah.",
+  "fa": "حسادت را با گذشت پاسخ بده و کار را به خدا بسپار."
+ },
+ "insights": [
+  {
+   "title": "Envy blinds",
+   "ar": "الحسد يُعمي: يرون الحق ويتمنون زواله.",
+   "en": "They saw the truth yet wished it gone.",
+   "fa": "حسد کور می‌کند: حق را دیدند و نابودی‌اش را خواستند."
+  },
+  {
+   "title": "Pardon and overlook",
+   "ar": "اعفُ واصفح: الرد ليس بالمثل.",
+   "en": "The answer is not to hit back.",
+   "fa": "عفو کن و درگذر: پاسخ، مقابله به مثل نیست."
+  },
+  {
+   "title": "Allah's timing",
+   "ar": "توقيت الله: هو يأتي بأمره حين يشاء.",
+   "en": "Allah settles matters in His own time.",
+   "fa": "زمان‌بندی خدا: او در زمان خود کار را سامان می‌دهد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تدع حسد الناس يغيّر إيمانك.",
+   "en": "Don't let others' envy shake your faith.",
+   "fa": "نگذار حسادت دیگران ایمانت را تغییر دهد."
+  },
+  {
+   "ar": "اختر العفو بدل الانتقام.",
+   "en": "Choose pardon over revenge.",
+   "fa": "گذشت را به جای انتقام برگزین."
+  },
+  {
+   "ar": "اصبر وثق بأن الله قدير.",
+   "en": "Be patient; Allah is able.",
+   "fa": "صبر کن و بدان که خدا تواناست."
+  }
+ ],
+ "essence": {
+  "ar": "العفو قوة، والله يتولى ما بعده.",
+  "en": "Pardon is strength; Allah takes care of the rest.",
+  "fa": "گذشت قدرت است؛ بقیه را خدا سامان می‌دهد.",
+  "question": "Who do you need to pardon today?",
+  "question_ar": "من تحتاج أن تعفو عنه اليوم؟",
+  "question_fa": "امروز باید از چه کسی بگذری؟"
+ }
+}
