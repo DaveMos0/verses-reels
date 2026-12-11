@@ -1,0 +1,55 @@
+{
+ "arabic": "أَمْ تُرِيدُونَ أَنْ تَسْأَلُوا رَسُولَكُمْ كَمَا سُئِلَ مُوسَى مِنْ قَبْلُ وَمَنْ يَتَبَدَّلِ الْكُفْرَ بِالْإِيمَانِ فَقَدْ ضَلَّ سَوَاءَ السَّبِيلِ",
+ "english": "Or do you intend to ask your Messenger as Moses was asked before? And whoever exchanges faith for disbelief has certainly strayed from the soundness of the way.",
+ "farsi": "آیا می‌خواهید از پیامبر خود همان را بخواهید که پیش از این از موسی خواسته شد؟ و هر کس کفر را با ایمان عوض کند، مسلّماً از راه راست گمراه شده است.",
+ "core": {
+  "ar": "لا تجعل الأسئلة حجة لترك الإيمان.",
+  "en": "Don't let endless demands replace faith.",
+  "fa": "نگذار خواسته‌های بی‌پایان جای ایمان را بگیرد."
+ },
+ "insights": [
+  {
+   "title": "An old pattern",
+   "ar": "نمط قديم: طُلب من موسى الكثير من قبل.",
+   "en": "Moses' people asked for more and more.",
+   "fa": "الگویی کهنه: قوم موسی پیوسته بیشتر خواستند."
+  },
+  {
+   "title": "Questions or excuses",
+   "ar": "سؤال أم عذر: بعض الأسئلة هروب من الطاعة.",
+   "en": "Some questions are a way to avoid obeying.",
+   "fa": "پرسش یا بهانه: برخی پرسش‌ها راهی برای فرار از اطاعت است."
+  },
+  {
+   "title": "A bad exchange",
+   "ar": "تبديل خاسر: من باع الإيمان ضلّ الطريق.",
+   "en": "Trading faith away means losing the way.",
+   "fa": "معامله زیان‌بار: هر که ایمان را بفروشد راه را گم می‌کند."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اسأل لتفهم، لا لتتهرب.",
+   "en": "Ask to understand, not to escape.",
+   "fa": "بپرس تا بفهمی، نه تا فرار کنی."
+  },
+  {
+   "ar": "اعمل بما تعرفه الآن.",
+   "en": "Act on what you already know.",
+   "fa": "به آنچه اکنون می‌دانی عمل کن."
+  },
+  {
+   "ar": "احفظ إيمانك فهو أغلى ما تملك.",
+   "en": "Guard your faith above all else.",
+   "fa": "ایمانت را بیش از هر چیز پاس بدار."
+  }
+ ],
+ "essence": {
+  "ar": "الإيمان طريق مستقيم، فلا تستبدله بشيء.",
+  "en": "Faith is the straight way; never trade it for anything.",
+  "fa": "ایمان راه راست است؛ هرگز آن را با چیزی عوض نکن.",
+  "question": "Are your questions leading you closer or further away?",
+  "question_ar": "هل تقرّبك أسئلتك أم تبعدك؟",
+  "question_fa": "پرسش‌هایت تو را نزدیک‌تر می‌کند یا دورتر؟"
+ }
+}
