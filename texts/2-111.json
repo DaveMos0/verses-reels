@@ -1,0 +1,55 @@
+{
+ "arabic": "وَقَالُوا لَنْ يَدْخُلَ الْجَنَّةَ إِلَّا مَنْ كَانَ هُودًا أَوْ نَصَارَى تِلْكَ أَمَانِيُّهُمْ قُلْ هَاتُوا بُرْهَانَكُمْ إِنْ كُنْتُمْ صَادِقِينَ",
+ "english": "And they say, \"None will enter Paradise except one who is a Jew or a Christian.\" That is [merely] their wishful thinking. Say, \"Produce your proof, if you should be truthful.\"",
+ "farsi": "و گفتند: \"هرگز کسی جز یهودی یا ترسا به بهشت درنخواهد آمد.\" این آرزوهای [واهی] ایشان است. بگو: \"اگر راست می‌گویید، دلیل خود را بیاورید.\"",
+ "core": {
+  "ar": "الجنة لا تُنال بالأماني بل بالحق.",
+  "en": "Paradise isn't won by wishful thinking.",
+  "fa": "بهشت با آرزو به دست نمی‌آید، بلکه با حقیقت."
+ },
+ "insights": [
+  {
+   "title": "Claims are easy",
+   "ar": "الادعاء سهل: أي أحد يستطيع أن يدّعي.",
+   "en": "Anyone can say they are saved.",
+   "fa": "ادعا آسان است: هر کسی می‌تواند ادعا کند."
+  },
+  {
+   "title": "Mere wishes",
+   "ar": "مجرد أمانٍ: الرغبة ليست دليلاً.",
+   "en": "Wanting something doesn't make it true.",
+   "fa": "آرزوی صرف: خواستن، دلیل درستی نیست."
+  },
+  {
+   "title": "Bring your proof",
+   "ar": "هاتوا برهانكم: الحق يطلب الدليل.",
+   "en": "Truth asks for evidence.",
+   "fa": "دلیل بیاورید: حقیقت دلیل می‌خواهد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تتكل على النسب أو الاسم.",
+   "en": "Don't rely on labels or lineage.",
+   "fa": "به نام و نسب تکیه نکن."
+  },
+  {
+   "ar": "ابنِ إيمانك على علم.",
+   "en": "Build your faith on knowledge.",
+   "fa": "ایمانت را بر دانش بنا کن."
+  },
+  {
+   "ar": "اطلب الدليل قبل أن تصدّق.",
+   "en": "Ask for proof before you believe a claim.",
+   "fa": "پیش از پذیرفتن هر ادعا، دلیل بخواه."
+  }
+ ],
+ "essence": {
+  "ar": "الأماني لا تكفي، والحق يحتاج إلى برهان وعمل.",
+  "en": "Hopes aren't enough; truth needs proof and deeds.",
+  "fa": "آرزو کافی نیست؛ حقیقت دلیل و عمل می‌خواهد.",
+  "question": "What are you assuming without proof?",
+  "question_ar": "ما الذي تفترضه بلا دليل؟",
+  "question_fa": "چه چیزی را بی‌دلیل فرض کرده‌ای؟"
+ }
+}
