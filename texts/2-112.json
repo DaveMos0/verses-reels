@@ -1,0 +1,55 @@
+{
+ "arabic": "بَلَى مَنْ أَسْلَمَ وَجْهَهُ لِلَّهِ وَهُوَ مُحْسِنٌ فَلَهُ أَجْرُهُ عِنْدَ رَبِّهِ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ",
+ "english": "Yes [on the contrary], whoever submits his face in Islam to Allah while being a doer of good will have his reward with his Lord. And no fear will there be concerning them, nor will they grieve.",
+ "farsi": "آری، هر کس که خود را با تمام وجود، به خدا تسلیم کند و نیکوکار باشد، پس مزد وی پیش پروردگار اوست، و بیمی بر آنان نیست، و غمگین نخواهند شد.",
+ "core": {
+  "ar": "الطريق إلى الله تسليم وإحسان، لا ادعاء.",
+  "en": "The way to Allah is surrender and good deeds.",
+  "fa": "راه خدا تسلیم و نیکوکاری است، نه ادعا."
+ },
+ "insights": [
+  {
+   "title": "Whole surrender",
+   "ar": "تسليم كامل: أن تُسلم وجهك كله لله.",
+   "en": "Turning your whole self to Allah.",
+   "fa": "تسلیم کامل: تمام وجودت را به خدا بسپاری."
+  },
+  {
+   "title": "Doing good",
+   "ar": "الإحسان: أن يصدّق العملُ الإيمان.",
+   "en": "Faith shown in how you act.",
+   "fa": "نیکوکاری: ایمانی که در رفتار دیده شود."
+  },
+  {
+   "title": "No fear, no grief",
+   "ar": "لا خوف ولا حزن: هذا وعد الله لهم.",
+   "en": "Allah promises them peace.",
+   "fa": "نه بیم نه اندوه: خدا به آنان آرامش وعده داده است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "أسلم قلبك لله كل يوم.",
+   "en": "Give your heart to Allah each day.",
+   "fa": "هر روز دلت را به خدا بسپار."
+  },
+  {
+   "ar": "أتقن عملك وأحسن إلى الناس.",
+   "en": "Do your work well and be kind.",
+   "fa": "کارت را نیکو انجام بده و با مردم مهربان باش."
+  },
+  {
+   "ar": "اطلب الأجر من ربك وحده.",
+   "en": "Seek your reward from your Lord alone.",
+   "fa": "پاداشت را فقط از پروردگارت بخواه."
+  }
+ ],
+ "essence": {
+  "ar": "من أسلم لله وأحسن، وجد الأمان عند ربه.",
+  "en": "Surrender to Allah and do good, and you will find peace with Him.",
+  "fa": "خود را به خدا بسپار و نیکی کن تا نزد او آرامش بیابی.",
+  "question": "What worry could you hand over to Allah today?",
+  "question_ar": "أي همّ تستطيع أن تسلّمه لله اليوم؟",
+  "question_fa": "امروز کدام نگرانی را می‌توانی به خدا بسپاری؟"
+ }
+}

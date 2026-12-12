@@ -18,7 +18,7 @@ AVOID = {"woman", "man", "girl", "boy", "people", "person", "portrait", "car", "
          # no human or religious figures, idols or AI fantasy art (8268598 showed a robed figure)
          "jesus", "christ", "god", "religion", "religious", "prophet", "monk", "priest", "angel", "figure", "statue",
          "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven"}
-BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482}  # people despite tags, or branches too busy behind text
+BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350}  # people despite tags, or branches too busy behind text
 
 def get(url, path):
     if not os.path.exists(path):
