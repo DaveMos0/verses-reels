@@ -1,0 +1,55 @@
+{
+ "arabic": "وَمَنْ أَظْلَمُ مِمَّنْ مَنَعَ مَسَاجِدَ اللَّهِ أَنْ يُذْكَرَ فِيهَا اسْمُهُ وَسَعَى فِي خَرَابِهَا أُولَئِكَ مَا كَانَ لَهُمْ أَنْ يَدْخُلُوهَا إِلَّا خَائِفِينَ لَهُمْ فِي الدُّنْيَا خِزْيٌ وَلَهُمْ فِي الْآخِرَةِ عَذَابٌ عَظِيمٌ",
+ "english": "And who are more unjust than those who prevent the name of Allah from being mentioned in His mosques and strive toward their destruction. It is not for them to enter them except in fear. For them in this world is disgrace, and they will have in the Hereafter a great punishment.",
+ "farsi": "و کیست ستمکارتر از آن کس که نگذاشت نام خدا در مساجد وی برده شود و در ویرانی آنها کوشید؟ آنان حق ندارند جز ترسان و لرزان در آن [مکان]ها درآیند. در دنیا ایشان را خواری و در آخرت عذابی بزرگ است.",
+ "core": {
+  "ar": "المساجد بيوت الله، فاعمرها ولا تمنع ذكره.",
+  "en": "Mosques are Allah's houses; keep them alive.",
+  "fa": "مساجد خانه‌های خداست؛ آنها را آباد نگه دار."
+ },
+ "insights": [
+  {
+   "title": "A great wrong",
+   "ar": "ظلم عظيم: منع ذكر الله من أشد الظلم.",
+   "en": "Blocking Allah's remembrance is grave injustice.",
+   "fa": "ستمی بزرگ: بازداشتن از یاد خدا از بدترین ستم‌هاست."
+  },
+  {
+   "title": "Enter with awe",
+   "ar": "ادخلها بخشوع: بيوت الله لها هيبة.",
+   "en": "Allah's houses deserve reverence.",
+   "fa": "با فروتنی درآی: خانه‌های خدا شکوه دارند."
+  },
+  {
+   "title": "Both worlds",
+   "ar": "الدنيا والآخرة: للظلم عاقبة في الدارين.",
+   "en": "Wrongdoing has a cost here and hereafter.",
+   "fa": "دنیا و آخرت: ستم در هر دو جهان پیامد دارد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "زُر المسجد واذكر الله فيه.",
+   "en": "Visit the mosque and remember Allah there.",
+   "fa": "به مسجد برو و در آن خدا را یاد کن."
+  },
+  {
+   "ar": "ساعد في عمارة بيوت الله.",
+   "en": "Help look after Allah's houses.",
+   "fa": "در آبادانی خانه‌های خدا کمک کن."
+  },
+  {
+   "ar": "لا تكن سبباً في إبعاد الناس عن الذكر.",
+   "en": "Never turn people away from remembrance.",
+   "fa": "هرگز مردم را از یاد خدا دور نکن."
+  }
+ ],
+ "essence": {
+  "ar": "من عمر بيوت الله عمر قلبه.",
+  "en": "Fill Allah's houses with His name, and your heart fills too.",
+  "fa": "خانه‌های خدا را با نامش آباد کن تا دلت نیز آباد شود.",
+  "question": "When did you last sit in a mosque just to remember Him?",
+  "question_ar": "متى جلست آخر مرة في المسجد لتذكره فقط؟",
+  "question_fa": "آخرین بار کی فقط برای یاد او در مسجد نشستی؟"
+ }
+}
