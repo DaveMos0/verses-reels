@@ -1,0 +1,55 @@
+{
+ "arabic": "بَدِيعُ السَّمَاوَاتِ وَالْأَرْضِ وَإِذَا قَضَى أَمْرًا فَإِنَّمَا يَقُولُ لَهُ كُنْ فَيَكُونُ",
+ "english": "Originator of the heavens and the earth. When He decrees a matter, He only says to it, \"Be,\" and it is.",
+ "farsi": "[او] پدیدآورنده آسمان‌ها و زمین است، و چون به کاری اراده فرماید، فقط می‌گوید: \"موجود شو\"، پس [فوراً] موجود می‌شود.",
+ "core": {
+  "ar": "لا شيء صعب على الله.",
+  "en": "Nothing is hard for Allah.",
+  "fa": "هیچ چیز برای خدا دشوار نیست."
+ },
+ "insights": [
+  {
+   "title": "The Originator",
+   "ar": "البديع: خلق السماوات والأرض بلا مثال سابق.",
+   "en": "He made the heavens and earth from nothing.",
+   "fa": "پدیدآورنده: آسمان‌ها و زمین را بی‌نمونه آفرید."
+  },
+  {
+   "title": "Be, and it is",
+   "ar": "كن فيكون: أمره نافذ في لحظة.",
+   "en": "His command happens at once.",
+   "fa": "باش، پس می‌شود: فرمانش در دم انجام می‌شود."
+  },
+  {
+   "title": "Beyond our limits",
+   "ar": "فوق حدودنا: ما يستحيل علينا يسير عليه.",
+   "en": "What seems impossible to us is easy for Him.",
+   "fa": "فراتر از توان ما: آنچه برای ما ناممکن است برای او آسان است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تيأس من حلّ مشكلتك.",
+   "en": "Don't give up on your problem.",
+   "fa": "از حل مشکلت ناامید نشو."
+  },
+  {
+   "ar": "ادعُ الله بيقين.",
+   "en": "Pray with certainty.",
+   "fa": "با یقین دعا کن."
+  },
+  {
+   "ar": "تأمّل في خلق السماوات والأرض.",
+   "en": "Reflect on the sky and the earth.",
+   "fa": "در آفرینش آسمان و زمین بیندیش."
+  }
+ ],
+ "essence": {
+  "ar": "من قال للشيء كن فكان، قادر على تغيير حالك.",
+  "en": "The One who says \"Be\" can change your situation.",
+  "fa": "کسی که می‌گوید \"باش\" و می‌شود، می‌تواند حال تو را دگرگون کند.",
+  "question": "What have you stopped asking Allah for?",
+  "question_ar": "ما الذي توقفت عن سؤال الله إياه؟",
+  "question_fa": "دیگر چه چیزی را از خدا نمی‌خواهی؟"
+ }
+}
