@@ -1,0 +1,55 @@
+{
+ "arabic": "وَقَالَ الَّذِينَ لَا يَعْلَمُونَ لَوْلَا يُكَلِّمُنَا اللَّهُ أَوْ تَأْتِينَا آيَةٌ كَذَلِكَ قَالَ الَّذِينَ مِنْ قَبْلِهِمْ مِثْلَ قَوْلِهِمْ تَشَابَهَتْ قُلُوبُهُمْ قَدْ بَيَّنَّا الْآيَاتِ لِقَوْمٍ يُوقِنُونَ",
+ "english": "Those who do not know say, \"Why does Allah not speak to us or there come to us a sign?\" Thus spoke those before them like their words. Their hearts resemble each other. We have shown clearly the signs to a people who are certain [in faith].",
+ "farsi": "و کسانی که نمی‌دانند گفتند: \"چرا خدا با ما سخن نمی‌گوید، یا آیتی برای خود ما نمی‌آید؟\" کسانی که پیش از اینان بودند [نیز] مثل همین گفته ایشان را گفتند. دل‌هایشان به هم می‌ماند. ما نشانه‌ها را برای گروهی که یقین دارند نیک روشن گردانیده‌ایم.",
+ "core": {
+  "ar": "الآيات واضحة لمن في قلبه يقين.",
+  "en": "The signs are clear to a certain heart.",
+  "fa": "نشانه‌ها برای دل باایمان روشن است."
+ },
+ "insights": [
+  {
+   "title": "Always asking for more",
+   "ar": "طلب المزيد: يطلبون آية والآيات أمامهم.",
+   "en": "They ask for signs while signs surround them.",
+   "fa": "خواستن بیشتر: نشانه می‌خواهند در حالی که نشانه‌ها پیرامونشان است."
+  },
+  {
+   "title": "Hearts alike",
+   "ar": "تشابهت القلوب: العناد يتكرر عبر الزمن.",
+   "en": "The same stubbornness repeats across time.",
+   "fa": "دل‌های همانند: لجاجت در طول زمان تکرار می‌شود."
+  },
+  {
+   "title": "Certainty sees",
+   "ar": "اليقين يرى: من أيقن رأى الآيات.",
+   "en": "Those with certainty see the signs.",
+   "fa": "یقین می‌بیند: اهل یقین نشانه‌ها را می‌بینند."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لاحظ آيات الله في يومك.",
+   "en": "Notice Allah's signs in your day.",
+   "fa": "نشانه‌های خدا را در روزت ببین."
+  },
+  {
+   "ar": "لا تجعل إيمانك مشروطاً بمعجزة.",
+   "en": "Don't make faith wait for a miracle.",
+   "fa": "ایمانت را مشروط به معجزه نکن."
+  },
+  {
+   "ar": "قوِّ يقينك بالتدبر والذكر.",
+   "en": "Grow certainty through reflection and remembrance.",
+   "fa": "یقینت را با تدبر و ذکر قوی کن."
+  }
+ ],
+ "essence": {
+  "ar": "اليقين يفتح العين على آيات الله.",
+  "en": "Certainty opens your eyes to the signs already there.",
+  "fa": "یقین چشمت را به نشانه‌هایی که هست باز می‌کند.",
+  "question": "What sign have you been waiting for?",
+  "question_ar": "أي آية كنت تنتظرها؟",
+  "question_fa": "منتظر کدام نشانه بوده‌ای؟"
+ }
+}
