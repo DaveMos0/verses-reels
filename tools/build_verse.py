@@ -17,7 +17,9 @@ QUERIES = ["golden hour mountains", "sunset lake reflection", "sunrise valley mi
 AVOID = {"woman", "man", "girl", "boy", "people", "person", "portrait", "car", "couple", "child", "silhouette", "bikini", "leaves", "leaf", "flower", "macro", "animal", "dog", "horse", "fox", "rabbit", "bird", "swan", "cat", "female", "male", "kid",
          # no human or religious figures, idols or AI fantasy art (8268598 showed a robed figure)
          "jesus", "christ", "god", "religion", "religious", "prophet", "monk", "priest", "angel", "figure", "statue",
-         "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven"}
+         "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven",
+         # busy dark detail behind text (14 Dec review: branches, palms, pebbles)
+         "branch", "branches", "twigs", "palm", "palm tree", "palms", "pebbles", "stones", "rocks"}
 BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350, 5900903}  # people despite tags, or branches too busy behind text
 
 def get(url, path):
