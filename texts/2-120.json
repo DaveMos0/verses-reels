@@ -1,0 +1,55 @@
+{
+ "arabic": "وَلَنْ تَرْضَى عَنْكَ الْيَهُودُ وَلَا النَّصَارَى حَتَّى تَتَّبِعَ مِلَّتَهُمْ قُلْ إِنَّ هُدَى اللَّهِ هُوَ الْهُدَى وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُمْ بَعْدَ الَّذِي جَاءَكَ مِنَ الْعِلْمِ مَا لَكَ مِنَ اللَّهِ مِنْ وَلِيٍّ وَلَا نَصِيرٍ",
+ "english": "And never will the Jews or the Christians approve of you until you follow their religion. Say, \"Indeed, the guidance of Allah is the [only] guidance.\" If you were to follow their desires after what has come to you of knowledge, you would have against Allah no protector or helper.",
+ "farsi": "و هرگز یهودیان و ترسایان از تو راضی نمی‌شوند، مگر آنکه از کیش آنان پیروی کنی. بگو: \"در حقیقت، تنها هدایتِ خداست که هدایت [واقعی] است.\" و چنانچه پس از آن علمی که تو را حاصل شد، باز از هوس‌های آنان پیروی کنی، در برابر خدا سرور و یاوری نخواهی داشت.",
+ "core": {
+  "ar": "اتبع هدى الله لا رضا الناس.",
+  "en": "Follow Allah's guidance, not people's approval.",
+  "fa": "از هدایت خدا پیروی کن، نه از رضایت مردم."
+ },
+ "insights": [
+  {
+   "title": "Approval has a price",
+   "ar": "للرضا ثمن: بعض الرضا لا يُنال إلا بترك الحق.",
+   "en": "Some approval costs you the truth.",
+   "fa": "رضایت بهایی دارد: برخی رضایت‌ها به بهای رها کردن حق است."
+  },
+  {
+   "title": "One true guidance",
+   "ar": "الهدى الحق: هدى الله هو الهدى.",
+   "en": "Allah's guidance is the real guidance.",
+   "fa": "هدایت حقیقی: هدایت خدا همان هدایت است."
+  },
+  {
+   "title": "Knowledge brings duty",
+   "ar": "العلم مسؤولية: من علم الحق لا يتبع الهوى.",
+   "en": "Once you know, don't follow whims.",
+   "fa": "دانش مسئولیت است: وقتی دانستی، از هوس پیروی نکن."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تغيّر مبادئك لترضي أحداً.",
+   "en": "Don't bend your values to please anyone.",
+   "fa": "برای خشنودی کسی اصولت را تغییر نده."
+  },
+  {
+   "ar": "اجعل رضا الله غايتك.",
+   "en": "Make Allah's pleasure your aim.",
+   "fa": "خشنودی خدا را هدفت قرار بده."
+  },
+  {
+   "ar": "اعمل بما علمت من الحق.",
+   "en": "Live by the truth you know.",
+   "fa": "به حقی که می‌دانی عمل کن."
+  }
+ ],
+ "essence": {
+  "ar": "من طلب رضا الله كفاه الله الناس.",
+  "en": "Seek Allah's pleasure; people's approval can never be your guide.",
+  "fa": "خشنودی خدا را بجوی؛ رضایت مردم نمی‌تواند راهنمایت باشد.",
+  "question": "Whose approval is shaping your choices?",
+  "question_ar": "رضا من يوجّه قراراتك؟",
+  "question_fa": "رضایت چه کسی انتخاب‌هایت را شکل می‌دهد؟"
+ }
+}
