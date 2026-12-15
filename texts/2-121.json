@@ -1,0 +1,55 @@
+{
+ "arabic": "الَّذِينَ آتَيْنَاهُمُ الْكِتَابَ يَتْلُونَهُ حَقَّ تِلَاوَتِهِ أُولَئِكَ يُؤْمِنُونَ بِهِ وَمَنْ يَكْفُرْ بِهِ فَأُولَئِكَ هُمُ الْخَاسِرُونَ",
+ "english": "Those to whom We have given the Book recite it with its true recital. They [are the ones who] believe in it. And whoever disbelieves in it – it is they who are the losers.",
+ "farsi": "کسانی که کتاب [آسمانی] به آنان داده‌ایم، [و] آن را چنانکه باید می‌خوانند، ایشانند که بدان ایمان دارند. و کسانی که بدان کفر ورزند، همانانند که زیانکارانند.",
+ "core": {
+  "ar": "اقرأ القرآن حق تلاوته: بفهم وعمل.",
+  "en": "Read the Qur'an as it deserves: understand and live it.",
+  "fa": "قرآن را چنانکه باید بخوان: با فهم و عمل."
+ },
+ "insights": [
+  {
+   "title": "True recital",
+   "ar": "حق التلاوة: قراءة بتدبر لا بلسان فقط.",
+   "en": "Reading with reflection, not just the tongue.",
+   "fa": "تلاوت حقیقی: خواندن با تدبر، نه فقط با زبان."
+  },
+  {
+   "title": "Belief follows reading",
+   "ar": "الإيمان ثمرة التلاوة: من تدبر آمن.",
+   "en": "Real reading leads to real faith.",
+   "fa": "ایمان ثمره تلاوت است: هر که تدبر کند ایمان می‌آورد."
+  },
+  {
+   "title": "The real loss",
+   "ar": "الخسارة الحقيقية: أن تُعرض عن الكتاب.",
+   "en": "Turning away from the Book is the true loss.",
+   "fa": "زیان واقعی: روی گرداندن از کتاب خداست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اقرأ آية واحدة بتدبر كل يوم.",
+   "en": "Reflect on one verse each day.",
+   "fa": "هر روز در یک آیه تدبر کن."
+  },
+  {
+   "ar": "اسأل نفسك: ماذا تطلب مني هذه الآية؟",
+   "en": "Ask what the verse asks of you.",
+   "fa": "از خود بپرس: این آیه از من چه می‌خواهد؟"
+  },
+  {
+   "ar": "حوّل ما تقرأ إلى عمل.",
+   "en": "Turn what you read into action.",
+   "fa": "آنچه می‌خوانی را به عمل تبدیل کن."
+  }
+ ],
+ "essence": {
+  "ar": "التلاوة الحقة تغيّر صاحبها.",
+  "en": "True recitation changes the one who recites.",
+  "fa": "تلاوت حقیقی، خواننده را دگرگون می‌کند.",
+  "question": "Which verse has changed how you live?",
+  "question_ar": "أي آية غيّرت طريقة حياتك؟",
+  "question_fa": "کدام آیه شیوه زندگی‌ات را تغییر داده است؟"
+ }
+}
