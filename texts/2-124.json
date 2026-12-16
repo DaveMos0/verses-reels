@@ -1,0 +1,55 @@
+{
+ "arabic": "وَإِذِ ابْتَلَى إِبْرَاهِيمَ رَبُّهُ بِكَلِمَاتٍ فَأَتَمَّهُنَّ قَالَ إِنِّي جَاعِلُكَ لِلنَّاسِ إِمَامًا قَالَ وَمِنْ ذُرِّيَّتِي قَالَ لَا يَنَالُ عَهْدِي الظَّالِمِينَ",
+ "english": "And [mention, O Muhammad], when Abraham was tried by his Lord with commands and he fulfilled them. [Allah] said, \"Indeed, I will make you a leader for the people.\" [Abraham] said, \"And of my descendants?\" [Allah] said, \"My covenant does not include the wrongdoers.\"",
+ "farsi": "و چون ابراهیم را پروردگارش با کلماتی بیازمود، و وی آن همه را به انجام رسانید، [خدا به او] فرمود: «من تو را پیشوای مردم قرار دادم.» [ابراهیم] پرسید: «از دودمانم [چطور]؟» فرمود: «پیمان من به بیدادگران نمی‌رسد.»",
+ "core": {
+  "ar": "الإمامة تأتي بعد الابتلاء والوفاء، لا بالنسب.",
+  "en": "Leadership comes after tests fulfilled, not by family name.",
+  "fa": "پیشوایی پس از آزمون و وفاداری می‌آید، نه از راه نسب."
+ },
+ "insights": [
+  {
+   "title": "Tests come first",
+   "ar": "الابتلاء أولا: إبراهيم امتُحن قبل أن يُكرَّم.",
+   "en": "Abraham was tested before he was honoured.",
+   "fa": "آزمون اول است: ابراهیم پیش از آنکه گرامی شود آزموده شد."
+  },
+  {
+   "title": "Complete what you are given",
+   "ar": "أتمّ ما كُلّفت به: فأتمّهنّ، لا بعضهنّ.",
+   "en": "He fulfilled every command, not just the easy ones.",
+   "fa": "آنچه به تو سپرده شد را کامل کن: او همه را به انجام رساند، نه فقط آسان‌ها را."
+  },
+  {
+   "title": "Lineage is not a pass",
+   "ar": "النسب لا يكفي: عهد الله لا ينال الظالمين.",
+   "en": "Even a prophet's family is judged by its own deeds.",
+   "fa": "نسب کافی نیست: پیمان خدا به ستمکاران نمی‌رسد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "انظر إلى محنتك على أنها إعداد لا عقوبة.",
+   "en": "See your hardship as preparation, not punishment.",
+   "fa": "سختی‌ات را آمادگی ببین، نه مجازات."
+  },
+  {
+   "ar": "أكمل ما بدأته من خير.",
+   "en": "Finish the good you have started.",
+   "fa": "کار نیکی را که آغاز کرده‌ای تمام کن."
+  },
+  {
+   "ar": "لا تتكل على أصلك، بل على عملك.",
+   "en": "Rely on your deeds, not on where you come from.",
+   "fa": "به عملت تکیه کن، نه به اصل و نسبت."
+  }
+ ],
+ "essence": {
+  "ar": "من وفّى في الابتلاء رفعه الله.",
+  "en": "Whoever stays true through the test, Allah raises.",
+  "fa": "هر که در آزمون وفادار بماند، خدا او را بالا می‌برد.",
+  "question": "What test are you in right now?",
+  "question_ar": "ما الابتلاء الذي تمرّ به الآن؟",
+  "question_fa": "اکنون در چه آزمونی هستی؟"
+ }
+}
