@@ -1,0 +1,55 @@
+{
+ "arabic": "وَاتَّقُوا يَوْمًا لَا تَجْزِي نَفْسٌ عَنْ نَفْسٍ شَيْئًا وَلَا يُقْبَلُ مِنْهَا عَدْلٌ وَلَا تَنْفَعُهَا شَفَاعَةٌ وَلَا هُمْ يُنْصَرُونَ",
+ "english": "And fear a Day when no soul will suffice for another soul at all, and no compensation will be accepted from it, nor will any intercession benefit it, nor will they be aided.",
+ "farsi": "و بترسید از روزی که هیچ کس چیزی [از عذاب خدا] را از کسی دفع نمی‌کند، و نه بدل و عوضی از او پذیرفته شود، و نه او را میانجیگری سود بخشد، و نه یاری شوند.",
+ "core": {
+  "ar": "كل نفس تقف وحدها يوم القيامة، فاستعد اليوم.",
+  "en": "Every soul stands alone on that Day, so prepare today.",
+  "fa": "هر کس در آن روز تنها می‌ایستد، پس امروز آماده شو."
+ },
+ "insights": [
+  {
+   "title": "No one can carry you",
+   "ar": "لا أحد يحملك: لا تغني نفس عن نفس شيئا.",
+   "en": "No family, friend or status will answer for you.",
+   "fa": "کسی تو را حمل نمی‌کند: هیچ خانواده، دوست یا مقامی جای تو پاسخ نمی‌دهد."
+  },
+  {
+   "title": "No price can buy release",
+   "ar": "لا فدية تُقبل: المال لا ينفع ذلك اليوم.",
+   "en": "Wealth that works here has no value there.",
+   "fa": "هیچ بهایی پذیرفته نیست: ثروتی که اینجا کار می‌کند آنجا ارزشی ندارد."
+  },
+  {
+   "title": "Now is the time",
+   "ar": "الآن هو الوقت: العمل ممكن اليوم لا غدا.",
+   "en": "The verse is a warning given while there is still time to act.",
+   "fa": "اکنون وقت است: این آیه هشداری است تا هنوز فرصت عمل هست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "حاسب نفسك قبل أن تُحاسب.",
+   "en": "Take account of yourself before you are taken to account.",
+   "fa": "پیش از آنکه حسابرسی شوی، خود را حسابرسی کن."
+  },
+  {
+   "ar": "لا تؤجل التوبة اعتمادا على غيرك.",
+   "en": "Don't delay repentance, relying on others to save you.",
+   "fa": "توبه را به امید دیگران به تأخیر نینداز."
+  },
+  {
+   "ar": "قدّم اليوم عملا صالحا تجده غدا.",
+   "en": "Send ahead one good deed today that you will find waiting.",
+   "fa": "امروز کار نیکی پیش بفرست که فردا آن را بیابی."
+  }
+ ],
+ "essence": {
+  "ar": "ما تقدّمه اليوم هو كل ما تملكه غدا.",
+  "en": "What you send ahead today is all you will have on that Day.",
+  "fa": "آنچه امروز پیش می‌فرستی، تنها دارایی تو در آن روز است.",
+  "question": "What are you sending ahead today?",
+  "question_ar": "ماذا تقدّم لنفسك اليوم؟",
+  "question_fa": "امروز چه چیزی برای خودت پیش می‌فرستی؟"
+ }
+}
