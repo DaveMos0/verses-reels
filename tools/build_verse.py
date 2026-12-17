@@ -20,7 +20,7 @@ AVOID = {"flowers", "blossom", "blossoms", "rhododendron", "azalea", "bench", "b
          "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven",
          # busy dark detail behind text (14 Dec review: branches, palms, pebbles)
          "branch", "branches", "twigs", "palm", "palm tree", "palms", "pebbles", "stones", "rocks"}
-BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350, 5900903, 5904000, 7588940, 8046339}  # people despite tags, or branches too busy behind text
+BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350, 5900903, 5904000, 7588940, 8046339, 5272485}  # people despite tags, or branches too busy behind text
 
 def get(url, path):
     if not os.path.exists(path):
