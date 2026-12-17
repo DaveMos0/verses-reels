@@ -1,0 +1,55 @@
+{
+ "arabic": "وَإِذْ قَالَ إِبْرَاهِيمُ رَبِّ اجْعَلْ هَذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُمْ بِاللَّهِ وَالْيَوْمِ الْآخِرِ قَالَ وَمَنْ كَفَرَ فَأُمَتِّعُهُ قَلِيلًا ثُمَّ أَضْطَرُّهُ إِلَى عَذَابِ النَّارِ وَبِئْسَ الْمَصِيرُ",
+ "english": "And [mention] when Abraham said, \"My Lord, make this a secure city and provide its people with fruits – whoever of them believes in Allah and the Last Day.\" [Allah] said, \"And whoever disbelieves – I will grant him enjoyment for a little; then I will force him to the punishment of the Fire, and wretched is the destination.\"",
+ "farsi": "و چون ابراهیم گفت: «پروردگارا، این [سرزمین] را شهری امن گردان، و مردمش را -هر کس از آنان که به خدا و روز بازپسین ایمان آورد- از فرآورده‌ها روزی بخش.» فرمود: «و[لی] هر کس کفر بورزد، اندکی برخوردارش می‌کنم، سپس او را با خواری به عذاب آتش [دوزخ] می‌کشانم، و چه بد سرانجامی است.»",
+ "core": {
+  "ar": "الأمن والرزق نعمتان، وزينة الدنيا لا تدوم.",
+  "en": "Safety and provision are gifts; worldly enjoyment does not last.",
+  "fa": "امنیت و روزی دو نعمت‌اند، و بهره دنیا ماندگار نیست."
+ },
+ "insights": [
+  {
+   "title": "Pray for your place",
+   "ar": "ادعُ لبلدك: إبراهيم بدأ بالأمن قبل الرزق.",
+   "en": "Abraham asked for safety before he asked for food.",
+   "fa": "برای سرزمینت دعا کن: ابراهیم پیش از روزی، امنیت خواست."
+  },
+  {
+   "title": "Provision reaches all",
+   "ar": "الرزق للجميع: الله يعطي المؤمن والكافر في الدنيا.",
+   "en": "Allah provides in this world even for those who reject Him.",
+   "fa": "روزی به همه می‌رسد: خدا در دنیا به مؤمن و کافر هر دو روزی می‌دهد."
+  },
+  {
+   "title": "A little enjoyment",
+   "ar": "متاع قليل: ما يُعطى بلا إيمان ينتهي.",
+   "en": "Comfort without faith is brief and ends badly.",
+   "fa": "بهره اندک: آنچه بی ایمان داده شود، پایان می‌یابد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اشكر الله على الأمن الذي تعيش فيه.",
+   "en": "Thank Allah for the safety you live in.",
+   "fa": "خدا را برای امنیتی که در آن زندگی می‌کنی شکر کن."
+  },
+  {
+   "ar": "ادعُ لأهلك وبلدك كما دعا إبراهيم.",
+   "en": "Pray for your family and your town as Abraham did.",
+   "fa": "مانند ابراهیم برای خانواده و شهرت دعا کن."
+  },
+  {
+   "ar": "لا تحكم على نفسك بكثرة ما تملك.",
+   "en": "Don't measure yourself by how much you have.",
+   "fa": "خودت را با اندازه دارایی‌ات نسنج."
+  }
+ ],
+ "essence": {
+  "ar": "النعمة امتحان، والعاقبة لمن آمن.",
+  "en": "Every blessing is a test; the good ending belongs to those who believe.",
+  "fa": "هر نعمتی آزمونی است، و سرانجام نیک از آنِ مؤمنان است.",
+  "question": "What blessing have you stopped noticing?",
+  "question_ar": "ما النعمة التي توقفت عن ملاحظتها؟",
+  "question_fa": "کدام نعمت را دیگر نمی‌بینی؟"
+ }
+}
