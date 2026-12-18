@@ -1,0 +1,55 @@
+{
+ "arabic": "رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُو عَلَيْهِمْ آيَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ إِنَّكَ أَنْتَ الْعَزِيزُ الْحَكِيمُ",
+ "english": "Our Lord, and send among them a messenger from themselves who will recite to them Your verses and teach them the Book and wisdom and purify them. Indeed, You are the Exalted in Might, the Wise.",
+ "farsi": "پروردگارا، در میان آنان فرستاده‌ای از خودشان برانگیز، تا آیات تو را بر آنان بخواند، و کتاب و حکمت به آنان بیاموزد، و پاکیزه‌شان کند، زیرا که تو خود، شکست‌ناپذیر حکیمی.",
+ "core": {
+  "ar": "دعا إبراهيم لذريته بالهداية: تلاوة وعلم وتزكية.",
+  "en": "Abraham prayed for guidance for those after him: recital, knowledge and purity.",
+  "fa": "ابراهیم برای آیندگان هدایت خواست: تلاوت، دانش و پاکی."
+ },
+ "insights": [
+  {
+   "title": "Pray beyond yourself",
+   "ar": "ادعُ لمن بعدك: إبراهيم دعا لأجيال لم يرها.",
+   "en": "Abraham prayed for generations he would never see.",
+   "fa": "فراتر از خودت دعا کن: ابراهیم برای نسل‌هایی دعا کرد که هرگز ندید."
+  },
+  {
+   "title": "Knowledge with wisdom",
+   "ar": "العلم والحكمة معا: معرفة النص وحسن تطبيقه.",
+   "en": "Knowing the text and knowing how to live it go together.",
+   "fa": "دانش همراه حکمت: شناختن متن و درست به کار بستن آن."
+  },
+  {
+   "title": "Purity is the aim",
+   "ar": "التزكية هي الغاية: العلم يطهّر القلب.",
+   "en": "Learning is meant to purify the heart, not just fill the mind.",
+   "fa": "پاکی هدف است: دانش برای پاک کردن دل است، نه فقط پر کردن ذهن."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "ادعُ اليوم لأولادك ومن يأتي بعدهم.",
+   "en": "Pray today for your children and those after them.",
+   "fa": "امروز برای فرزندانت و آیندگان دعا کن."
+  },
+  {
+   "ar": "اطلب العلم الذي يغيّر سلوكك.",
+   "en": "Seek knowledge that changes how you act.",
+   "fa": "دانشی بجوی که رفتارت را تغییر دهد."
+  },
+  {
+   "ar": "قِس تعلّمك بما يطهّر من قلبك.",
+   "en": "Measure your learning by how much it cleans your heart.",
+   "fa": "یادگیری‌ات را با اندازه پاکی دلت بسنج."
+  }
+ ],
+ "essence": {
+  "ar": "أعظم دعاء لمن تحب: أن يهديهم الله.",
+  "en": "The greatest prayer for those you love is that Allah guides them.",
+  "fa": "بزرگ‌ترین دعا برای عزیزانت این است که خدا هدایتشان کند.",
+  "question": "Who will you pray for today?",
+  "question_ar": "لمن ستدعو اليوم؟",
+  "question_fa": "امروز برای چه کسی دعا می‌کنی؟"
+ }
+}
