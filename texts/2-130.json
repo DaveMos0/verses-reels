@@ -1,0 +1,55 @@
+{
+ "arabic": "وَمَنْ يَرْغَبُ عَنْ مِلَّةِ إِبْرَاهِيمَ إِلَّا مَنْ سَفِهَ نَفْسَهُ وَلَقَدِ اصْطَفَيْنَاهُ فِي الدُّنْيَا وَإِنَّهُ فِي الْآخِرَةِ لَمِنَ الصَّالِحِينَ",
+ "english": "And who would be averse to the religion of Abraham except one who makes a fool of himself. And We had chosen him in this world, and indeed he, in the Hereafter, will be among the righteous.",
+ "farsi": "و چه کسی -جز آنکه به سبک‌مغزی گراید- از آیین ابراهیم روی برمی‌تابد؟ و ما او را در این دنیا برگزیدیم و البته در آخرت [نیز] از شایستگان خواهد بود.",
+ "core": {
+  "ar": "طريق إبراهيم طريق الفطرة، ومن تركه ظلم نفسه.",
+  "en": "Abraham's way is the natural way; leaving it only harms yourself.",
+  "fa": "راه ابراهیم راه فطرت است؛ رها کردنش تنها به خودت زیان می‌زند."
+ },
+ "insights": [
+  {
+   "title": "Turning away is self-harm",
+   "ar": "الإعراض سفه: من ترك الحق خسر نفسه.",
+   "en": "Rejecting the truth is foolishness against your own soul.",
+   "fa": "روی‌گردانی سبک‌مغزی است: هر که حق را رها کند خودش را باخته است."
+  },
+  {
+   "title": "Chosen in both worlds",
+   "ar": "مُصطفى في الدارين: الله اختاره في الدنيا والآخرة.",
+   "en": "Abraham was chosen here and will be among the righteous there.",
+   "fa": "برگزیده در دو جهان: خدا او را در دنیا و آخرت برگزید."
+  },
+  {
+   "title": "A path, not a label",
+   "ar": "ملة لا شعار: التوحيد والتسليم عملا.",
+   "en": "His way is pure devotion and surrender, lived out in action.",
+   "fa": "آیین است، نه شعار: یکتاپرستی و تسلیم در عمل."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اجعل إخلاصك لله وحده.",
+   "en": "Keep your devotion for Allah alone.",
+   "fa": "اخلاصت را تنها برای خدا نگه دار."
+  },
+  {
+   "ar": "اقرأ سيرة إبراهيم وتعلّم منها.",
+   "en": "Read Abraham's story and learn from it.",
+   "fa": "داستان ابراهیم را بخوان و از آن بیاموز."
+  },
+  {
+   "ar": "لا تبع آخرتك بهوى عابر.",
+   "en": "Don't trade your Hereafter for a passing whim.",
+   "fa": "آخرتت را به هوسی گذرا نفروش."
+  }
+ ],
+ "essence": {
+  "ar": "اتباع الحق حكمة، والإعراض عنه سفه.",
+  "en": "Following the truth is wisdom; turning from it is folly.",
+  "fa": "پیروی از حق خردمندی است و روی‌گرداندن از آن سبک‌مغزی.",
+  "question": "What are you holding on to that pulls you away from Allah?",
+  "question_ar": "ما الذي تتمسك به ويبعدك عن الله؟",
+  "question_fa": "به چه چیزی چسبیده‌ای که تو را از خدا دور می‌کند؟"
+ }
+}
