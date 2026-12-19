@@ -1,0 +1,55 @@
+{
+ "arabic": "أَمْ كُنْتُمْ شُهَدَاءَ إِذْ حَضَرَ يَعْقُوبَ الْمَوْتُ إِذْ قَالَ لِبَنِيهِ مَا تَعْبُدُونَ مِنْ بَعْدِي قَالُوا نَعْبُدُ إِلَهَكَ وَإِلَهَ آبَائِكَ إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ إِلَهًا وَاحِدًا وَنَحْنُ لَهُ مُسْلِمُونَ",
+ "english": "Or were you witnesses when death approached Jacob, when he said to his sons, \"What will you worship after me?\" They said, \"We will worship your God and the God of your fathers, Abraham and Ishmael and Isaac – one God. And we are Muslims [in submission] to Him.\"",
+ "farsi": "آیا وقتی که یعقوب را مرگ فرا رسید، حاضر بودید؟ هنگامی که به پسران خود گفت: «پس از من چه را خواهید پرستید؟» گفتند: «معبود تو، و معبود پدرانت، ابراهیم و اسماعیل و اسحاق، معبودی یگانه را می‌پرستیم و در برابر او تسلیم هستیم.»",
+ "core": {
+  "ar": "همّ يعقوب الأخير: أن يبقى أبناؤه على عبادة الله.",
+  "en": "Jacob's last concern was that his children would keep worshipping Allah.",
+  "fa": "آخرین دغدغه یعقوب این بود که فرزندانش خدا را بپرستند."
+ },
+ "insights": [
+  {
+   "title": "The question that matters",
+   "ar": "السؤال الأهم: ما تعبدون من بعدي؟ لا ماذا تأكلون.",
+   "en": "At the end he asked what they would worship, not what they would own.",
+   "fa": "مهم‌ترین پرسش: پرسید چه می‌پرستید، نه چه خواهید داشت."
+  },
+  {
+   "title": "One God across generations",
+   "ar": "إله واحد عبر الأجيال: إبراهيم وإسماعيل وإسحاق.",
+   "en": "Abraham, Ishmael, Isaac and Jacob all worshipped the one God.",
+   "fa": "خدای یگانه در همه نسل‌ها: ابراهیم، اسماعیل، اسحاق و یعقوب."
+  },
+  {
+   "title": "Faith is passed on",
+   "ar": "الإيمان يُورَّث بالتربية: أجاب الأبناء بثقة.",
+   "en": "His sons answered with confidence because faith had been taught at home.",
+   "fa": "ایمان با تربیت منتقل می‌شود: پسران با اطمینان پاسخ دادند."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اسأل نفسك: ماذا سيعبد أولادي من بعدي؟",
+   "en": "Ask yourself what your children will hold to after you.",
+   "fa": "از خود بپرس: فرزندانم پس از من به چه پایبند خواهند بود؟"
+  },
+  {
+   "ar": "علّم أهلك التوحيد بالقدوة قبل الكلام.",
+   "en": "Teach your family by example before words.",
+   "fa": "با الگو بودن، پیش از سخن، به خانواده‌ات بیاموز."
+  },
+  {
+   "ar": "اجعل بيتك مكانا يُذكر فيه الله.",
+   "en": "Make your home a place where Allah is remembered.",
+   "fa": "خانه‌ات را جایی کن که خدا در آن یاد شود."
+  }
+ ],
+ "essence": {
+  "ar": "أعظم إرث أن يعبد أبناؤك الله من بعدك.",
+  "en": "The best legacy is children who worship Allah after you are gone.",
+  "fa": "بهترین میراث، فرزندانی است که پس از تو خدا را بپرستند.",
+  "question": "What will your family hold on to after you?",
+  "question_ar": "بماذا سيتمسك أهلك من بعدك؟",
+  "question_fa": "خانواده‌ات پس از تو به چه چیزی پایبند خواهند ماند؟"
+ }
+}
