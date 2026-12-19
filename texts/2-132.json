@@ -1,0 +1,55 @@
+{
+ "arabic": "وَوَصَّى بِهَا إِبْرَاهِيمُ بَنِيهِ وَيَعْقُوبُ يَا بَنِيَّ إِنَّ اللَّهَ اصْطَفَى لَكُمُ الدِّينَ فَلَا تَمُوتُنَّ إِلَّا وَأَنْتُمْ مُسْلِمُونَ",
+ "english": "And Abraham instructed his sons [to do the same] and [so did] Jacob, [saying], \"O my sons, indeed Allah has chosen for you this religion, so do not die except while you are Muslims.\"",
+ "farsi": "و ابراهیم و یعقوب، پسران خود را به همان [آیین] سفارش کردند [و هر دو در وصیتشان چنین گفتند:] «ای پسران من، خداوند برای شما این دین را برگزید؛ پس، البته نباید جز مسلمان بمیرید.»",
+ "core": {
+  "ar": "أعظم ما تتركه لأبنائك هو الإيمان.",
+  "en": "The greatest thing you can leave your children is faith.",
+  "fa": "بزرگ‌ترین میراثی که برای فرزندانت می‌گذاری ایمان است."
+ },
+ "insights": [
+  {
+   "title": "A father's last advice",
+   "ar": "وصية الأب: إبراهيم ويعقوب أوصيا بالدين قبل المال.",
+   "en": "Abraham and Jacob passed on faith before anything else.",
+   "fa": "سفارش پدر: ابراهیم و یعقوب پیش از هر چیز ایمان را سفارش کردند."
+  },
+  {
+   "title": "A gift chosen by Allah",
+   "ar": "اختيار الله: الدين نعمة اصطفاها الله لكم.",
+   "en": "This way of life is a gift Allah chose for you.",
+   "fa": "برگزیده خدا: این دین نعمتی است که خدا برایتان برگزید."
+  },
+  {
+   "title": "Stay till the end",
+   "ar": "الثبات حتى الموت: لا تموتن إلا وأنتم مسلمون.",
+   "en": "You don't know when the end comes, so stay steady every day.",
+   "fa": "تا پایان پایدار بمان: نمی‌دانی پایان کی است، پس هر روز ثابت‌قدم باش."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "تحدّث مع أولادك عن الله اليوم.",
+   "en": "Talk to your children about Allah today.",
+   "fa": "امروز با فرزندانت درباره خدا صحبت کن."
+  },
+  {
+   "ar": "عش كل يوم كأنه يومك الأخير على الإسلام.",
+   "en": "Live each day as if it is the one you will be taken on.",
+   "fa": "هر روز را چنان زندگی کن که گویی روز رفتنت است."
+  },
+  {
+   "ar": "اسأل الله الثبات وحسن الخاتمة.",
+   "en": "Ask Allah for steadfastness and a good ending.",
+   "fa": "از خدا پایداری و عاقبت به خیری بخواه."
+  }
+ ],
+ "essence": {
+  "ar": "ما توصي به أبناءك يكشف ما تقدّره حقا.",
+  "en": "What you pass on to your children shows what you truly value.",
+  "fa": "آنچه به فرزندانت سفارش می‌کنی نشان می‌دهد واقعاً به چه ارزش می‌دهی.",
+  "question": "What would your last advice to your family be?",
+  "question_ar": "ما وصيتك الأخيرة لأهلك؟",
+  "question_fa": "آخرین سفارشت به خانواده‌ات چه خواهد بود؟"
+ }
+}
