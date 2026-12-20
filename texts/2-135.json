@@ -1,0 +1,55 @@
+{
+ "arabic": "وَقَالُوا كُونُوا هُودًا أَوْ نَصَارَى تَهْتَدُوا قُلْ بَلْ مِلَّةَ إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+ "english": "They say, \"Be Jews or Christians [so] you will be guided.\" Say, \"Rather, [we follow] the religion of Abraham, inclining toward truth, and he was not of the polytheists.\"",
+ "farsi": "و گفتند: «یهودی یا مسیحی باشید، تا هدایت یابید.» بگو: «نه، بلکه [بر] آیین ابراهیم حق‌گرا [هستیم]؛ و وی از مشرکان نبود.»",
+ "core": {
+  "ar": "الهداية في إخلاص التوحيد، لا في الانتماء إلى جماعة.",
+  "en": "Guidance comes from pure devotion to Allah, not from belonging to a group.",
+  "fa": "هدایت در یکتاپرستی خالص است، نه در وابستگی به یک گروه."
+ },
+ "insights": [
+  {
+   "title": "Labels don't guide",
+   "ar": "الأسماء لا تهدي: الهداية لا تأتي باسم الجماعة.",
+   "en": "A group's name cannot give you guidance.",
+   "fa": "نام‌ها هدایت نمی‌کنند: هدایت با نام گروه به دست نمی‌آید."
+  },
+  {
+   "title": "Hanif: leaning to the truth",
+   "ar": "الحنيف: المائل عن الباطل إلى الحق.",
+   "en": "Abraham turned away from every false god towards the one truth.",
+   "fa": "حنیف: کسی که از باطل به سوی حق روی می‌گرداند."
+  },
+  {
+   "title": "Nothing beside Allah",
+   "ar": "لا شريك: ما كان إبراهيم من المشركين.",
+   "en": "Abraham's faith had no partner beside Allah, not even a small one.",
+   "fa": "هیچ شریکی نیست: ابراهیم از مشرکان نبود."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اسأل: هل إيماني اقتناع أم عادة؟",
+   "en": "Ask whether your faith is conviction or habit.",
+   "fa": "از خود بپرس: ایمانم باور است یا عادت؟"
+  },
+  {
+   "ar": "طهّر قلبك من كل ما يشارك الله فيه.",
+   "en": "Clear your heart of anything that competes with Allah.",
+   "fa": "دلت را از هر چه با خدا رقابت می‌کند پاک کن."
+  },
+  {
+   "ar": "ادعُ إلى الحق بلطف لا بتعصب.",
+   "en": "Invite to the truth gently, without tribalism.",
+   "fa": "با نرمی به حق دعوت کن، نه با تعصب."
+  }
+ ],
+ "essence": {
+  "ar": "اتبع الحق لا الشعار.",
+  "en": "Follow the truth, not the label.",
+  "fa": "از حق پیروی کن، نه از شعار.",
+  "question": "Is your faith something you chose or something you inherited?",
+  "question_ar": "هل إيمانك اختيار أم وراثة؟",
+  "question_fa": "ایمانت را خودت برگزیده‌ای یا به ارث برده‌ای؟"
+ }
+}
