@@ -1,0 +1,55 @@
+{
+ "arabic": "قُولُوا آمَنَّا بِاللَّهِ وَمَا أُنْزِلَ إِلَيْنَا وَمَا أُنْزِلَ إِلَى إِبْرَاهِيمَ وَإِسْمَاعِيلَ وَإِسْحَاقَ وَيَعْقُوبَ وَالْأَسْبَاطِ وَمَا أُوتِيَ مُوسَى وَعِيسَى وَمَا أُوتِيَ النَّبِيُّونَ مِنْ رَبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْهُمْ وَنَحْنُ لَهُ مُسْلِمُونَ",
+ "english": "Say, [O believers], \"We have believed in Allah and what has been revealed to us and what has been revealed to Abraham and Ishmael and Isaac and Jacob and the Descendants and what was given to Moses and Jesus and what was given to the prophets from their Lord. We make no distinction between any of them, and we are Muslims [in submission] to Him.\"",
+ "farsi": "بگویید: «ما به خدا، و به آنچه بر ما نازل شده، و به آنچه بر ابراهیم و اسماعیل و اسحاق و یعقوب و اسباط نازل آمده، و به آنچه به موسی و عیسی داده شده، و به آنچه به همه پیامبران از سوی پروردگارشان داده شده، ایمان آورده‌ایم؛ میان هیچ یک از ایشان فرق نمی‌گذاریم و در برابر او تسلیم هستیم.»",
+ "core": {
+  "ar": "المؤمن يؤمن بكل الأنبياء ولا يفرّق بينهم.",
+  "en": "A believer accepts every prophet and makes no distinction between them.",
+  "fa": "مؤمن به همه پیامبران ایمان دارد و میانشان فرق نمی‌گذارد."
+ },
+ "insights": [
+  {
+   "title": "One message, many messengers",
+   "ar": "رسالة واحدة ورسل كثيرون: كلهم دعوا إلى الله وحده.",
+   "en": "From Abraham to Moses, Jesus and Muhammad, the call was the same.",
+   "fa": "یک پیام، پیامبران بسیار: همه به خدای یگانه فرا خواندند."
+  },
+  {
+   "title": "No favourites",
+   "ar": "لا تفريق: الإيمان ببعضهم والكفر ببعض لا يصح.",
+   "en": "Accepting some prophets and rejecting others is not faith.",
+   "fa": "بدون تبعیض: ایمان به برخی و انکار برخی دیگر درست نیست."
+  },
+  {
+   "title": "Submission is the core",
+   "ar": "التسليم هو الأصل: ونحن له مسلمون.",
+   "en": "All of it rests on surrender to the one God.",
+   "fa": "تسلیم اصل است: و ما در برابر او تسلیم هستیم."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "تعلّم قصص الأنبياء كلهم.",
+   "en": "Learn the stories of all the prophets.",
+   "fa": "داستان همه پیامبران را بیاموز."
+  },
+  {
+   "ar": "احترم ما يشترك فيه الناس من الإيمان بالله.",
+   "en": "Respect the faith in Allah that you share with others.",
+   "fa": "ایمان به خدا را که با دیگران مشترک داری محترم بدار."
+  },
+  {
+   "ar": "جدّد قولك اليوم: آمنا بالله.",
+   "en": "Renew your words today: we believe in Allah.",
+   "fa": "امروز سخنت را تازه کن: به خدا ایمان آوردیم."
+  }
+ ],
+ "essence": {
+  "ar": "الإيمان واسع يجمع كل رسل الله.",
+  "en": "True faith is wide enough to hold every messenger of Allah.",
+  "fa": "ایمان راستین آن‌قدر گسترده است که همه فرستادگان خدا را در بر گیرد.",
+  "question": "Which prophet's story do you know least?",
+  "question_ar": "أي نبي تعرف قصته أقل؟",
+  "question_fa": "داستان کدام پیامبر را کمتر می‌دانی؟"
+ }
+}
