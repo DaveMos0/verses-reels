@@ -1,0 +1,55 @@
+{
+ "arabic": "قُلْ أَتُحَاجُّونَنَا فِي اللَّهِ وَهُوَ رَبُّنَا وَرَبُّكُمْ وَلَنَا أَعْمَالُنَا وَلَكُمْ أَعْمَالُكُمْ وَنَحْنُ لَهُ مُخْلِصُونَ",
+ "english": "Say, [O Muhammad], \"Do you argue with us about Allah while He is our Lord and your Lord? For us are our deeds, and for you are your deeds. And we are sincere [in deed and intention] to Him.\"",
+ "farsi": "بگو: «آیا درباره خدا با ما محاجّه می‌کنید، با اینکه او پروردگار ما و پروردگار شماست، و اعمال ما از آنِ ما و اعمال شما از آنِ شماست، و ما برای او اخلاص می‌ورزیم.»",
+ "core": {
+  "ar": "الله رب الجميع، وكل إنسان مسؤول عن عمله.",
+  "en": "Allah is Lord of everyone, and each person answers for their own deeds.",
+  "fa": "خدا پروردگار همه است و هر کس پاسخگوی کار خویش است."
+ },
+ "insights": [
+  {
+   "title": "One Lord for all",
+   "ar": "رب واحد للجميع: لا يحتكر أحد الله.",
+   "en": "No group owns Allah; He is our Lord and theirs.",
+   "fa": "یک پروردگار برای همه: هیچ گروهی خدا را در انحصار ندارد."
+  },
+  {
+   "title": "Your deeds are yours",
+   "ar": "لنا أعمالنا ولكم أعمالكم: كل يحمل حمله.",
+   "en": "Arguing changes nothing; each carries their own record.",
+   "fa": "اعمال تو از آنِ توست: بحث چیزی را عوض نمی‌کند، هر کس بار خود را می‌برد."
+  },
+  {
+   "title": "Sincerity settles it",
+   "ar": "الإخلاص هو الجواب: ونحن له مخلصون.",
+   "en": "The answer to argument is sincere devotion, not a louder voice.",
+   "fa": "اخلاص پاسخ است: پاسخ جدل، بندگی خالصانه است نه صدای بلندتر."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اترك الجدال الذي لا يُثمر.",
+   "en": "Step away from arguments that bear no fruit.",
+   "fa": "از بحث‌های بی‌ثمر کنار بکش."
+  },
+  {
+   "ar": "انشغل بإصلاح عملك قبل عمل غيرك.",
+   "en": "Work on your own deeds before other people's.",
+   "fa": "پیش از کار دیگران، به اصلاح کار خودت بپرداز."
+  },
+  {
+   "ar": "راجع نيتك: هل عملك خالص لله؟",
+   "en": "Check your intention: is this for Allah alone?",
+   "fa": "نیتت را بسنج: آیا این کار فقط برای خداست؟"
+  }
+ ],
+ "essence": {
+  "ar": "الإخلاص يغني عن الجدال.",
+  "en": "Sincerity speaks louder than any argument.",
+  "fa": "اخلاص از هر بحثی رساتر است.",
+  "question": "Which argument could you let go of today?",
+  "question_ar": "أي جدال يمكنك أن تتركه اليوم؟",
+  "question_fa": "امروز از کدام بحث می‌توانی بگذری؟"
+ }
+}

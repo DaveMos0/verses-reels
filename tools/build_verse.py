@@ -14,13 +14,13 @@ SR = 2000
 QUERIES = ["golden hour mountains", "sunset lake reflection", "sunrise valley mist",
            "desert dunes sunset", "golden sunset sea", "mountain lake sunset",
            "sunset hills landscape", "sunrise river", "golden field sunset", "mountain sunrise clouds"]
-AVOID = {"lamp", "lantern", "street", "promenade", "pier", "jetty", "dock", "cross", "pole", "pine", "pines", "tree silhouette", "forest", "flowers", "blossom", "blossoms", "rhododendron", "azalea", "bench", "benches", "fence", "woman", "man", "girl", "boy", "people", "person", "portrait", "car", "couple", "child", "silhouette", "bikini", "leaves", "leaf", "flower", "macro", "animal", "dog", "horse", "fox", "rabbit", "bird", "swan", "cat", "female", "male", "kid",
+AVOID = {"flute", "musician", "fantasy", "costume", "lamp", "lantern", "street", "promenade", "pier", "jetty", "dock", "cross", "pole", "pine", "pines", "tree silhouette", "forest", "flowers", "blossom", "blossoms", "rhododendron", "azalea", "bench", "benches", "fence", "woman", "man", "girl", "boy", "people", "person", "portrait", "car", "couple", "child", "silhouette", "bikini", "leaves", "leaf", "flower", "macro", "animal", "dog", "horse", "fox", "rabbit", "bird", "swan", "cat", "female", "male", "kid",
          # no human or religious figures, idols or AI fantasy art (8268598 showed a robed figure)
          "jesus", "christ", "god", "religion", "religious", "prophet", "monk", "priest", "angel", "figure", "statue",
          "church", "cross", "buddha", "temple", "human", "robe", "fantasy", "ai generated", "generated", "lord", "spiritual", "heaven",
          # busy dark detail behind text (14 Dec review: branches, palms, pebbles)
          "branch", "branches", "twigs", "palm", "palm tree", "palms", "pebbles", "stones", "rocks"}
-BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350, 5900903, 5904000, 7588940, 8046339, 5272485, 8424565, 4829552, 8011339, 4526269}  # people despite tags, or branches too busy behind text
+BLOCK_IDS = {8268598, 9729987, 5418572, 3254190, 3816482, 323350, 5900903, 5904000, 7588940, 8046339, 5272485, 8424565, 4829552, 8011339, 4526269, 9794338}  # people despite tags, or branches too busy behind text
 
 def get(url, path):
     if not os.path.exists(path):
