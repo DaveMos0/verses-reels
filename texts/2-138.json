@@ -1,0 +1,55 @@
+{
+ "arabic": "صِبْغَةَ اللَّهِ وَمَنْ أَحْسَنُ مِنَ اللَّهِ صِبْغَةً وَنَحْنُ لَهُ عَابِدُونَ",
+ "english": "[And say, \"Ours is] the religion of Allah. And who is better than Allah in [ordaining] religion? And we are worshippers of Him.\"",
+ "farsi": "این است نگارگری الهی؛ و کیست خوش‌نگارتر از خدا؟ و ما او را پرستندگانیم.",
+ "core": {
+  "ar": "دع الإيمان يصبغ حياتك كلها بلون الله.",
+  "en": "Let faith colour every part of your life with Allah's colour.",
+  "fa": "بگذار ایمان همه زندگی‌ات را به رنگ خدا درآورد."
+ },
+ "insights": [
+  {
+   "title": "A colour that soaks in",
+   "ar": "صبغة لا قشرة: الإيمان يتغلغل في القلب والعمل.",
+   "en": "Faith is meant to soak through, not sit on the surface.",
+   "fa": "رنگی که نفوذ می‌کند: ایمان باید در دل و عمل رسوخ کند، نه روی سطح بماند."
+  },
+  {
+   "title": "No better colour",
+   "ar": "لا أحسن من الله: كل صبغة غيرها تبهت.",
+   "en": "Every other colour fades; Allah's does not.",
+   "fa": "رنگی بهتر نیست: هر رنگ دیگری کم‌رنگ می‌شود جز رنگ خدا."
+  },
+  {
+   "title": "Worship is the proof",
+   "ar": "العبادة هي الدليل: ونحن له عابدون.",
+   "en": "The colour shows in worship, not in words.",
+   "fa": "پرستش نشانه است: این رنگ در عبادت دیده می‌شود، نه در حرف."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اجعل إيمانك ظاهرا في معاملتك للناس.",
+   "en": "Let your faith show in how you treat people.",
+   "fa": "بگذار ایمانت در رفتارت با مردم دیده شود."
+  },
+  {
+   "ar": "لا تأخذ لون من حولك إن خالف لون الله.",
+   "en": "Don't take on the colour of those around you if it clashes with Allah's.",
+   "fa": "اگر رنگ اطرافیانت با رنگ خدا ناسازگار است، آن را نگیر."
+  },
+  {
+   "ar": "جدّد عبادتك كل يوم ليثبت اللون.",
+   "en": "Renew your worship daily so the colour holds.",
+   "fa": "هر روز عبادتت را تازه کن تا این رنگ بماند."
+  }
+ ],
+ "essence": {
+  "ar": "أجمل لون تلبسه هو صبغة الله.",
+  "en": "The most beautiful colour you can wear is Allah's.",
+  "fa": "زیباترین رنگی که می‌توانی داشته باشی رنگ خداست.",
+  "question": "What colour does your day show?",
+  "question_ar": "بأي لون يظهر يومك؟",
+  "question_fa": "روزت چه رنگی را نشان می‌دهد؟"
+ }
+}
