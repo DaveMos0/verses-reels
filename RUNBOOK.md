@@ -27,7 +27,7 @@ It fetches Alafasy (verses.quran.com) and the Alafasy + Ibrahim Walk surah file 
 - Look at frames (ffmpeg -ss 5 ... -frames:v 1) before publishing: text must fit inside the cards, and the scenery must show NO people, figures, statues or religious imagery. If it does, add the Pixabay id to BLOCK_IDS in build_verse.py and rebuild.
 - Also save a cover JPEG: `ffmpeg -ss 3 -i reels/S-VVV.mp4 -frames:v 1 -q:v 3 reels/S-VVV.jpg`.
 - Never commit raw recitation audio (Quran Foundation terms). Only the finished mp4/jpg go in the repo.
-- Weekly review log: /mnt/project-files/reports/weekly-learnings.md. 7 Dec: recitation starts at 0.3 s to cut first-3-second skips; keep "you" question hooks. 14 Dec: two reels a day keep ~117-120 reach each (no split); favour personal hooks about the viewer's own worries and choices; blocked busy scenes 3254190, 3816482, 323350.
+- Weekly review log: /mnt/project-files/reports/weekly-learnings.md. 7 Dec: recitation starts at 0.3 s to cut first-3-second skips; keep "you" question hooks. 14 Dec: two reels a day keep ~117-120 reach each (no split); favour personal hooks about the viewer's own worries and choices; blocked busy scenes 3254190, 3816482, 323350. 21 Dec: hooks that point to someone in the viewer's life (family, someone to pray for or rely on) drew the most shares; when the hook does that, make the call to action name that person (e.g. "Send this to someone you pray for.") instead of the generic share line. Scenery AVOID list now also covers benches, fences, flowers, pines, lamps, piers and poles.
 
 ## 4. Push and wait for Pages
 `git add reels texts && git commit && git -c push.negotiate=true push origin main`.
@@ -50,6 +50,7 @@ Caption format:
 <one or two short sentences on the meaning>
 
 Save this and share it with someone who needs it today. Follow for a verse a day.
+(From 21 Dec: when the hook is about another person, replace the first sentence with a matching one, e.g. "Save this and send it to someone you pray for.")
 
 Recitation: Mishary Rashid Alafasy. English reading: Ibrahim Walk (Sahih International). Audio via Quran Foundation.
 
