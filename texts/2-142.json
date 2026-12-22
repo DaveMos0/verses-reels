@@ -1,0 +1,55 @@
+{
+ "arabic": "سَيَقُولُ السُّفَهَاءُ مِنَ النَّاسِ مَا وَلَّاهُمْ عَن قِبْلَتِهِمُ الَّتِي كَانُوا عَلَيْهَا قُل لِّلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ يَهْدِي مَن يَشَاءُ إِلَىٰ صِرَاطٍ مُّسْتَقِيمٍ",
+ "english": "The foolish among the people will say, \"What has turned them away from their qiblah, which they used to face?\" Say, \"To Allah belongs the east and the west. He guides whom He wills to a straight path.\"",
+ "farsi": "به‌زودی مردم کم‌خرد خواهند گفت: «چه چیز آنان را از قبله‌ای که بر آن بودند رویگردان کرد؟» بگو: «مشرق و مغرب از آنِ خداست؛ هر که را خواهد به راه راست هدایت می‌کند.»",
+ "core": {
+  "ar": "الاتجاه الحق هو ما يأمر به الله، لا ما يعتاده الناس.",
+  "en": "The right direction is the one Allah points to, not the one people are used to.",
+  "fa": "جهت درست همان است که خدا نشان می‌دهد، نه آنچه مردم به آن عادت کرده‌اند."
+ },
+ "insights": [
+  {
+   "title": "Criticism was foretold",
+   "ar": "النقد متوقع: أخبر الله بالاعتراض قبل وقوعه.",
+   "en": "Allah warned of the mockery before it came, so it would not shake them.",
+   "fa": "انتقاد پیش‌بینی شده بود: خدا پیش از آمدنِ طعنه‌ها از آن خبر داد."
+  },
+  {
+   "title": "Every direction is His",
+   "ar": "كل الجهات له: المشرق والمغرب ملك لله.",
+   "en": "East and west both belong to Allah; no place holds Him.",
+   "fa": "همه‌ی جهت‌ها از اوست: مشرق و مغرب هر دو از آنِ خداست."
+  },
+  {
+   "title": "Change can be guidance",
+   "ar": "التغيير قد يكون هداية: ليس كل جديد ضلالًا.",
+   "en": "A change of course, when Allah commands it, is guidance.",
+   "fa": "تغییر می‌تواند هدایت باشد: هر تازه‌ای گمراهی نیست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تدع سخرية الناس تثنيك عن الحق.",
+   "en": "Don't let people's mockery turn you from what is right.",
+   "fa": "نگذار طعنه‌ی مردم تو را از راه درست برگرداند."
+  },
+  {
+   "ar": "كن مستعدًا لتغيير عادة إذا ظهر لك الأفضل.",
+   "en": "Be ready to change a habit when a better way is clear.",
+   "fa": "آماده باش عادتی را تغییر دهی وقتی راه بهتر روشن شد."
+  },
+  {
+   "ar": "اطلب الهداية من الله كل يوم.",
+   "en": "Ask Allah for guidance every day.",
+   "fa": "هر روز از خدا هدایت بخواه."
+  }
+ ],
+ "essence": {
+  "ar": "وجّه قلبك حيث يوجّهك الله، ودع الكلام للناس.",
+  "en": "Face where Allah turns you, and leave the talk to others.",
+  "fa": "رو به همان سویی کن که خدا می‌گوید، و حرف مردم را به خودشان واگذار.",
+  "question": "Whose opinion is holding you back from the right turn?",
+  "question_ar": "رأي من يمنعك من الاتجاه الصحيح؟",
+  "question_fa": "نظر چه کسی تو را از مسیر درست بازداشته است؟"
+ }
+}
