@@ -1,0 +1,55 @@
+{
+ "arabic": "تِلْكَ أُمَّةٌ قَدْ خَلَتْ لَهَا مَا كَسَبَتْ وَلَكُم مَّا كَسَبْتُمْ وَلَا تُسْأَلُونَ عَمَّا كَانُوا يَعْمَلُونَ",
+ "english": "That is a nation which has passed on. It will have [the consequence of] what it earned, and you will have what you have earned. And you will not be asked about what they used to do.",
+ "farsi": "آنان امتی بودند که درگذشتند. دستاورد آنان به آنان اختصاص دارد و دستاورد شما به شما. و شما مسئول کردار آنان نخواهید بود.",
+ "core": {
+  "ar": "لن ينفعك نسب ولا ماضي غيرك؛ ينفعك عملك أنت.",
+  "en": "No family name or past generation can stand in for your own deeds.",
+  "fa": "نه نسب و نه گذشتگان جای کار خودت را نمی‌گیرند."
+ },
+ "insights": [
+  {
+   "title": "Lineage is not a ticket",
+   "ar": "النسب ليس ضمانًا: الصالحون قبلنا لا يحملون عنا أعمالنا.",
+   "en": "Being descended from the righteous saves no one by itself.",
+   "fa": "نسب ضمانت نیست: نیکانِ پیشین بار کار ما را برنمی‌دارند."
+  },
+  {
+   "title": "Said twice for a reason",
+   "ar": "تكرار مقصود: تأتي الآية مرتين لتثبت المعنى في القلب.",
+   "en": "This verse appears twice, so the lesson sinks in.",
+   "fa": "تکراری هدفمند: این آیه دو بار آمده تا معنا در دل بنشیند."
+  },
+  {
+   "title": "Stop living in the past",
+   "ar": "دع الماضي: الوقت الذي تملكه هو الآن.",
+   "en": "Debating the past changes nothing; the time you own is now.",
+   "fa": "گذشته را رها کن: زمانی که در اختیار توست همین اکنون است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تتكئ على صلاح أهلك وحده.",
+   "en": "Don't lean on your family's goodness alone.",
+   "fa": "تنها به خوبیِ خانواده‌ات تکیه نکن."
+  },
+  {
+   "ar": "اترك الجدال في أخطاء من مضوا.",
+   "en": "Let go of arguing over the mistakes of those gone.",
+   "fa": "بحث بر سر خطاهای گذشتگان را رها کن."
+  },
+  {
+   "ar": "اسأل نفسك: ماذا أكسب اليوم؟",
+   "en": "Ask yourself: what am I earning today?",
+   "fa": "از خودت بپرس: امروز چه به دست می‌آورم؟"
+  }
+ ],
+ "essence": {
+  "ar": "ستُسأل عن صفحتك أنت، فاكتبها جيدًا.",
+  "en": "You will be asked about your page only, so write it well.",
+  "fa": "تنها از برگه‌ی خودت پرسیده می‌شوی؛ پس آن را خوب بنویس.",
+  "question": "What will your page say about today?",
+  "question_ar": "ماذا ستقول صفحتك عن اليوم؟",
+  "question_fa": "برگه‌ات درباره‌ی امروز چه خواهد گفت؟"
+ }
+}
