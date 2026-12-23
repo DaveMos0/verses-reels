@@ -1,0 +1,55 @@
+{
+ "arabic": "قَدْ نَرَىٰ تَقَلُّبَ وَجْهِكَ فِي السَّمَاءِ فَلَنُوَلِّيَنَّكَ قِبْلَةً تَرْضَاهَا فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ وَإِنَّ الَّذِينَ أُوتُوا الْكِتَابَ لَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِن رَّبِّهِمْ وَمَا اللَّهُ بِغَافِلٍ عَمَّا يَعْمَلُونَ",
+ "english": "We have certainly seen the turning of your face, [O Muhammad], toward the heaven, and We will surely turn you to a qiblah with which you will be pleased. So turn your face toward al-Masjid al-Haram. And wherever you [believers] are, turn your faces toward it [in prayer]. Indeed, those who have been given the Scripture well know that it is the truth from their Lord. And Allah is not unaware of what they do.",
+ "farsi": "ما گردانیدن رویت را در آسمان نیک می‌بینیم. پس تو را به قبله‌ای که بدان خشنود شوی برمی‌گردانیم. پس روی خود را به سوی مسجدالحرام کن؛ و هر جا بودید، روی خود را به سوی آن بگردانید. در حقیقت، اهل کتاب نیک می‌دانند که این از جانب پروردگارشان درست است؛ و خدا از آنچه انجام می‌دهند غافل نیست.",
+ "core": {
+  "ar": "الله يرى شوقك الصامت ويستجيب له.",
+  "en": "Allah sees the hope you never say out loud, and He answers it.",
+  "fa": "خدا آرزوی ناگفته‌ات را می‌بیند و به آن پاسخ می‌دهد."
+ },
+ "insights": [
+  {
+   "title": "A silent prayer seen",
+   "ar": "دعاء صامت مرئي: كان النبي ينظر إلى السماء دون أن يسأل بلسانه.",
+   "en": "The Prophet only looked up to the sky, and Allah saw his wish.",
+   "fa": "دعایی خاموش که دیده شد: پیامبر تنها به آسمان می‌نگریست و خدا خواسته‌اش را دید."
+  },
+  {
+   "title": "A qiblah you will love",
+   "ar": "قبلة ترضاها: أعطاه الله ما يُرضي قلبه.",
+   "en": "Allah gave him a direction that would please his heart.",
+   "fa": "قبله‌ای که بدان خشنود شوی: خدا آنچه دلش را شاد می‌کرد به او داد."
+  },
+  {
+   "title": "One direction, one community",
+   "ar": "اتجاه واحد وأمة واحدة: أينما كنتم فالوجهة واحدة.",
+   "en": "Wherever believers are, they all turn to the same point.",
+   "fa": "یک جهت، یک امت: هر جا باشید، همه به یک سو رو می‌کنید."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "ارفع شوقك إلى الله حتى بلا كلمات.",
+   "en": "Turn your longing to Allah, even without words.",
+   "fa": "اشتیاقت را به سوی خدا ببر، حتی بی‌کلام."
+  },
+  {
+   "ar": "تذكر وأنت تتوجه إلى القبلة أنك جزء من أمة واحدة.",
+   "en": "When you face the qiblah, remember you are part of one ummah.",
+   "fa": "وقتی رو به قبله می‌کنی، به یاد آر که جزئی از یک امتی."
+  },
+  {
+   "ar": "ثق أن الله يرى ما لا يراه الناس.",
+   "en": "Trust that Allah sees what people never notice.",
+   "fa": "اطمینان داشته باش که خدا آنچه مردم نمی‌بینند را می‌بیند."
+  }
+ ],
+ "essence": {
+  "ar": "نظرة إلى السماء قد تكفي، فالله يرى.",
+  "en": "Sometimes a look to the sky is enough. Allah sees.",
+  "fa": "گاهی نگاهی به آسمان کافی است؛ خدا می‌بیند.",
+  "question": "What hope have you only ever told the sky?",
+  "question_ar": "ما الأمل الذي لم تخبر به إلا السماء؟",
+  "question_fa": "کدام آرزو را تنها به آسمان گفته‌ای؟"
+ }
+}
