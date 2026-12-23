@@ -1,0 +1,55 @@
+{
+ "arabic": "وَلَئِنْ أَتَيْتَ الَّذِينَ أُوتُوا الْكِتَابَ بِكُلِّ آيَةٍ مَّا تَبِعُوا قِبْلَتَكَ وَمَا أَنتَ بِتَابِعٍ قِبْلَتَهُمْ وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ وَلَئِنِ اتَّبَعْتَ أَهْوَاءَهُم مِّن بَعْدِ مَا جَاءَكَ مِنَ الْعِلْمِ إِنَّكَ إِذًا لَّمِنَ الظَّالِمِينَ",
+ "english": "And if you brought to those who were given the Scripture every sign, they would not follow your qiblah. Nor will you be a follower of their qiblah. Nor would they be followers of one another's qiblah. So if you were to follow their desires after what has come to you of knowledge, indeed, you would then be among the wrongdoers.",
+ "farsi": "و اگر هرگونه معجزه‌ای برای اهل کتاب بیاوری، از قبله تو پیروی نمی‌کنند، و تو نیز پیرو قبله آنان نیستی، و خودِ آنان پیرو قبله یکدیگر نیستند. و اگر پس از آن علمی که تو را حاصل شد، از هوس‌های آنان پیروی کنی، در آن صورت جداً از ستمکاران خواهی بود.",
+ "core": {
+  "ar": "لا تترك ما تعلم أنه حق لترضي الناس.",
+  "en": "Don't give up what you know is true just to please people.",
+  "fa": "آنچه را می‌دانی حق است، برای خشنودی مردم رها نکن."
+ },
+ "insights": [
+  {
+   "title": "Proof is not always enough",
+   "ar": "البرهان لا يكفي دائمًا: من لا يريد الحق لا تقنعه آية.",
+   "en": "Someone who doesn't want the truth won't be moved by any sign.",
+   "fa": "دلیل همیشه کافی نیست: کسی که حق را نمی‌خواهد با هیچ نشانه‌ای قانع نمی‌شود."
+  },
+  {
+   "title": "Desire versus knowledge",
+   "ar": "الهوى مقابل العلم: اتباع الأهواء بعد العلم ظلم.",
+   "en": "Following people's wishes after knowing better is a wrong.",
+   "fa": "هوس در برابر دانش: پیروی از هوس‌ها پس از دانستن، ستم است."
+  },
+  {
+   "title": "Even the Prophet was told",
+   "ar": "حتى النبي خوطب: فالتحذير لنا أولى.",
+   "en": "If the Prophet was warned, the warning is even more for us.",
+   "fa": "حتی به پیامبر گفته شد: پس این هشدار برای ما بیشتر است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تساوم على مبادئك لتكسب القبول.",
+   "en": "Don't trade your principles for approval.",
+   "fa": "اصولت را با پذیرفته شدن معامله نکن."
+  },
+  {
+   "ar": "قل الحق بلطف ثم اترك الهداية لله.",
+   "en": "Say what is true kindly, then leave guidance to Allah.",
+   "fa": "حق را با مهربانی بگو و هدایت را به خدا بسپار."
+  },
+  {
+   "ar": "اعمل بما تعلم قبل أن تطلب المزيد.",
+   "en": "Act on what you already know before seeking more.",
+   "fa": "به آنچه می‌دانی عمل کن، پیش از آنکه بیشتر بخواهی."
+  }
+ ],
+ "essence": {
+  "ar": "إرضاء الناس غاية لا تُدرك، وإرضاء الله غاية لا تُترك.",
+  "en": "You can never please everyone, but you can always please Allah.",
+  "fa": "خشنود کردن همه ممکن نیست، اما خشنود کردن خدا همیشه ممکن است.",
+  "question": "Where are you bending the truth to fit in?",
+  "question_ar": "أين تلين الحق لتنال القبول؟",
+  "question_fa": "کجا حق را خم می‌کنی تا پذیرفته شوی؟"
+ }
+}
