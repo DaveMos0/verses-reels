@@ -1,0 +1,55 @@
+{
+ "arabic": "الْحَقُّ مِن رَّبِّكَ فَلَا تَكُونَنَّ مِنَ الْمُمْتَرِينَ",
+ "english": "The truth is from your Lord, so never be among the doubters.",
+ "farsi": "حق از جانب پروردگار توست؛ پس مبادا از تردیدکنندگان باشی.",
+ "core": {
+  "ar": "الحق ثابت لأنه من الله، فلا تدع الشك يزعزعك.",
+  "en": "Truth is steady because it comes from Allah, so don't let doubt shake you.",
+  "fa": "حق استوار است چون از خداست؛ پس نگذار تردید تو را بلرزاند."
+ },
+ "insights": [
+  {
+   "title": "Truth has a source",
+   "ar": "للحق مصدر: ليس رأيًا يتغير بتغير الناس.",
+   "en": "Truth is not an opinion that shifts with the crowd.",
+   "fa": "حق سرچشمه دارد: نظری نیست که با تغییر مردم عوض شود."
+  },
+  {
+   "title": "Short and firm",
+   "ar": "قصيرة وحاسمة: آية قصيرة تختم جدالًا طويلًا.",
+   "en": "A short verse that closes a long argument about the qiblah.",
+   "fa": "کوتاه و قاطع: آیه‌ای کوتاه که بحثی طولانی را پایان می‌دهد."
+  },
+  {
+   "title": "Doubt is a guest",
+   "ar": "الشك ضيف: قد يمر بك، لكن لا تجعله يقيم.",
+   "en": "Doubt may pass through, but don't let it settle in.",
+   "fa": "تردید مهمان است: ممکن است بیاید، اما نگذار ماندگار شود."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "ارجع إلى القرآن حين تكثر الأصوات حولك.",
+   "en": "Go back to the Qur'an when the noise around you grows.",
+   "fa": "وقتی صداهای اطرافت زیاد شد، به قرآن برگرد."
+  },
+  {
+   "ar": "اسأل أهل العلم عن شكوكك ولا تكتمها.",
+   "en": "Take your doubts to people of knowledge instead of hiding them.",
+   "fa": "تردیدهایت را نزد اهل دانش ببر و پنهانشان نکن."
+  },
+  {
+   "ar": "ثبّت يقينك بالدعاء والذكر كل يوم.",
+   "en": "Strengthen your certainty with dua and dhikr each day.",
+   "fa": "یقینت را هر روز با دعا و ذکر محکم کن."
+  }
+ ],
+ "essence": {
+  "ar": "حين تعرف مصدر الحق، يهدأ قلبك.",
+  "en": "When you know where truth comes from, your heart settles.",
+  "fa": "وقتی بدانی حق از کجاست، دلت آرام می‌گیرد.",
+  "question": "What doubt do you need to bring back to Allah?",
+  "question_ar": "أي شك تحتاج أن ترده إلى الله؟",
+  "question_fa": "کدام تردید را باید به خدا بازگردانی؟"
+ }
+}
