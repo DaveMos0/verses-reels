@@ -1,0 +1,55 @@
+{
+ "arabic": "وَلِكُلٍّ وِجْهَةٌ هُوَ مُوَلِّيهَا فَاسْتَبِقُوا الْخَيْرَاتِ أَيْنَ مَا تَكُونُوا يَأْتِ بِكُمُ اللَّهُ جَمِيعًا إِنَّ اللَّهَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+ "english": "For each [religious following] is a [prayer] direction toward which it faces. So race to [all that is] good. Wherever you may be, Allah will bring you forth [for judgement] all together. Indeed, Allah is over all things competent.",
+ "farsi": "و برای هر کسی قبله‌ای است که وی روی خود را به آن سوی می‌گرداند. پس در کارهای نیک بر یکدیگر سبقت گیرید. هر کجا که باشید، خداوند همگی شما را باز می‌آورد؛ در حقیقت خدا بر همه چیز تواناست.",
+ "core": {
+  "ar": "بدل أن تنشغل بالجدال، سابق إلى الخير.",
+  "en": "Instead of being caught up in argument, race towards good.",
+  "fa": "به جای درگیر شدن در بحث، به سوی خوبی‌ها بشتاب."
+ },
+ "insights": [
+  {
+   "title": "Everyone faces somewhere",
+   "ar": "لكل وجهة: كل إنسان يتجه نحو شيء في حياته.",
+   "en": "Every person is turned towards something in life.",
+   "fa": "هر کس سویی دارد: هر انسانی در زندگی به سوی چیزی رو کرده است."
+  },
+  {
+   "title": "A race, not a walk",
+   "ar": "سباق لا نزهة: الخير يحتاج إلى مبادرة وسرعة.",
+   "en": "Good deeds call for urgency, not someday.",
+   "fa": "مسابقه است نه گردش: کار خیر شتاب می‌خواهد، نه روزی دیگر."
+  },
+  {
+   "title": "All gathered in the end",
+   "ar": "جمع في النهاية: أينما كنت سيأتي بك الله.",
+   "en": "Wherever you are, Allah will bring everyone together.",
+   "fa": "همه در پایان گرد می‌آیند: هر جا باشی، خدا تو را می‌آورد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "افعل الخير اليوم ولا تؤجله.",
+   "en": "Do the good thing today instead of putting it off.",
+   "fa": "کار خوب را امروز انجام بده و به تأخیر نینداز."
+  },
+  {
+   "ar": "نافس الناس في الخير لا في الدنيا.",
+   "en": "Compete with others in goodness, not in possessions.",
+   "fa": "با دیگران در خوبی رقابت کن، نه در دارایی."
+  },
+  {
+   "ar": "تذكر أن الله قادر على جمع ما تفرق.",
+   "en": "Remember Allah can bring together what has been scattered.",
+   "fa": "به یاد آر که خدا می‌تواند پراکنده‌ها را گرد آورد."
+  }
+ ],
+ "essence": {
+  "ar": "لا تسأل أين يقف الناس، بل اسأل كم سبقت إلى الخير.",
+  "en": "Don't ask where others stand. Ask how fast you are moving towards good.",
+  "fa": "نپرس دیگران کجا ایستاده‌اند؛ بپرس خودت چقدر به سوی خوبی شتافته‌ای.",
+  "question": "What good thing could you race to before tonight?",
+  "question_ar": "ما الخير الذي تستطيع أن تسبق إليه قبل الليل؟",
+  "question_fa": "پیش از امشب به سوی کدام کار خوب می‌توانی بشتابی؟"
+ }
+}
