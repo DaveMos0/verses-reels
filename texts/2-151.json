@@ -1,0 +1,55 @@
+{
+ "arabic": "كَمَا أَرْسَلْنَا فِيكُمْ رَسُولًا مِّنكُمْ يَتْلُو عَلَيْكُمْ آيَاتِنَا وَيُزَكِّيكُمْ وَيُعَلِّمُكُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُعَلِّمُكُم مَّا لَمْ تَكُونُوا تَعْلَمُونَ",
+ "english": "Just as We have sent among you a messenger from yourselves reciting to you Our verses and purifying you and teaching you the Book and wisdom and teaching you that which you did not know.",
+ "farsi": "همان‌طور که در میان شما، فرستاده‌ای از خودتان روانه کردیم، که آیات ما را بر شما می‌خواند، و شما را پاک می‌گرداند، و به شما کتاب و حکمت می‌آموزد، و آنچه را نمی‌دانستید به شما یاد می‌دهد.",
+ "core": {
+  "ar": "بعث الله النبي ليرفعك: يتلو، ويزكي، ويعلّم.",
+  "en": "Allah sent the Prophet to lift you: to recite, to purify and to teach.",
+  "fa": "خدا پیامبر را فرستاد تا تو را بالا ببرد: بخواند، پاک کند و بیاموزد."
+ },
+ "insights": [
+  {
+   "title": "One of your own",
+   "ar": "رسول منكم: يعرف حياتكم ويفهم قلوبكم.",
+   "en": "A messenger from among the people, who knew their lives.",
+   "fa": "فرستاده‌ای از خودتان: زندگی‌تان را می‌شناسد و دل‌هایتان را می‌فهمد."
+  },
+  {
+   "title": "Purify, then teach",
+   "ar": "التزكية مع التعليم: العلم ينفع حين يزكو القلب.",
+   "en": "Knowledge does the most good in a heart being purified.",
+   "fa": "تزکیه همراه آموزش: دانش در دلی پاک بیشترین سود را دارد."
+  },
+  {
+   "title": "What you did not know",
+   "ar": "ما لم تكونوا تعلمون: الوحي يفتح أبوابًا لا يصلها العقل وحده.",
+   "en": "Revelation opens doors the mind could not reach alone.",
+   "fa": "آنچه نمی‌دانستید: وحی درهایی می‌گشاید که عقل به تنهایی به آن نمی‌رسد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اقرأ آية كل يوم وتأمل معناها.",
+   "en": "Read a verse every day and reflect on its meaning.",
+   "fa": "هر روز آیه‌ای بخوان و در معنایش تأمل کن."
+  },
+  {
+   "ar": "اعمل على تزكية نفسك لا على معلوماتك فقط.",
+   "en": "Work on purifying yourself, not only on what you know.",
+   "fa": "روی پاک کردن نفست کار کن، نه فقط روی دانسته‌هایت."
+  },
+  {
+   "ar": "تعلّم من سيرة النبي كيف تعيش الحكمة.",
+   "en": "Learn from the Prophet's life how wisdom is lived.",
+   "fa": "از سیره‌ی پیامبر بیاموز که حکمت چگونه زیسته می‌شود."
+  }
+ ],
+ "essence": {
+  "ar": "النبي جاء ليعلّمك ما تجهل ويطهّر ما تعلم.",
+  "en": "The Prophet came to teach what you didn't know and purify what you do.",
+  "fa": "پیامبر آمد تا آنچه نمی‌دانی را بیاموزد و آنچه می‌دانی را پاک کند.",
+  "question": "What has the Qur'an taught you that you never knew before?",
+  "question_ar": "ماذا علّمك القرآن مما لم تكن تعلم؟",
+  "question_fa": "قرآن چه چیزی به تو آموخت که پیش‌تر نمی‌دانستی؟"
+ }
+}
