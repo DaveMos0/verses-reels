@@ -1,0 +1,55 @@
+{
+ "arabic": "وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ وَحَيْثُ مَا كُنتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ لِئَلَّا يَكُونَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ إِلَّا الَّذِينَ ظَلَمُوا مِنْهُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِي وَلِأُتِمَّ نِعْمَتِي عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُونَ",
+ "english": "And from wherever you go out [for prayer], turn your face toward al-Masjid al-Haram. And wherever you [believers] may be, turn your faces toward it in order that the people will not have any argument against you, except for those of them who commit wrong; so fear them not but fear Me. And [it is] so I may complete My favor upon you and that you may be guided.",
+ "farsi": "و از هر جا بیرون آمدی، روی خود را به سوی مسجدالحرام بگردان، و هر جا بودید، روی خود را به سوی آن بگردانید، تا برای مردم، جز ستمکارانشان، بر شما حجتی نباشد. پس، از آنان نترسید و از من بترسید، تا نعمت خود را بر شما کامل گردانم، و باشد که هدایت شوید.",
+ "core": {
+  "ar": "اخشَ الله وحده، فهو الذي يتم نعمته عليك.",
+  "en": "Fear Allah alone. He is the One who completes His favour on you.",
+  "fa": "تنها از خدا بترس؛ اوست که نعمتش را بر تو کامل می‌کند."
+ },
+ "insights": [
+  {
+   "title": "Wherever you set out from",
+   "ar": "من حيث خرجت: الوجهة واحدة في السفر والحضر.",
+   "en": "At home or travelling, the direction stays the same.",
+   "fa": "از هر جا بیرون آمدی: در سفر و در خانه، جهت یکی است."
+  },
+  {
+   "title": "Fear Me, not them",
+   "ar": "لا تخشوهم واخشوني: خوف الناس يضعف، وخشية الله تقوّي.",
+   "en": "Fearing people weakens you; fearing Allah makes you steady.",
+   "fa": "از آنان نترسید و از من بترسید: ترس از مردم سست می‌کند و خشیت خدا استوار."
+  },
+  {
+   "title": "A favour completed",
+   "ar": "نعمة تامة: القبلة جزء من إتمام النعمة والهداية.",
+   "en": "The qiblah was part of Allah completing His blessing and guidance.",
+   "fa": "نعمتی کامل: قبله بخشی از کامل شدن نعمت و هدایت بود."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "حافظ على صلاتك أينما كنت.",
+   "en": "Keep your prayer wherever you are.",
+   "fa": "نمازت را هر جا که هستی نگه دار."
+  },
+  {
+   "ar": "لا تدع خوف كلام الناس يمنعك من الحق.",
+   "en": "Don't let fear of what people say keep you from what is right.",
+   "fa": "نگذار ترس از حرف مردم تو را از حق باز دارد."
+  },
+  {
+   "ar": "اشكر الله على نعمة الهداية كل يوم.",
+   "en": "Thank Allah for guidance every day.",
+   "fa": "هر روز خدا را برای نعمت هدایت شکر کن."
+  }
+ ],
+ "essence": {
+  "ar": "من خشي الله لم يخشَ أحدًا سواه.",
+  "en": "Whoever fears Allah has no one else to fear.",
+  "fa": "هر که از خدا بترسد، از هیچ کس دیگر نمی‌ترسد.",
+  "question": "Whose judgement do you fear more than Allah's?",
+  "question_ar": "حكم من تخشاه أكثر من حكم الله؟",
+  "question_fa": "از قضاوت چه کسی بیش از قضاوت خدا می‌ترسی؟"
+ }
+}
