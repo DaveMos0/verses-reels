@@ -1,0 +1,55 @@
+{
+ "arabic": "وَلَا تَقُولُوا لِمَن يُقْتَلُ فِي سَبِيلِ اللَّهِ أَمْوَاتٌ بَلْ أَحْيَاءٌ وَلَٰكِن لَّا تَشْعُرُونَ",
+ "english": "And do not say about those who are killed in the way of Allah, \"They are dead.\" Rather, they are alive, but you perceive [it] not.",
+ "farsi": "و کسانی را که در راه خدا کشته می‌شوند، مرده نخوانید، بلکه زنده‌اند، ولی شما نمی‌دانید.",
+ "core": {
+  "ar": "ما نراه نهاية قد يكون عند الله حياة.",
+  "en": "What looks like an ending to us can be life in Allah's sight.",
+  "fa": "آنچه به چشم ما پایان است، نزد خدا می‌تواند زندگی باشد."
+ },
+ "insights": [
+  {
+   "title": "Beyond what we see",
+   "ar": "وراء ما نرى: حواسنا لا تحيط بكل الحقيقة.",
+   "en": "Our senses do not take in the whole of reality.",
+   "fa": "فراتر از دیدنی‌ها: حواس ما همه‌ی حقیقت را در بر نمی‌گیرد."
+  },
+  {
+   "title": "Words carry weight",
+   "ar": "للكلمات وزن: نهى الله عن وصفهم بالأموات.",
+   "en": "Allah corrected even the word used for them.",
+   "fa": "کلمات وزن دارند: خدا حتی از مرده خواندنشان نهی کرد."
+  },
+  {
+   "title": "Comfort for the grieving",
+   "ar": "عزاء للمحزونين: من فقدوا أحبتهم في سبيل الله لم يخسروهم.",
+   "en": "A comfort to families: those they lost for Allah's sake are not gone.",
+   "fa": "تسلی برای داغداران: عزیزانی که در راه خدا رفتند، از دست نرفته‌اند."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "تذكّر أن الموت انتقال لا فناء.",
+   "en": "Remember that death is a passage, not an erasing.",
+   "fa": "به یاد آر که مرگ گذر است، نه نابودی."
+  },
+  {
+   "ar": "ادعُ لمن رحلوا، فصلتك بهم باقية.",
+   "en": "Pray for those who have passed; your bond with them remains.",
+   "fa": "برای رفتگان دعا کن؛ پیوندت با آنان باقی است."
+  },
+  {
+   "ar": "عش لما يبقى بعدك.",
+   "en": "Live for what lasts after you.",
+   "fa": "برای آنچه پس از تو می‌ماند زندگی کن."
+  }
+ ],
+ "essence": {
+  "ar": "ليس كل ما يغيب عن أعيننا قد انتهى.",
+  "en": "Not everything that leaves our sight has ended.",
+  "fa": "هر آنچه از دیده‌ی ما پنهان شد، به پایان نرسیده است.",
+  "question": "Who have you lost that you could pray for today?",
+  "question_ar": "من فقدت ويمكنك أن تدعو له اليوم؟",
+  "question_fa": "چه کسی را از دست داده‌ای که امروز می‌توانی برایش دعا کنی؟"
+ }
+}
