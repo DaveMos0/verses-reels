@@ -1,0 +1,55 @@
+{
+ "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+ "english": "O you who have believed, seek help through patience and prayer. Indeed, Allah is with the patient.",
+ "farsi": "ای کسانی که ایمان آورده‌اید، از شکیبایی و نماز یاری جویید؛ زیرا خدا با شکیبایان است.",
+ "core": {
+  "ar": "حين يثقل الحمل، الصبر والصلاة هما سندك.",
+  "en": "When life gets heavy, patience and prayer are what hold you up.",
+  "fa": "وقتی بار زندگی سنگین می‌شود، صبر و نماز تکیه‌گاه تو هستند."
+ },
+ "insights": [
+  {
+   "title": "Two tools, not one",
+   "ar": "أداتان لا أداة: الصبر يثبتك والصلاة تصلك بالله.",
+   "en": "Patience keeps you steady; prayer keeps you connected.",
+   "fa": "دو ابزار، نه یکی: صبر تو را استوار می‌کند و نماز تو را به خدا پیوند می‌دهد."
+  },
+  {
+   "title": "Seek help, actively",
+   "ar": "استعينوا: الصبر ليس انتظارًا سلبيًا بل طلب عون.",
+   "en": "Patience here is not passive waiting; it is reaching out for help.",
+   "fa": "یاری بجویید: صبر انتظارِ منفعل نیست، بلکه کمک خواستن است."
+  },
+  {
+   "title": "Allah is with you",
+   "ar": "معية الله: من صبر لم يكن وحده أبدًا.",
+   "en": "The patient are never alone; Allah is with them.",
+   "fa": "همراهی خدا: کسی که صبر کند هرگز تنها نیست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "إذا ضاق صدرك فقم إلى الصلاة.",
+   "en": "When your chest feels tight, stand up and pray.",
+   "fa": "وقتی دلت گرفت، برخیز و نماز بخوان."
+  },
+  {
+   "ar": "تنفّس قبل أن ترد، فالصبر يبدأ بلحظة.",
+   "en": "Take a breath before reacting; patience starts with one moment.",
+   "fa": "پیش از واکنش نفسی بکش؛ صبر با یک لحظه آغاز می‌شود."
+  },
+  {
+   "ar": "تذكر أن الله معك في كل امتحان.",
+   "en": "Remember Allah is with you in every test.",
+   "fa": "به یاد آر که خدا در هر آزمونی با توست."
+  }
+ ],
+ "essence": {
+  "ar": "لست وحدك؛ الله مع الصابرين.",
+  "en": "You are not alone. Allah is with the patient.",
+  "fa": "تنها نیستی؛ خدا با شکیبایان است.",
+  "question": "What are you carrying today that needs patience and prayer?",
+  "question_ar": "ما الذي تحمله اليوم ويحتاج إلى صبر وصلاة؟",
+  "question_fa": "امروز چه باری بر دوش داری که صبر و نماز می‌طلبد؟"
+ }
+}
