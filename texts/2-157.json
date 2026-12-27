@@ -1,0 +1,55 @@
+{
+ "arabic": "أُولَٰئِكَ عَلَيْهِمْ صَلَوَاتٌ مِّن رَّبِّهِمْ وَرَحْمَةٌ وَأُولَٰئِكَ هُمُ الْمُهْتَدُونَ",
+ "english": "Those are the ones upon whom are blessings from their Lord and mercy. And it is those who are the [rightly] guided.",
+ "farsi": "بر ایشان درودها و رحمتی از پروردگارشان باد؛ و راه‌یافتگان هم خود ایشانند.",
+ "core": {
+  "ar": "من صبر عند المصيبة نال صلوات الله ورحمته وهدايته.",
+  "en": "Those who are patient in hardship receive Allah's blessings, mercy and guidance.",
+  "fa": "کسی که در مصیبت صبر کند، درود و رحمت و هدایت خدا را می‌یابد."
+ },
+ "insights": [
+  {
+   "title": "Three gifts at once",
+   "ar": "ثلاث عطايا: صلوات ورحمة وهداية للصابرين.",
+   "en": "Blessings, mercy and guidance, all promised to the patient.",
+   "fa": "سه هدیه با هم: درود، رحمت و هدایت برای شکیبایان."
+  },
+  {
+   "title": "From their Lord",
+   "ar": "من ربهم: العطاء يأتي من الذي يربّيك ويعرف ألمك.",
+   "en": "The gift comes from the Lord who raised you and knows your pain.",
+   "fa": "از پروردگارشان: این عطا از کسی است که تو را پرورده و دردت را می‌داند."
+  },
+  {
+   "title": "Loss can lead to guidance",
+   "ar": "الفقد قد يهدي: المصيبة طريق إلى قرب الله.",
+   "en": "A loss met with patience can become a road to Allah.",
+   "fa": "فقدان می‌تواند راه‌نما باشد: مصیبتی که با صبر همراه شود، راهی به سوی خداست."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "انظر إلى ما ينتظرك من رحمة، لا إلى ما فقدت فقط.",
+   "en": "Look at the mercy waiting for you, not only at what you lost.",
+   "fa": "به رحمتی که در انتظار توست نگاه کن، نه فقط به آنچه از دست دادی."
+  },
+  {
+   "ar": "اجعل صبرك عبادة تتقرب بها إلى الله.",
+   "en": "Make your patience an act of worship.",
+   "fa": "صبرت را عبادتی کن که با آن به خدا نزدیک می‌شوی."
+  },
+  {
+   "ar": "ذكّر من حولك بهذا الوعد حين يُبتلون.",
+   "en": "Remind others of this promise when they are tested.",
+   "fa": "وقتی اطرافیانت آزموده می‌شوند، این وعده را به یادشان بیاور."
+  }
+ ],
+ "essence": {
+  "ar": "الصبر يفتح بابًا لا يفتحه شيء آخر.",
+  "en": "Patience opens a door that nothing else can.",
+  "fa": "صبر دری را می‌گشاید که هیچ چیز دیگر نمی‌گشاید.",
+  "question": "What test could become your door to Allah's mercy?",
+  "question_ar": "أي ابتلاء قد يصبح بابك إلى رحمة الله؟",
+  "question_fa": "کدام آزمون می‌تواند دری به سوی رحمت خدا برای تو باشد؟"
+ }
+}
