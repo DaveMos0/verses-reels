@@ -1,0 +1,55 @@
+{
+ "arabic": "الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+ "english": "Who, when disaster strikes them, say, \"Indeed we belong to Allah, and indeed to Him we will return.\"",
+ "farsi": "همان کسانی که چون مصیبتی به آنان برسد، می‌گویند: «ما از آنِ خدا هستیم، و به سوی او باز می‌گردیم.»",
+ "core": {
+  "ar": "في المصيبة، تذكّر لمن أنت وإلى أين ترجع.",
+  "en": "In hardship, remember who you belong to and where you are going.",
+  "fa": "در مصیبت به یاد آر از آنِ کیستی و به کجا بازمی‌گردی."
+ },
+ "insights": [
+  {
+   "title": "Nothing was ours",
+   "ar": "لا شيء ملكنا: كل ما عندنا أمانة من الله.",
+   "en": "Everything we have was entrusted to us by Allah.",
+   "fa": "هیچ چیز از آنِ ما نبود: هر چه داریم امانتی از خداست."
+  },
+  {
+   "title": "Words that steady the heart",
+   "ar": "كلمات تثبّت القلب: الاسترجاع يعيد الإنسان إلى أصله.",
+   "en": "These words bring a shaken heart back to its anchor.",
+   "fa": "کلماتی که دل را آرام می‌کند: استرجاع انسان را به اصلش بازمی‌گرداند."
+  },
+  {
+   "title": "A return, not a loss",
+   "ar": "رجوع لا خسارة: كل شيء يعود إلى صاحبه.",
+   "en": "What leaves us is returning to its Owner.",
+   "fa": "بازگشت است نه از دست دادن: هر چیز به صاحبش بازمی‌گردد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "قل إنا لله وإنا إليه راجعون عند كل فقد.",
+   "en": "Say Inna lillahi wa inna ilayhi raji'un at every loss.",
+   "fa": "در هر فقدانی بگو: إنا لله و إنا إلیه راجعون."
+  },
+  {
+   "ar": "عامل ما تملك على أنه أمانة.",
+   "en": "Treat what you have as a trust, not a possession.",
+   "fa": "با آنچه داری چون امانت رفتار کن، نه دارایی."
+  },
+  {
+   "ar": "واسِ من أصابته مصيبة بهذه الكلمات.",
+   "en": "Comfort someone who is grieving with these words.",
+   "fa": "داغداری را با این کلمات دلداری بده."
+  }
+ ],
+ "essence": {
+  "ar": "نحن لله، وإليه نعود؛ وهذا يكفي القلب.",
+  "en": "We belong to Allah, and to Him we return. That is enough for the heart.",
+  "fa": "ما از آنِ خداییم و به سوی او بازمی‌گردیم؛ این برای دل کافی است.",
+  "question": "What loss could you hand back to Allah today?",
+  "question_ar": "أي فقد تستطيع أن ترده إلى الله اليوم؟",
+  "question_fa": "امروز کدام فقدان را می‌توانی به خدا بسپاری؟"
+ }
+}
