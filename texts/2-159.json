@@ -1,0 +1,55 @@
+{
+ "arabic": "إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنزَلْنَا مِنَ الْبَيِّنَاتِ وَالْهُدَىٰ مِن بَعْدِ مَا بَيَّنَّاهُ لِلنَّاسِ فِي الْكِتَابِ أُولَٰئِكَ يَلْعَنُهُمُ اللَّهُ وَيَلْعَنُهُمُ اللَّاعِنُونَ",
+ "english": "Indeed, those who conceal what We sent down of clear proofs and guidance after We made it clear for the people in the Scripture - those are cursed by Allah and cursed by those who curse.",
+ "farsi": "کسانی که نشانه‌های روشن و رهنمودی را که فرو فرستاده‌ایم، بعد از آنکه آن را برای مردم در کتاب توضیح داده‌ایم، نهفته می‌دارند، آنان را خدا لعنت می‌کند و لعنت‌کنندگان لعنتشان می‌کنند.",
+ "core": {
+  "ar": "كتمان الحق الذي تعرفه ظلم للناس ولنفسك.",
+  "en": "Hiding a truth you know wrongs other people and wrongs you.",
+  "fa": "پنهان کردن حقی که می‌دانی، ستم به مردم و به خودت است."
+ },
+ "insights": [
+  {
+   "title": "Knowledge is a trust",
+   "ar": "العلم أمانة: من عرف الهدى مسؤول عن إيصاله.",
+   "en": "Whoever knows guidance is responsible for passing it on.",
+   "fa": "دانش امانت است: هر که هدایت را بشناسد، مسئول رساندن آن است."
+  },
+  {
+   "title": "Already made clear",
+   "ar": "بعد البيان: لا عذر لمن أخفى ما وضّحه الله.",
+   "en": "There is no excuse for hiding what Allah has already made plain.",
+   "fa": "پس از روشن شدن: برای پنهان کردن آنچه خدا روشن کرده، عذری نیست."
+  },
+  {
+   "title": "A serious warning",
+   "ar": "تحذير شديد: شدة الوعيد تدل على عظم الذنب.",
+   "en": "The strength of the warning shows how serious the wrong is.",
+   "fa": "هشداری سخت: شدت هشدار نشان می‌دهد این گناه چقدر بزرگ است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "شارك ما تعلمته من الخير بلطف.",
+   "en": "Share the good you have learned, gently.",
+   "fa": "خوبی‌هایی را که آموخته‌ای با مهربانی به دیگران برسان."
+  },
+  {
+   "ar": "لا تسكت عن الحق خوفًا من الناس.",
+   "en": "Don't stay silent about the truth out of fear of people.",
+   "fa": "از ترس مردم درباره‌ی حق سکوت نکن."
+  },
+  {
+   "ar": "كن صادقًا حتى حين لا يراك أحد.",
+   "en": "Be honest even when no one would know.",
+   "fa": "صادق باش، حتی وقتی کسی نمی‌فهمد."
+  }
+ ],
+ "essence": {
+  "ar": "الحق الذي تعرفه ليس لك وحدك.",
+  "en": "The truth you know was never meant for you alone.",
+  "fa": "حقی که می‌دانی تنها برای تو نیست.",
+  "question": "What truth do you know that someone near you needs to hear?",
+  "question_ar": "أي حق تعرفه يحتاج قريب منك أن يسمعه؟",
+  "question_fa": "کدام حقیقت را می‌دانی که کسی نزدیک تو باید بشنود؟"
+ }
+}
