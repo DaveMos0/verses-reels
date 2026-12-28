@@ -1,0 +1,55 @@
+{
+ "arabic": "إِلَّا الَّذِينَ تَابُوا وَأَصْلَحُوا وَبَيَّنُوا فَأُولَٰئِكَ أَتُوبُ عَلَيْهِمْ وَأَنَا التَّوَّابُ الرَّحِيمُ",
+ "english": "Except for those who repent and correct themselves and make evident [what they concealed]. Those - I will accept their repentance, and I am the Accepting of repentance, the Merciful.",
+ "farsi": "مگر کسانی که توبه کردند، و عمل خود را اصلاح نمودند، و حقیقت را آشکار کردند؛ پس بر آنان خواهم بخشود، و من توبه‌پذیر مهربانم.",
+ "core": {
+  "ar": "مهما كان الذنب، باب التوبة مفتوح لمن رجع وأصلح.",
+  "en": "However serious the wrong, the door of repentance is open to those who return and put things right.",
+  "fa": "هر قدر هم گناه بزرگ باشد، در توبه برای کسی که بازگردد و اصلاح کند باز است."
+ },
+ "insights": [
+  {
+   "title": "Right after the warning",
+   "ar": "بعد الوعيد مباشرة: يأتي الاستثناء ليفتح باب الأمل.",
+   "en": "Straight after a stern warning, Allah opens the door of hope.",
+   "fa": "درست پس از هشدار: استثنایی می‌آید که در امید را می‌گشاید."
+  },
+  {
+   "title": "Three steps back",
+   "ar": "ثلاث خطوات: توبة، ثم إصلاح، ثم بيان ما أُخفي.",
+   "en": "Repent, repair, then bring into the open what was hidden.",
+   "fa": "سه گام بازگشت: توبه، اصلاح، و آشکار کردن آنچه پنهان شده بود."
+  },
+  {
+   "title": "He loves to forgive",
+   "ar": "التواب الرحيم: صيغة المبالغة تعني أنه يقبل التوبة مرة بعد مرة.",
+   "en": "At-Tawwab means He accepts repentance again and again.",
+   "fa": "توبه‌پذیر مهربان: «تواب» یعنی بارها و بارها توبه را می‌پذیرد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تيأس من نفسك؛ ارجع اليوم.",
+   "en": "Don't give up on yourself; turn back today.",
+   "fa": "از خودت ناامید نشو؛ همین امروز بازگرد."
+  },
+  {
+   "ar": "أصلح ما أفسدت قدر استطاعتك.",
+   "en": "Repair what you damaged, as far as you can.",
+   "fa": "آنچه را خراب کردی، تا جایی که می‌توانی درست کن."
+  },
+  {
+   "ar": "افتح باب الأمل لمن أخطأ أمامك.",
+   "en": "Hold the door of hope open for others who have slipped.",
+   "fa": "در امید را برای کسی که خطا کرده باز نگه دار."
+  }
+ ],
+ "essence": {
+  "ar": "لا ذنب أكبر من رحمة التواب الرحيم.",
+  "en": "No wrong is bigger than the mercy of the One who keeps forgiving.",
+  "fa": "هیچ گناهی بزرگ‌تر از رحمت خدای توبه‌پذیر مهربان نیست.",
+  "question": "What could you put right today?",
+  "question_ar": "ما الذي تستطيع أن تصلحه اليوم؟",
+  "question_fa": "امروز چه چیزی را می‌توانی درست کنی؟"
+ }
+}
