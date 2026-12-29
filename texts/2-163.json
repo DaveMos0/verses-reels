@@ -1,0 +1,55 @@
+{
+ "arabic": "وَإِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ لَا إِلَٰهَ إِلَّا هُوَ الرَّحْمَٰنُ الرَّحِيمُ",
+ "english": "And your god is one God. There is no deity [worthy of worship] except Him, the Entirely Merciful, the Especially Merciful.",
+ "farsi": "و معبود شما، معبودی است یگانه، که هیچ معبودی جز او نیست، [و اوست] بخشایشگر مهربان.",
+ "core": {
+  "ar": "إله واحد يستحق قلبك كله، ورحمته تسع كل شيء.",
+  "en": "One God deserves your whole heart, and His mercy reaches everything.",
+  "fa": "خدایی یگانه سزاوار تمام دل توست، و رحمتش همه چیز را فرا می‌گیرد."
+ },
+ "insights": [
+  {
+   "title": "One, not many",
+   "ar": "واحد لا شريك له: لا تتوزع العبادة ولا الرجاء على غيره.",
+   "en": "Worship and hope are not split between many; they belong to Him alone.",
+   "fa": "یگانه و بی‌شریک: پرستش و امید میان دیگران تقسیم نمی‌شود."
+  },
+  {
+   "title": "Mercy named twice",
+   "ar": "الرحمن الرحيم: رحمة عامة لكل الخلق، ورحمة خاصة للمؤمنين.",
+   "en": "Ar-Rahman is mercy for all creation; Ar-Rahim is special mercy for the believers.",
+   "fa": "رحمان و رحیم: رحمتی عام برای همه آفریدگان، و رحمتی ویژه برای مؤمنان."
+  },
+  {
+   "title": "Right after the warnings",
+   "ar": "بعد آيات الوعيد: يذكّرنا الله أن بابه الواحد باب رحمة.",
+   "en": "After verses of warning, Allah reminds us that His one door is a door of mercy.",
+   "fa": "پس از آیات هشدار: خدا یادآوری می‌کند که درگاه یگانه‌اش درگاه رحمت است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اجعل وجهتك واحدة، يجتمع قلبك.",
+   "en": "Give your heart one direction, and it stops being pulled apart.",
+   "fa": "دلت را به یک سو بده تا پراکنده نشود."
+  },
+  {
+   "ar": "لا تعلّق أملك كله على الناس.",
+   "en": "Don't hang all your hope on people.",
+   "fa": "همه امیدت را به مردم نبند."
+  },
+  {
+   "ar": "ابدأ يومك بذكر الرحمن الرحيم.",
+   "en": "Begin your day by remembering the Most Merciful.",
+   "fa": "روزت را با یاد خدای بخشایشگر مهربان آغاز کن."
+  }
+ ],
+ "essence": {
+  "ar": "قلب واحد، لإله واحد رحيم.",
+  "en": "One heart, for the One who is merciful.",
+  "fa": "یک دل، برای خدای یگانه مهربان.",
+  "question": "Where is your heart being pulled in too many directions?",
+  "question_ar": "أين يتشتت قلبك بين اتجاهات كثيرة؟",
+  "question_fa": "دلت کجا میان سوهای بسیار پراکنده شده است؟"
+ }
+}
