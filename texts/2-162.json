@@ -1,0 +1,55 @@
+{
+ "arabic": "خَالِدِينَ فِيهَا لَا يُخَفَّفُ عَنْهُمُ الْعَذَابُ وَلَا هُمْ يُنظَرُونَ",
+ "english": "Abiding eternally therein. The punishment will not be lightened for them, nor will they be reprieved.",
+ "farsi": "در آن [لعنت] جاودانه‌اند؛ نه عذاب از آنان سبک گردد و نه مهلت یابند.",
+ "core": {
+  "ar": "الفرصة الآن؛ بعد الموت لا مهلة ولا تخفيف.",
+  "en": "The chance to turn back is now; after death there is no delay and no easing.",
+  "fa": "فرصت همین حالاست؛ پس از مرگ نه مهلتی هست و نه تخفیفی."
+ },
+ "insights": [
+  {
+   "title": "Read it with the verse before",
+   "ar": "مع الآية السابقة: الحديث عمن مات على الكفر ولم يتب.",
+   "en": "This describes those who died rejecting the truth without turning back.",
+   "fa": "همراه آیه پیش: سخن درباره کسانی است که بر انکار مردند و توبه نکردند."
+  },
+  {
+   "title": "No reprieve",
+   "ar": "لا يُنظَرون: لا يُعطَون وقتًا إضافيًا للاعتذار.",
+   "en": "They will not be given extra time to make excuses or amends.",
+   "fa": "مهلت نمی‌یابند: فرصتی دوباره برای عذرخواهی داده نمی‌شود."
+  },
+  {
+   "title": "Mercy in the warning",
+   "ar": "رحمة في التحذير: يخبرنا الله بالعاقبة ونحن ما زلنا قادرين على التغيير.",
+   "en": "Allah tells us the outcome while we can still change course.",
+   "fa": "رحمت در هشدار: خدا پایان کار را می‌گوید وقتی هنوز می‌توانیم مسیر را عوض کنیم."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تؤجل التوبة إلى غد غير مضمون.",
+   "en": "Don't put off repentance to a tomorrow you aren't promised.",
+   "fa": "توبه را به فردایی که تضمینی برایش نیست موکول نکن."
+  },
+  {
+   "ar": "عامل كل يوم على أنه فرصة للرجوع.",
+   "en": "Treat each day as a fresh chance to return.",
+   "fa": "هر روز را فرصتی تازه برای بازگشت بدان."
+  },
+  {
+   "ar": "اجعل الخوف من العاقبة دافعًا للعمل لا لليأس.",
+   "en": "Let fear of the outcome move you to act, not to despair.",
+   "fa": "بگذار ترس از عاقبت تو را به عمل وادارد، نه به ناامیدی."
+  }
+ ],
+ "essence": {
+  "ar": "اليوم مهلة؛ وغدًا قد لا تكون.",
+  "en": "Today is your reprieve; tomorrow may not be.",
+  "fa": "امروز مهلت توست؛ شاید فردا نباشد.",
+  "question": "What have you been putting off that you could fix today?",
+  "question_ar": "ما الذي تؤجله ويمكنك إصلاحه اليوم؟",
+  "question_fa": "چه چیزی را عقب انداخته‌ای که امروز می‌توانی درستش کنی؟"
+ }
+}
