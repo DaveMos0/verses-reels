@@ -1,6 +1,8 @@
 """Build a 1080x1920 verse reel that runs like a short film.
 
 Audio: Arabic recitation, then the English reading, over a quiet background bed.
+With spec "order": "en_first" (default from 29 Dec 2026, Davood): English card and reading first,
+then the Arabic verse card with the recitation, then the commentary cards over the bed.
 Picture: slow zoom on a scenery photo with translucent cards:
   scene 1  the verse (Arabic, English, Farsi), about the first half
   scene 2  Core Meaning
@@ -94,6 +96,25 @@ def verse_scene(spec, fonts):
     return im
 
 
+def english_scene(spec, fonts):
+    """Opening card when the English comes first (Davood, 29 Dec 2026): English translation, then Farsi."""
+    im, d = frame(spec, fonts)
+    parts = [
+        (spec["english"], fonts["en"], 54, 30, 760, 1.32, {}, INK),
+        (spec["farsi"], fonts["fa"], 40, 24, 520, 1.6, RTL_FA, INK),
+    ]
+    blocks = []
+    for text, font, big, small, maxh, sp, kw, col in parts:
+        f, ls, lh = fit(d, text, font, big, small, INNER, maxh, sp, **kw)
+        blocks.append((f, ls, lh, kw, col, len(ls) * lh + 70))
+    y = max(270, (H - sum(b[5] for b in blocks) - 26) // 2 - 40)
+    for f, ls, lh, kw, col, h in blocks:
+        d.rounded_rectangle([X0, y, X1, y + h], 32, fill=CREAM + (CARD_ALPHA,), outline=GOLD + (255,), width=4)
+        centred(d, y + 35, ls, f, lh, col, **kw)
+        y += h + 26
+    return im
+
+
 def section_scene(spec, fonts, heading, rows):
     """rows: list of (arabic, english, farsi, english_size). Drawn in one card under a heading tab.
     Davood 10 Dec 2026: commentary cards show Arabic, English and Farsi (Arabic first, as on the verse card)."""
@@ -133,7 +154,7 @@ def section_scene(spec, fonts, heading, rows):
 
 
 def scenes(spec, fonts):
-    out = [verse_scene(spec, fonts)]
+    out = ([english_scene(spec, fonts)] if spec.get("order") == "en_first" else []) + [verse_scene(spec, fonts)]
     if spec.get("core"):
         c = spec["core"]
         out.append(section_scene(spec, fonts, "Core Meaning", [(c.get("ar"), c["en"], c["fa"], 64)]))
@@ -167,10 +188,20 @@ def main():
         im.save(p)
         paths.append(p)
 
-    lead, gap, tail = 0.3, 0.8, 2.0   # 7 Dec review: 58-77% skip in first 3 s, so recitation starts almost at once
+    lead, gap, tail = 0.3, 0.8, 2.0   # 7 Dec review: 58-77% skip in first 3 s, so the voice starts almost at once
     da, de = dur(spec["ar_audio"]), dur(spec["en_audio"])
     audio_total = lead + da + gap + de + tail
-    if len(paths) == 1:
+    en_first = spec.get("order") == "en_first"
+    if en_first:
+        # Davood 29 Dec 2026: English translation first (card + Ibrahim Walk), then the Arabic verse card with
+        # Alafasy's recitation, then the commentary cards over the bed sound.
+        t_en = lead + de + gap / 2
+        t_ar = t_en + gap / 2 + da + 0.6
+        n_c = len(paths) - 2
+        times = [(0, t_en), (t_en, t_ar)] + [(t_ar + i * 6.0, t_ar + (i + 1) * 6.0) for i in range(n_c)]
+        total = times[-1][1] if n_c else t_ar + tail
+        first_start, second_start = lead, lead + de + gap
+    elif len(paths) == 1:
         times = [(0, audio_total)]
         total = audio_total
     else:
@@ -178,6 +209,8 @@ def main():
         each = max((audio_total - t_v) / (len(paths) - 1), 6.0)
         total = t_v + each * (len(paths) - 1)
         times = [(0, t_v)] + [(t_v + i * each, t_v + (i + 1) * each) for i in range(len(paths) - 1)]
+    if not en_first:
+        first_start, second_start = lead, lead + da + gap
 
     bw, bh = bg.size
     fc = [f"[0:v]scale={bw}:{bh},zoompan=z='min(1+0.00025*on,1.12)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
@@ -191,8 +224,10 @@ def main():
         last = f"b{i + 1}"
     fc.append(f"[{last}]format=yuv420p[v]")
     n = len(paths) + 1
-    fc.append(f"[{n}:a]adelay={int(lead * 1000)}:all=1[a1]")
-    fc.append(f"[{n + 1}:a]adelay={int((lead + da + gap) * 1000)}:all=1[a2]")
+    # input n is the Arabic, n+1 the English; a1/a2 are delayed to their slots in the running order
+    ar_at, en_at = (second_start, first_start) if en_first else (first_start, second_start)
+    fc.append(f"[{n}:a]adelay={int(ar_at * 1000)}:all=1[a1]")
+    fc.append(f"[{n + 1}:a]adelay={int(en_at * 1000)}:all=1[a2]")
     fc.append(f"[{n + 2}:a]volume=0.12,afade=in:d=1.5,afade=out:st={total - 2.5:.2f}:d=2.5[bed]")
     fc.append(f"[a1][a2][bed]amix=inputs=3:normalize=0:duration=longest,atrim=0:{total:.2f},loudnorm=I=-14:TP=-1.5[a]")
 

@@ -74,7 +74,7 @@ def main():
     beds = sorted(f for f in os.listdir(REPO) if f.endswith(".mp3"))
     bed = os.path.join(REPO, beds[rnd.randrange(len(beds))])
     fd = os.environ.get("REEL_FONTS", f"{REPO}/fonts")
-    spec = dict(ref=f"{s}:{a}", **text, bg_image=bg, bed_audio=bed, ar_audio=ar, en_audio=en,
+    spec = dict(ref=f"{s}:{a}", order=os.environ.get("REEL_ORDER", "en_first"), **text, bg_image=bg, bed_audio=bed, ar_audio=ar, en_audio=en,
                 fonts={"ar": f"{fd}/AmiriQuran.ttf", "en": f"{fd}/Amiri-Regular.ttf", "ar_text": f"{fd}/Amiri-Regular.ttf",
                        "en_bold": f"{fd}/Amiri-Bold.ttf", "fa": f"{fd}/Vazirmatn-Regular.ttf"})
     sp = f"{wd}/spec.json"; json.dump(spec, open(sp, "w"), ensure_ascii=False)
