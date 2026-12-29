@@ -1,8 +1,9 @@
 """Build a 1080x1920 verse reel that runs like a short film.
 
 Audio: Arabic recitation, then the English reading, over a quiet background bed.
-With spec "order": "en_first" (default from 29 Dec 2026, Davood): English card and reading first,
-then the Arabic verse card with the recitation, then the commentary cards over the bed.
+With spec "order": "en_first" (default from 29 Dec 2026, Davood): the verse card (Arabic, English, Farsi)
+is on screen from the first frame while the English reading plays, then Alafasy's recitation, then the
+commentary cards over the bed. Only the audio order changes (Davood's correction, 29 Dec evening).
 Picture: slow zoom on a scenery photo with translucent cards:
   scene 1  the verse (Arabic, English, Farsi), about the first half
   scene 2  Core Meaning
@@ -154,7 +155,7 @@ def section_scene(spec, fonts, heading, rows):
 
 
 def scenes(spec, fonts):
-    out = ([english_scene(spec, fonts)] if spec.get("order") == "en_first" else []) + [verse_scene(spec, fonts)]
+    out = [verse_scene(spec, fonts)]
     if spec.get("core"):
         c = spec["core"]
         out.append(section_scene(spec, fonts, "Core Meaning", [(c.get("ar"), c["en"], c["fa"], 64)]))
@@ -193,12 +194,11 @@ def main():
     audio_total = lead + da + gap + de + tail
     en_first = spec.get("order") == "en_first"
     if en_first:
-        # Davood 29 Dec 2026: English translation first (card + Ibrahim Walk), then the Arabic verse card with
-        # Alafasy's recitation, then the commentary cards over the bed sound.
-        t_en = lead + de + gap / 2
-        t_ar = t_en + gap / 2 + da + 0.6
-        n_c = len(paths) - 2
-        times = [(0, t_en), (t_en, t_ar)] + [(t_ar + i * 6.0, t_ar + (i + 1) * 6.0) for i in range(n_c)]
+        # Davood 29 Dec 2026: the verse card (Arabic first on screen) stays up from the start through the
+        # English reading and then Alafasy's recitation; the commentary cards follow over the bed sound.
+        t_ar = lead + de + gap + da + 0.6
+        n_c = len(paths) - 1
+        times = [(0, t_ar)] + [(t_ar + i * 6.0, t_ar + (i + 1) * 6.0) for i in range(n_c)]
         total = times[-1][1] if n_c else t_ar + tail
         first_start, second_start = lead, lead + de + gap
     elif len(paths) == 1:
