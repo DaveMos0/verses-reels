@@ -1,0 +1,55 @@
+{
+ "arabic": "وَمِنَ النَّاسِ مَنْ يَتَّخِذُ مِنْ دُونِ اللَّهِ أَنْدَادًا يُحِبُّونَهُمْ كَحُبِّ اللَّهِ وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِلَّهِ وَلَوْ يَرَى الَّذِينَ ظَلَمُوا إِذْ يَرَوْنَ الْعَذَابَ أَنَّ الْقُوَّةَ لِلَّهِ جَمِيعًا وَأَنَّ اللَّهَ شَدِيدُ الْعَذَابِ",
+ "english": "And [yet], among the people are those who take other than Allah as equals [to Him]. They love them as they [should] love Allah. But those who believe are stronger in love for Allah. And if only they who have wronged would consider [that] when they see the punishment, [they will be certain] that all power belongs to Allah and that Allah is severe in punishment.",
+ "farsi": "و برخی از مردم، در برابر خدا، همانندهایی [برای او] برمی‌گزینند، و آنها را چون دوستی خدا، دوست می‌دارند؛ ولی کسانی که ایمان آورده‌اند، به خدا محبت بیشتری دارند. کسانی که [با برگزیدن بتها، به خود] ستم نموده‌اند، اگر می‌دانستند هنگامی که عذاب را مشاهده کنند، تمام نیرو[ها] از آنِ خداست، و خدا سخت‌کیفر است.",
+ "core": {
+  "ar": "ما تحبه أكثر من كل شيء هو ما تعبده؛ فاجعل أعظم حبك لله.",
+  "en": "Whatever you love above everything else is what you really serve, so give your greatest love to Allah.",
+  "fa": "آنچه را بیش از همه دوست داری، در واقع می‌پرستی؛ پس بزرگ‌ترین محبتت را به خدا بده."
+ },
+ "insights": [
+  {
+   "title": "Rivals of the heart",
+   "ar": "الأنداد ليست أصنامًا فقط: قد تكون مالًا أو شهرة أو شخصًا.",
+   "en": "Rivals to Allah are not only idols; they can be money, status or a person.",
+   "fa": "همانندها فقط بت نیستند: می‌توانند پول، شهرت یا یک انسان باشند."
+  },
+  {
+   "title": "Stronger in love",
+   "ar": "أشد حبًا لله: الإيمان حب قبل أن يكون قواعد.",
+   "en": "Believers love Allah more strongly; faith is love before it is rules.",
+   "fa": "محبت بیشتر به خدا: ایمان پیش از آنکه قانون باشد، محبت است."
+  },
+  {
+   "title": "All power is His",
+   "ar": "القوة لله جميعًا: كل ما تعلقت به غيره سيخذلك يومًا.",
+   "en": "All power belongs to Allah; anything else you lean on will fail you one day.",
+   "fa": "همه نیرو از آنِ خداست: هر تکیه‌گاه دیگری روزی تو را رها می‌کند."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اسأل نفسك: ما الذي يشغل قلبك أكثر من الله؟",
+   "en": "Ask yourself what fills your heart more than Allah.",
+   "fa": "از خودت بپرس: چه چیزی بیش از خدا دلت را پر کرده است؟"
+  },
+  {
+   "ar": "أحب الناس والأشياء، لكن في مكانها الصحيح.",
+   "en": "Love people and things, but keep them in their right place.",
+   "fa": "مردم و چیزها را دوست بدار، اما در جای درستشان."
+  },
+  {
+   "ar": "قوِّ حبك لله بذكره وشكره كل يوم.",
+   "en": "Grow your love for Allah by remembering and thanking Him daily.",
+   "fa": "محبتت به خدا را با یاد و شکر هر روزه‌اش بیشتر کن."
+  }
+ ],
+ "essence": {
+  "ar": "ما تحبه أكثر يقودك؛ فليكن الله.",
+  "en": "What you love most leads you; let it be Allah.",
+  "fa": "آنچه بیشتر دوست داری تو را می‌برد؛ بگذار خدا باشد.",
+  "question": "What competes with Allah for your heart?",
+  "question_ar": "ما الذي ينافس حب الله في قلبك؟",
+  "question_fa": "چه چیزی در دلت با محبت خدا رقابت می‌کند؟"
+ }
+}
