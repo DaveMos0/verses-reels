@@ -1,0 +1,55 @@
+{
+ "arabic": "إِذْ تَبَرَّأَ الَّذِينَ اتُّبِعُوا مِنَ الَّذِينَ اتَّبَعُوا وَرَأَوُا الْعَذَابَ وَتَقَطَّعَتْ بِهِمُ الْأَسْبَابُ",
+ "english": "[And they should consider that] when those who have been followed disassociate themselves from those who followed [them], and they [all] see the punishment, and cut off from them are the ties [of relationship],",
+ "farsi": "آنگاه که پیشوایان، از پیروان خود بیزاری جویند، و عذاب را مشاهده کنند، و میانشان پیوندها بریده گردد.",
+ "core": {
+  "ar": "من تتبعه في الباطل لن يقف معك يوم الحساب.",
+  "en": "Those you follow into wrong will not stand with you on the Day of Judgement.",
+  "fa": "کسی که در راه باطل از او پیروی کنی، روز حساب کنارت نمی‌ایستد."
+ },
+ "insights": [
+  {
+   "title": "Leaders walk away",
+   "ar": "المتبوعون يتبرؤون: من أضلّوا الناس يتنكرون لهم.",
+   "en": "Those who led people astray will disown the very people who followed them.",
+   "fa": "پیشوایان بیزاری می‌جویند: گمراه‌کنندگان، پیروان خود را انکار می‌کنند."
+  },
+  {
+   "title": "Every tie is cut",
+   "ar": "تقطعت الأسباب: لا قرابة ولا مصلحة ولا ولاء ينفع يومها.",
+   "en": "No family link, shared interest or loyalty will help on that day.",
+   "fa": "پیوندها بریده می‌شود: نه خویشاوندی، نه منفعت و نه وفاداری سودی ندارد."
+  },
+  {
+   "title": "Choose who you follow",
+   "ar": "المسؤولية فردية: كل إنسان يُسأل عمن اتبع ولماذا.",
+   "en": "Each person will answer for whom they followed and why.",
+   "fa": "مسئولیت فردی است: هر کس درباره اینکه از چه کسی پیروی کرد پرسیده می‌شود."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تتبع أحدًا اتباعًا أعمى.",
+   "en": "Don't follow anyone blindly.",
+   "fa": "از هیچ‌کس کورکورانه پیروی نکن."
+  },
+  {
+   "ar": "زن من تقتدي بهم بميزان الحق.",
+   "en": "Weigh the people you look up to against the truth.",
+   "fa": "الگوهایت را با معیار حق بسنج."
+  },
+  {
+   "ar": "ابنِ علاقاتك مع من يقربك إلى الله.",
+   "en": "Build your bonds with people who bring you closer to Allah.",
+   "fa": "پیوندهایت را با کسانی بساز که تو را به خدا نزدیک‌تر می‌کنند."
+  }
+ ],
+ "essence": {
+  "ar": "اتبع من سيبقى معك حين تنقطع كل الحبال.",
+  "en": "Follow the One who stays when every other tie is cut.",
+  "fa": "پیرو کسی باش که وقتی همه پیوندها بریده شد، با تو می‌ماند.",
+  "question": "Whose voice are you following without questioning it?",
+  "question_ar": "صوت من تتبعه دون أن تسأل؟",
+  "question_fa": "صدای چه کسی را بی‌پرسش دنبال می‌کنی؟"
+ }
+}
