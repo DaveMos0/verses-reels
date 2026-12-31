@@ -1,0 +1,55 @@
+{
+ "arabic": "إِنَّمَا يَأْمُرُكُمْ بِالسُّوءِ وَالْفَحْشَاءِ وَأَنْ تَقُولُوا عَلَى اللَّهِ مَا لَا تَعْلَمُونَ",
+ "english": "He only orders you to evil and immorality and to say about Allah what you do not know.",
+ "farsi": "[او] شما را فقط به بدی و زشتی فرمان می‌دهد، و [وا می‌دارد] تا چیزهایی را که نمی‌دانید به خدا نسبت دهید.",
+ "core": {
+  "ar": "وسوسة الشيطان معروفة باتجاهها: إلى السوء، وإلى الكلام عن الله بغير علم.",
+  "en": "Satan's whispers can be known by where they point: towards wrong, and towards speaking about Allah without knowledge.",
+  "fa": "وسوسه شیطان را از جهتش می‌شناسی: به سوی بدی، و سخن گفتن درباره خدا بدون دانش."
+ },
+ "insights": [
+  {
+   "title": "Three things he calls to",
+   "ar": "السوء والفحشاء والقول على الله بغير علم: ثلاث دعوات للشيطان.",
+   "en": "Evil, indecency and false claims about Allah are what he invites to.",
+   "fa": "بدی، زشتی و نسبت ناروا به خدا: سه دعوت شیطان."
+  },
+  {
+   "title": "Words about Allah",
+   "ar": "القول على الله بلا علم ذُكر مع الفواحش لخطورته.",
+   "en": "Speaking about Allah without knowledge is listed beside indecency because it is so serious.",
+   "fa": "سخن بی‌دانش درباره خدا، به سبب خطرش کنار زشتی‌ها آمده است."
+  },
+  {
+   "title": "A test for every thought",
+   "ar": "إن دعتك فكرة إلى سوء فاعرف مصدرها.",
+   "en": "If a thought pushes you towards harm, you know where it comes from.",
+   "fa": "اگر فکری تو را به بدی می‌کشاند، سرچشمه‌اش را بشناس."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تتكلم في الدين بغير علم.",
+   "en": "Don't speak about the religion without knowledge.",
+   "fa": "درباره دین بی‌دانش سخن نگو."
+  },
+  {
+   "ar": "قل لا أعلم حين لا تعلم.",
+   "en": "Say \"I don't know\" when you don't know.",
+   "fa": "وقتی نمی‌دانی، بگو نمی‌دانم."
+  },
+  {
+   "ar": "اعرض أفكارك على ما أمر الله به.",
+   "en": "Measure your impulses against what Allah has commanded.",
+   "fa": "انگیزه‌هایت را با فرمان خدا بسنج."
+  }
+ ],
+ "essence": {
+  "ar": "اعرف الوسوسة من وجهتها.",
+  "en": "Know a whisper by where it leads.",
+  "fa": "وسوسه را از مقصدش بشناس.",
+  "question": "Which thought keeps pushing you towards what you know is wrong?",
+  "question_ar": "أي فكرة تدفعك نحو ما تعلم أنه خطأ؟",
+  "question_fa": "کدام فکر مدام تو را به سوی کاری می‌کشاند که می‌دانی نادرست است؟"
+ }
+}
