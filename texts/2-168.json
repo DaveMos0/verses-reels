@@ -1,0 +1,55 @@
+{
+ "arabic": "يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا وَلَا تَتَّبِعُوا خُطُوَاتِ الشَّيْطَانِ إِنَّهُ لَكُمْ عَدُوٌّ مُبِينٌ",
+ "english": "O mankind, eat from whatever is on earth [that is] lawful and good and do not follow the footsteps of Satan. Indeed, he is to you a clear enemy.",
+ "farsi": "ای مردم، از آنچه در زمین است، حلال و پاکیزه را بخورید؛ و از گامهای شیطان پیروی مکنید؛ که او دشمن آشکار شماست.",
+ "core": {
+  "ar": "ما تأكله يشكّلك؛ فاختر الحلال الطيب واحذر الخطوات الصغيرة نحو الخطأ.",
+  "en": "What you take in shapes you, so choose what is lawful and good, and watch the small steps towards wrong.",
+  "fa": "آنچه می‌خوری تو را می‌سازد؛ پس حلال و پاکیزه را برگزین و از گام‌های کوچک به سوی خطا بپرهیز."
+ },
+ "insights": [
+  {
+   "title": "Addressed to all people",
+   "ar": "يا أيها الناس: الخطاب للبشر جميعًا، لا للمؤمنين وحدهم.",
+   "en": "This call is to all of humanity, not only to believers.",
+   "fa": "ای مردم: خطاب به همه انسان‌هاست، نه فقط مؤمنان."
+  },
+  {
+   "title": "Lawful and good",
+   "ar": "حلالًا طيبًا: ليس المهم أن يكون مباحًا فقط، بل نقيًا نافعًا أيضًا.",
+   "en": "It is not enough to be permitted; it should also be pure and wholesome.",
+   "fa": "حلال و پاکیزه: تنها مجاز بودن کافی نیست؛ باید پاک و سودمند هم باشد."
+  },
+  {
+   "title": "Footsteps, not leaps",
+   "ar": "خطوات الشيطان: لا يدعوك إلى الكبيرة مرة واحدة، بل خطوة بعد خطوة.",
+   "en": "Satan rarely asks for a big leap; he leads one small step at a time.",
+   "fa": "گام‌های شیطان: یکباره به گناه بزرگ نمی‌خواند، بلکه گام به گام."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "تحرَّ مصدر رزقك وطعامك.",
+   "en": "Check where your food and your income come from.",
+   "fa": "منشأ روزی و خوراکت را بررسی کن."
+  },
+  {
+   "ar": "استمتع بالطيبات بشكر واعتدال.",
+   "en": "Enjoy good things with gratitude and moderation.",
+   "fa": "از نعمت‌های پاک با شکر و اعتدال بهره ببر."
+  },
+  {
+   "ar": "قف عند أول خطوة خاطئة قبل أن تتبعها خطوات.",
+   "en": "Stop at the first wrong step before others follow it.",
+   "fa": "در نخستین گام نادرست بایست، پیش از آنکه گام‌های دیگر بیاید."
+  }
+ ],
+ "essence": {
+  "ar": "كل طيبًا، وامشِ بحذر.",
+  "en": "Take in what is good, and watch where your steps lead.",
+  "fa": "پاکیزه بخور و مراقب گام‌هایت باش.",
+  "question": "What small step is leading you somewhere you don't want to go?",
+  "question_ar": "أي خطوة صغيرة تقودك إلى حيث لا تريد؟",
+  "question_fa": "کدام گام کوچک تو را به جایی می‌برد که نمی‌خواهی؟"
+ }
+}
