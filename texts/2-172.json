@@ -1,0 +1,55 @@
+{
+ "arabic": "يَا أَيُّهَا الَّذِينَ آمَنُوا كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ وَاشْكُرُوا لِلَّهِ إِنْ كُنْتُمْ إِيَّاهُ تَعْبُدُونَ",
+ "english": "O you who have believed, eat from the good things which We have provided for you and be grateful to Allah if it is [indeed] Him that you worship.",
+ "farsi": "ای کسانی که ایمان آورده‌اید، از نعمت‌های پاکیزه‌ای که روزی شما کرده‌ایم، بخورید و خدا را شکر کنید، اگر تنها او را می‌پرستید.",
+ "core": {
+  "ar": "الشكر على النعم اليومية جزء من العبادة.",
+  "en": "Thanking Allah for everyday blessings is part of worshipping Him.",
+  "fa": "شکر نعمت‌های روزانه بخشی از پرستش خداست."
+ },
+ "insights": [
+  {
+   "title": "Now to the believers",
+   "ar": "بعد خطاب الناس جميعًا، يأتي الخطاب للمؤمنين خاصة.",
+   "en": "After addressing all people, the verse now speaks to the believers.",
+   "fa": "پس از خطاب به همه مردم، اکنون به مؤمنان خطاب می‌شود."
+  },
+  {
+   "title": "Provision is a gift",
+   "ar": "ما رزقناكم: كل لقمة عطاء من الله.",
+   "en": "Every mouthful is something Allah has provided.",
+   "fa": "آنچه روزی‌تان کردیم: هر لقمه بخششی از خداست."
+  },
+  {
+   "title": "Gratitude proves worship",
+   "ar": "إن كنتم إياه تعبدون: الشكر علامة صدق العبادة.",
+   "en": "Gratitude is a sign that your worship is sincere.",
+   "fa": "اگر تنها او را می‌پرستید: شکر نشانه راستی پرستش است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "سمِّ الله قبل الطعام واحمده بعده.",
+   "en": "Say Allah's name before you eat and praise Him after.",
+   "fa": "پیش از غذا نام خدا را ببر و پس از آن سپاسش بگو."
+  },
+  {
+   "ar": "لاحظ نعمة صغيرة اليوم واشكر عليها.",
+   "en": "Notice one small blessing today and give thanks for it.",
+   "fa": "امروز نعمتی کوچک را ببین و برایش شکر کن."
+  },
+  {
+   "ar": "اختر الطيب من الطعام، لا الحلال فقط.",
+   "en": "Choose what is wholesome, not only what is allowed.",
+   "fa": "پاکیزه را برگزین، نه فقط حلال را."
+  }
+ ],
+ "essence": {
+  "ar": "كل من الطيبات، ولا تنسَ من رزقك.",
+  "en": "Enjoy the good things, and never forget who provided them.",
+  "fa": "از پاکیزه‌ها بخور و روزی‌دهنده‌ات را فراموش نکن.",
+  "question": "What blessing have you stopped noticing?",
+  "question_ar": "أي نعمة توقفت عن ملاحظتها؟",
+  "question_fa": "کدام نعمت را دیگر نمی‌بینی؟"
+ }
+}
