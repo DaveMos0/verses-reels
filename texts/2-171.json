@@ -1,0 +1,55 @@
+{
+ "arabic": "وَمَثَلُ الَّذِينَ كَفَرُوا كَمَثَلِ الَّذِي يَنْعِقُ بِمَا لَا يَسْمَعُ إِلَّا دُعَاءً وَنِدَاءً صُمٌّ بُكْمٌ عُمْيٌ فَهُمْ لَا يَعْقِلُونَ",
+ "english": "The example of those who disbelieve is like that of one who shouts at what hears nothing but calls and cries - deaf, dumb and blind, so they do not understand.",
+ "farsi": "و مَثَل [دعوت‌کننده] کسانی که کفر ورزیدند، چون مثل کسی است که حیوانی را که جز صدا و ندایی [مبهم چیزی] نمی‌شنود، بانگ می‌زند. [آری،] کرند، لالند، کورند [و] درنمی‌یابند.",
+ "core": {
+  "ar": "قد تسمع الكلمات ولا تفهم شيئًا إذا أغلقت قلبك.",
+  "en": "You can hear every word and understand nothing if your heart is closed.",
+  "fa": "اگر دلت بسته باشد، می‌توانی همه کلمات را بشنوی و هیچ نفهمی."
+ },
+ "insights": [
+  {
+   "title": "Sound without meaning",
+   "ar": "لا يسمع إلا دعاء ونداء: تصل الأصوات ولا يصل المعنى.",
+   "en": "The sound arrives, but the meaning never does.",
+   "fa": "جز صدا و ندا نمی‌شنود: صدا می‌رسد، اما معنا نه."
+  },
+  {
+   "title": "Deaf, dumb and blind",
+   "ar": "صم بكم عمي: الحواس سليمة، لكنها معطلة عن الحق.",
+   "en": "Their senses work, yet they are switched off to the truth.",
+   "fa": "کر و لال و کور: حواس سالم است، اما به روی حق بسته است."
+  },
+  {
+   "title": "Follows blind imitation",
+   "ar": "جاء المثل بعد ذم التقليد الأعمى للآباء في الآية السابقة.",
+   "en": "The parable follows the previous verse, which criticised blindly copying forefathers.",
+   "fa": "این مثل پس از نکوهش تقلید کورکورانه از پدران در آیه پیش آمده است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "اسمع لتفهم، لا لترد فقط.",
+   "en": "Listen to understand, not only to reply.",
+   "fa": "برای فهمیدن گوش کن، نه فقط برای پاسخ دادن."
+  },
+  {
+   "ar": "تدبّر ما تقرأ من القرآن ولو آية واحدة.",
+   "en": "Reflect on what you read of the Qur'an, even a single verse.",
+   "fa": "در آنچه از قرآن می‌خوانی تدبر کن، حتی یک آیه."
+  },
+  {
+   "ar": "لا تقبل شيئًا لمجرد أنه مألوف.",
+   "en": "Don't accept something only because it is familiar.",
+   "fa": "چیزی را فقط چون آشناست نپذیر."
+  }
+ ],
+ "essence": {
+  "ar": "افتح قلبك قبل أذنيك.",
+  "en": "Open your heart before your ears.",
+  "fa": "پیش از گوش‌هایت، دلت را باز کن.",
+  "question": "What truth have you been hearing but not really listening to?",
+  "question_ar": "أي حق تسمعه ولا تصغي إليه حقًا؟",
+  "question_fa": "کدام حقیقت را می‌شنوی اما واقعاً به آن گوش نمی‌دهی؟"
+ }
+}
