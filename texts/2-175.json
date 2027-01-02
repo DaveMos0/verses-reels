@@ -1,0 +1,55 @@
+{
+ "arabic": "أُولَٰئِكَ الَّذِينَ اشْتَرَوُا الضَّلَالَةَ بِالْهُدَىٰ وَالْعَذَابَ بِالْمَغْفِرَةِ فَمَا أَصْبَرَهُمْ عَلَى النَّارِ",
+ "english": "Those are the ones who have exchanged guidance for error and forgiveness for punishment. How patient they are in [pursuit of] the Fire!",
+ "farsi": "آنان همان کسانند که گمراهی را به [بهای] هدایت، و عذاب را به [ازای] آمرزش خریدند؛ پس به راستی چه اندازه باید بر آتش شکیبا باشند!",
+ "core": {
+  "ar": "كل اختيار صفقة؛ فلا تبع الهداية والمغفرة بثمن زائل.",
+  "en": "Every choice is a trade, so don't give up guidance and forgiveness for something that fades.",
+  "fa": "هر انتخاب یک معامله است؛ هدایت و آمرزش را به بهایی گذرا نفروش."
+ },
+ "insights": [
+  {
+   "title": "A losing trade",
+   "ar": "اشتروا الضلالة بالهدى: تركوا الأثمن وأخذوا الأرخص.",
+   "en": "They gave away what was most precious and took what was worthless.",
+   "fa": "گمراهی را به بهای هدایت خریدند: گران‌بهاترین را دادند و بی‌ارزش را گرفتند."
+  },
+  {
+   "title": "Forgiveness was offered",
+   "ar": "العذاب بالمغفرة: كانت المغفرة متاحة لهم فرفضوها.",
+   "en": "Forgiveness was within reach, and they turned it down.",
+   "fa": "عذاب به جای آمرزش: آمرزش در دسترس بود و آن را رد کردند."
+  },
+  {
+   "title": "A question of wonder",
+   "ar": "فما أصبرهم على النار: تعجب من جرأتهم على ما يوصلهم إليها.",
+   "en": "The verse wonders at how boldly they pursue what leads to the Fire.",
+   "fa": "چه شکیبایند بر آتش: شگفتی از جسارتشان در راهی که به آتش می‌رسد."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "قبل أي قرار، اسأل: ماذا أعطي وماذا آخذ؟",
+   "en": "Before any decision, ask what you give up and what you gain.",
+   "fa": "پیش از هر تصمیم بپرس: چه می‌دهم و چه می‌گیرم؟"
+  },
+  {
+   "ar": "لا تؤجل طلب المغفرة وهي معروضة عليك.",
+   "en": "Don't delay asking for forgiveness while it is on offer.",
+   "fa": "طلب آمرزش را تا وقتی در دسترس است به تأخیر نینداز."
+  },
+  {
+   "ar": "اصبر على الطاعة بدل الصبر على عواقب المعصية.",
+   "en": "Be patient in doing good rather than in bearing the results of wrong.",
+   "fa": "بر طاعت صبر کن، نه بر پیامدهای گناه."
+  }
+ ],
+ "essence": {
+  "ar": "لا تبع الباقي بالفاني.",
+  "en": "Don't trade what lasts for what fades.",
+  "fa": "ماندنی را به بهای فانی نفروش.",
+  "question": "What are you trading away for something that won't last?",
+  "question_ar": "ما الذي تفرّط فيه مقابل شيء لا يدوم؟",
+  "question_fa": "چه چیزی را در برابر چیزی ناپایدار از دست می‌دهی؟"
+ }
+}
