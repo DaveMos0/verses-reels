@@ -1,0 +1,55 @@
+{
+ "arabic": "إِنَّ الَّذِينَ يَكْتُمُونَ مَا أَنْزَلَ اللَّهُ مِنَ الْكِتَابِ وَيَشْتَرُونَ بِهِ ثَمَنًا قَلِيلًا أُولَٰئِكَ مَا يَأْكُلُونَ فِي بُطُونِهِمْ إِلَّا النَّارَ وَلَا يُكَلِّمُهُمُ اللَّهُ يَوْمَ الْقِيَامَةِ وَلَا يُزَكِّيهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ",
+ "english": "Indeed, they who conceal what Allah has sent down of the Book and exchange it for a small price - those consume not into their bellies except the Fire. And Allah will not speak to them on the Day of Resurrection, nor will He purify them. And they will have a painful punishment.",
+ "farsi": "کسانی که آنچه را خداوند از کتاب نازل کرده، پنهان می‌دارند، و بدان [وسیله] سودی ناچیز به دست می‌آورند، آنان جز آتش در شکم‌های خویش فرو نبرند، و خدا روز قیامت با ایشان سخن نخواهد گفت و پاکشان نخواهد کرد، و عذابی دردناک خواهند داشت.",
+ "core": {
+  "ar": "لا ثمن في الدنيا يساوي خيانة الحق.",
+  "en": "No worldly gain is worth betraying the truth.",
+  "fa": "هیچ سود دنیایی به خیانت به حق نمی‌ارزد."
+ },
+ "insights": [
+  {
+   "title": "A small price",
+   "ar": "ثمنًا قليلًا: كل ثمن الدنيا قليل إذا بيع به الحق.",
+   "en": "Any worldly price is small when the truth is what you sell.",
+   "fa": "بهای ناچیز: هر بهای دنیا در برابر فروختن حق ناچیز است."
+  },
+  {
+   "title": "What they really eat",
+   "ar": "ما يأكلون في بطونهم إلا النار: الكسب الحرام نار في الحقيقة.",
+   "en": "Wealth gained this way is, in reality, fire.",
+   "fa": "جز آتش در شکم فرو نمی‌برند: درآمد حرام در حقیقت آتش است."
+  },
+  {
+   "title": "Silence from Allah",
+   "ar": "لا يكلمهم الله: أشد من العذاب أن يعرض الله عنك.",
+   "en": "Being ignored by Allah is harder than the punishment itself.",
+   "fa": "خدا با آنان سخن نمی‌گوید: روی‌گردانی خدا سخت‌تر از عذاب است."
+  }
+ ],
+ "lessons": [
+  {
+   "ar": "لا تكتم حقًا لتحافظ على مصلحة.",
+   "en": "Don't hide a truth to protect your own interests.",
+   "fa": "حقی را برای حفظ منفعت خود پنهان نکن."
+  },
+  {
+   "ar": "راجع مصادر دخلك بصدق.",
+   "en": "Look honestly at where your income comes from.",
+   "fa": "منابع درآمدت را صادقانه بررسی کن."
+  },
+  {
+   "ar": "اطلب أن يكلمك الله ويزكيك يوم القيامة.",
+   "en": "Live so that Allah will speak to you and purify you on that Day.",
+   "fa": "چنان زندگی کن که خدا در آن روز با تو سخن بگوید و پاکت کند."
+  }
+ ],
+ "essence": {
+  "ar": "الحق لا يُباع بأي ثمن.",
+  "en": "The truth is not for sale at any price.",
+  "fa": "حق به هیچ بهایی فروختنی نیست.",
+  "question": "What would you be tempted to stay quiet about for the right price?",
+  "question_ar": "عن أي شيء قد تسكت مقابل ثمن مغرٍ؟",
+  "question_fa": "در برابر چه بهایی ممکن است درباره چیزی سکوت کنی؟"
+ }
+}
